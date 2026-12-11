@@ -1,0 +1,207 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "opencaching.caches",
+  "parsedQuery": {
+   "$and": [
+    {
+     "country": {
+      "$eq": "PL"
+     }
+    },
+    {
+     "status": {
+      "$eq": "Available"
+     }
+    },
+    {
+     "type": {
+      "$eq": "Traditional"
+     }
+    },
+    {
+     "difficulty": {
+      "$lte": 2
+     }
+    },
+    {
+     "terrain": {
+      "$lte": 2
+     }
+    }
+   ]
+  },
+  "indexFilterSet": false,
+  "queryHash": "4FEACD0D",
+  "planCacheShapeHash": "4FEACD0D",
+  "planCacheKey": "A12F8E2C",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 428,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "SORT",
+   "sortPattern": {
+    "recommendations": -1,
+    "founds": -1
+   },
+   "memLimit": 104857600,
+   "limitAmount": 20,
+   "type": "simple",
+   "inputStage": {
+    "stage": "COLLSCAN",
+    "filter": {
+     "$and": [
+      {
+       "country": {
+        "$eq": "PL"
+       }
+      },
+      {
+       "status": {
+        "$eq": "Available"
+       }
+      },
+      {
+       "type": {
+        "$eq": "Traditional"
+       }
+      },
+      {
+       "difficulty": {
+        "$lte": 2
+       }
+      },
+      {
+       "terrain": {
+        "$lte": 2
+       }
+      }
+     ]
+    },
+    "nss": "opencaching.caches",
+    "direction": "forward"
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 20,
+  "executionTimeMillis": 325,
+  "executionTimeMicros": 325557,
+  "totalKeysExamined": 0,
+  "totalDocsExamined": 199096,
+  "executionStages": {
+   "isCached": false,
+   "stage": "SORT",
+   "nReturned": 20,
+   "executionTimeMillisEstimate": 296,
+   "works": 199118,
+   "advanced": 20,
+   "needTime": 199097,
+   "needYield": 0,
+   "saveState": 20,
+   "restoreState": 20,
+   "isEOF": 1,
+   "sortPattern": {
+    "recommendations": -1,
+    "founds": -1
+   },
+   "memLimit": 104857600,
+   "limitAmount": 20,
+   "type": "simple",
+   "totalDataSizeSorted": 78935,
+   "usedDisk": false,
+   "spills": 0,
+   "spilledRecords": 0,
+   "spilledBytes": 0,
+   "spilledDataStorageSize": 0,
+   "peakTrackedMemBytes": 79915,
+   "inputStage": {
+    "stage": "COLLSCAN",
+    "filter": {
+     "$and": [
+      {
+       "country": {
+        "$eq": "PL"
+       }
+      },
+      {
+       "status": {
+        "$eq": "Available"
+       }
+      },
+      {
+       "type": {
+        "$eq": "Traditional"
+       }
+      },
+      {
+       "difficulty": {
+        "$lte": 2
+       }
+      },
+      {
+       "terrain": {
+        "$lte": 2
+       }
+      }
+     ]
+    },
+    "nReturned": 38882,
+    "executionTimeMillisEstimate": 232,
+    "works": 199097,
+    "advanced": 38882,
+    "needTime": 160214,
+    "needYield": 0,
+    "saveState": 20,
+    "restoreState": 20,
+    "isEOF": 1,
+    "nss": "opencaching.caches",
+    "direction": "forward",
+    "docsExamined": 199096,
+    "seeks": 0
+   }
+  }
+ },
+ "queryShapeHash": "522EF5308FE78CB11058B98EDAFD1616BB6014932C79F70ADF7BA4533C2782B6",
+ "peakTrackedMemBytes": 79915,
+ "command": {
+  "find": "caches",
+  "filter": {
+   "country": "PL",
+   "status": "Available",
+   "type": "Traditional",
+   "difficulty": {
+    "$lte": 2
+   },
+   "terrain": {
+    "$lte": 2
+   }
+  },
+  "sort": {
+   "recommendations": -1,
+   "founds": -1
+  },
+  "limit": 20,
+  "$db": "opencaching"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

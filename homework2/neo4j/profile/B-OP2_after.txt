@@ -1,0 +1,26 @@
+// B-OP2 - fase dopo - Neo4j 2026.10.2
+// parametri: {"lon": 14.51192, "lat": 53.545, "raggio_m": 5000, "origine": "homework 1 del Gruppo B (Q2)"}
+// righe restituite: 5 - db hits totali: 52614 - ms (mediana di 3): 26.9
+
+PROFILE
+WITH point({longitude: $lon, latitude: $lat}) AS centro
+MATCH (m:Move)-[:OF]->(g:GeoKret)
+WHERE point.distance(m.location, centro) <= $raggio_m
+  AND m.elevation_m >= 100
+  AND coalesce(m.location_origin, '') <> 'previous_event'
+RETURN g.gk_id AS gk_id, m.seq AS seq, m.date AS date, m.type AS type, m.elevation_m AS elevation_m,
+       m.location_origin AS location_origin, m.location AS location
+ORDER BY date DESC, gk_id, seq
+LIMIT 5
+
++ProduceResults                     rows=5         db hits=0          gk_id, seq, date, type, elevation_m, location_origin, location
+| +Projection                         rows=5         db hits=9          cache[m.elevation_m] AS elevation_m, cache[m.location] AS location, cache[m.location_origin] AS location_origin, m.type AS type
+| | +Top                                rows=5         db hits=0          date DESC, gk_id ASC, seq ASC LIMIT 5
+| | | +Projection                         rows=434       db hits=868        cache[m.date] AS date, g.gk_id AS gk_id, cache[m.seq] AS seq
+| | | | +CacheProperties                    rows=434       db hits=1302       cache[m.date], cache[m.seq]
+| | | | | +Filter                             rows=434       db hits=868        g:GeoKret
+| | | | | | +Expand(All)                        rows=434       db hits=868        (m)-[:OF]->(g)
+| | | | | | | +Filter                             rows=434       db hits=31365      point.distance(cache[m.location], centro) <= $raggio_m AND cache[m.elevation_m] >= $autoint_0 AND NOT coalesce(cache[m.location_origin], $autostring_1) = $autostring_2
+| | | | | | | | +Apply                              rows=17333     db hits=0          
+| | | | | | | | | +Projection                         rows=1         db hits=0          point({longitude: $lon, latitude: $lat}) AS centro
+| | | | | | | | | +NodeIndexSeekByRange               rows=17333     db hits=17334      POINT INDEX m:Move(location) WHERE point.distance(location, centro) <= $raggio_m, cache[m.location]

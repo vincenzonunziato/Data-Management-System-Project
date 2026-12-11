@@ -1,0 +1,377 @@
+{
+ "A-OP1__find": {
+  "stage": [
+   "LIMIT",
+   "PROJECTION_SIMPLE",
+   "GEO_NEAR_2DSPHERE",
+   "FETCH",
+   "IXSCAN",
+   "FETCH",
+   "IXSCAN"
+  ],
+  "indici": [
+   "op1_status_location"
+  ],
+  "chiavi_esaminate": 276,
+  "documenti_esaminati": 221,
+  "collection_scan": 0
+ },
+ "A-OP2__find": {
+  "stage": [
+   "PROJECTION_DEFAULT",
+   "IDHACK"
+  ],
+  "indici": [],
+  "chiavi_esaminate": 1,
+  "documenti_esaminati": 1,
+  "collection_scan": 0
+ },
+ "A-OP4__storico": {
+  "stage": [
+   "LIMIT",
+   "PROJECTION_SIMPLE",
+   "FETCH",
+   "IXSCAN"
+  ],
+  "indici": [
+   "op4_user_id_date_id"
+  ],
+  "chiavi_esaminate": 20,
+  "documenti_esaminati": 20,
+  "collection_scan": 0
+ },
+ "A-OP4__utente": {
+  "stage": [
+   "EXPRESS_IXSCAN"
+  ],
+  "indici": [
+   "_id_"
+  ],
+  "chiavi_esaminate": 1,
+  "documenti_esaminati": 1,
+  "collection_scan": 0
+ },
+ "A2__aggregate": {
+  "stage": [
+   "GROUP",
+   "COLLSCAN",
+   "$lookup",
+   "$group",
+   "$sort"
+  ],
+  "indici": [
+   "_id_"
+  ],
+  "chiavi_esaminate": 51738,
+  "documenti_esaminati": 6455552,
+  "collection_scan": 1
+ },
+ "AGG2__aggregate": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "SORT",
+   "FETCH",
+   "IXSCAN",
+   "$lookup",
+   "$project"
+  ],
+  "indici": [
+   "idx_gk_moves_user_id_date"
+  ],
+  "chiavi_esaminate": 322,
+  "documenti_esaminati": 555852,
+  "collection_scan": 5
+ },
+ "AGG2_indici_extra__aggregate": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "SORT",
+   "FETCH",
+   "IXSCAN",
+   "$lookup",
+   "$project"
+  ],
+  "indici": [
+   "extra_gk_id",
+   "idx_gk_moves_user_id_date"
+  ],
+  "chiavi_esaminate": 327,
+  "documenti_esaminati": 327,
+  "collection_scan": 0
+ },
+ "B-OP1__find": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "SKIP",
+   "SORT",
+   "FETCH",
+   "IXSCAN"
+  ],
+  "indici": [
+   "idx_gk_moves_gk_id_date"
+  ],
+  "chiavi_esaminate": 67,
+  "documenti_esaminati": 67,
+  "collection_scan": 0
+ },
+ "B-OP2__find": {
+  "stage": [
+   "PROJECTION_DEFAULT",
+   "SORT",
+   "FETCH",
+   "IXSCAN"
+  ],
+  "indici": [
+   "idx_gk_moves_location_2dsphere"
+  ],
+  "chiavi_esaminate": 18407,
+  "documenti_esaminati": 18379,
+  "collection_scan": 0
+ },
+ "G1_pesante__cache_comuni": {
+  "stage": [
+   "GROUP",
+   "GROUP",
+   "FETCH",
+   "IXSCAN",
+   "$lookup",
+   "$sort",
+   "$project"
+  ],
+  "indici": [
+   "_id_",
+   "op4_user_id_date_id"
+  ],
+  "chiavi_esaminate": 2265777,
+  "documenti_esaminati": 2264676,
+  "collection_scan": 0
+ },
+ "G1_pesante__utenti": {
+  "stage": [
+   "FETCH",
+   "IXSCAN"
+  ],
+  "indici": [
+   "op2_cache_code_date_id"
+  ],
+  "chiavi_esaminate": 1117,
+  "documenti_esaminati": 1117,
+  "collection_scan": 0
+ },
+ "G1_tipica__cache_comuni": {
+  "stage": [
+   "GROUP",
+   "GROUP",
+   "FETCH",
+   "IXSCAN",
+   "$lookup",
+   "$sort",
+   "$project"
+  ],
+  "indici": [
+   "_id_",
+   "op4_user_id_date_id"
+  ],
+  "chiavi_esaminate": 762434,
+  "documenti_esaminati": 417684,
+  "collection_scan": 0
+ },
+ "G1_tipica__utenti": {
+  "stage": [
+   "FETCH",
+   "IXSCAN"
+  ],
+  "indici": [
+   "op2_cache_code_date_id"
+  ],
+  "chiavi_esaminate": 33,
+  "documenti_esaminati": 33,
+  "collection_scan": 0
+ },
+ "G2_pesante__viaggio": {
+  "stage": [
+   "SORT",
+   "PROJECTION_SIMPLE",
+   "FETCH",
+   "IXSCAN",
+   "$lookup",
+   "$project"
+  ],
+  "indici": [
+   "_id_",
+   "idx_gk_moves_gk_id_date"
+  ],
+  "chiavi_esaminate": 4174,
+  "documenti_esaminati": 4174,
+  "collection_scan": 0
+ },
+ "G2_tipico__viaggio": {
+  "stage": [
+   "SORT",
+   "PROJECTION_SIMPLE",
+   "FETCH",
+   "IXSCAN",
+   "$lookup",
+   "$project"
+  ],
+  "indici": [
+   "_id_",
+   "idx_gk_moves_gk_id_date"
+  ],
+  "chiavi_esaminate": 127,
+  "documenti_esaminati": 127,
+  "collection_scan": 0
+ },
+ "G3_cammino__graphLookup": {
+  "stage": [
+   "EXPRESS_IXSCAN",
+   "$graphLookup",
+   "$project"
+  ],
+  "indici": [
+   "_id_"
+  ],
+  "chiavi_esaminate": 1,
+  "documenti_esaminati": 1,
+  "collection_scan": 0
+ },
+ "G3_raggiungibili__graphLookup": {
+  "stage": [
+   "EXPRESS_IXSCAN",
+   "$graphLookup",
+   "$project"
+  ],
+  "indici": [
+   "_id_"
+  ],
+  "chiavi_esaminate": 1,
+  "documenti_esaminati": 1,
+  "collection_scan": 0
+ },
+ "G4_pesante__geokrety": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "COLLSCAN"
+  ],
+  "indici": [],
+  "chiavi_esaminate": 0,
+  "documenti_esaminati": 111106,
+  "collection_scan": 1
+ },
+ "G4_pesante__permanenze": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "FETCH",
+   "IXSCAN",
+   "$lookup",
+   "$set",
+   "$lookup",
+   "$project",
+   "$match",
+   "$sort"
+  ],
+  "indici": [
+   "idx_gk_moves_gk_id_date",
+   "op2_cache_code_date_id"
+  ],
+  "chiavi_esaminate": 354161,
+  "documenti_esaminati": 353955,
+  "collection_scan": 0
+ },
+ "G4_pesante_indici_extra__geokrety": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "FETCH",
+   "IXSCAN"
+  ],
+  "indici": [
+   "extra_owner_id"
+  ],
+  "chiavi_esaminate": 2325,
+  "documenti_esaminati": 2325,
+  "collection_scan": 0
+ },
+ "G4_pesante_indici_extra__permanenze": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "FETCH",
+   "IXSCAN",
+   "$lookup",
+   "$set",
+   "$lookup",
+   "$project",
+   "$match",
+   "$sort"
+  ],
+  "indici": [
+   "idx_gk_moves_gk_id_date",
+   "op2_cache_code_date_id"
+  ],
+  "chiavi_esaminate": 354161,
+  "documenti_esaminati": 353955,
+  "collection_scan": 0
+ },
+ "G4_tipico__geokrety": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "COLLSCAN"
+  ],
+  "indici": [],
+  "chiavi_esaminate": 0,
+  "documenti_esaminati": 111106,
+  "collection_scan": 1
+ },
+ "G4_tipico__permanenze": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "FETCH",
+   "IXSCAN",
+   "$lookup",
+   "$set",
+   "$lookup",
+   "$project",
+   "$match",
+   "$sort"
+  ],
+  "indici": [
+   "idx_gk_moves_gk_id_date",
+   "op2_cache_code_date_id"
+  ],
+  "chiavi_esaminate": 180,
+  "documenti_esaminati": 178,
+  "collection_scan": 0
+ },
+ "G4_tipico_indici_extra__geokrety": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "FETCH",
+   "IXSCAN"
+  ],
+  "indici": [
+   "extra_owner_id"
+  ],
+  "chiavi_esaminate": 3,
+  "documenti_esaminati": 3,
+  "collection_scan": 0
+ },
+ "G4_tipico_indici_extra__permanenze": {
+  "stage": [
+   "PROJECTION_SIMPLE",
+   "FETCH",
+   "IXSCAN",
+   "$lookup",
+   "$set",
+   "$lookup",
+   "$project",
+   "$match",
+   "$sort"
+  ],
+  "indici": [
+   "idx_gk_moves_gk_id_date",
+   "op2_cache_code_date_id"
+  ],
+  "chiavi_esaminate": 180,
+  "documenti_esaminati": 178,
+  "collection_scan": 0
+ }
+}

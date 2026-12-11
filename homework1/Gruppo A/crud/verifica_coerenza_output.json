@@ -1,0 +1,35 @@
+{
+ "script": "verifica_coerenza.js v1.0",
+ "eseguito_il": {
+  "$date": "2026-11-21T15:53:06.999Z"
+ },
+ "server": "9.0.4",
+ "database": "opencaching",
+ "secondi": 87,
+ "cache": {
+  "cache_con_log": 193513,
+  "founds_uguale_found_it": 189290,
+  "founds_uguale_found_it_piu_attended": 193450,
+  "notfounds_uguale_dnf": 193506,
+  "recommendations_uguale_log_raccomandati": 193396,
+  "last_found_uguale_ultimo_found_it": 158103,
+  "last_found_uguale_ultimo_found_it_o_attended": 161147,
+  "cache_senza_log": 5583,
+  "cache_senza_log_con_founds_maggiore_di_0": 0
+ },
+ "utenti": {
+  "utenti_con_log": 138615,
+  "autori_assenti_in_users": 0,
+  "logs_total_uguale": 138615,
+  "founds_uguale_found_it": 138615,
+  "first_log_uguale": 138615,
+  "last_log_uguale": 138615,
+  "utenti_senza_log": 4515,
+  "proprietari": {
+   "proprietari": 24573,
+   "proprietari_assenti_in_users": 0,
+   "caches_owned_uguale": 24573
+  },
+  "utenti_con_caches_owned_ma_nessuna_cache": 0
+ }
+}

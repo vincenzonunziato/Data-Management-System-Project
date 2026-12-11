@@ -1,0 +1,180 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "geocaching.gk_moves",
+    "parsedQuery": {
+      "$and": [
+        {
+          "gk_id": {
+            "$eq": 33029
+          }
+        },
+        {
+          "date": {
+            "$lte": "2025-12-31T23:59:59.000Z"
+          }
+        },
+        {
+          "date": {
+            "$gte": "2012-01-01T00:00:00.000Z"
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "FCCDE86B",
+    "planCacheShapeHash": "FCCDE86B",
+    "planCacheKey": "A2F3A979",
+    "optimizationTimeMillis": 16,
+    "optimizationTimeMicros": 16105,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "LIMIT",
+      "limitAmount": 10,
+      "inputStage": {
+        "stage": "FETCH",
+        "nss": "geocaching.gk_moves",
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nss": "geocaching.gk_moves",
+          "keyPattern": {
+            "date": 1,
+            "gk_id": 1
+          },
+          "indexName": "idx_gk_moves_date_gk_id_SCARTATO",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "date": [],
+            "gk_id": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "date": [
+              "[new Date(1325376000000), new Date(1767225599000)]"
+            ],
+            "gk_id": [
+              "[33029, 33029]"
+            ]
+          }
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 10,
+    "executionTimeMillis": 1920,
+    "executionTimeMicros": 1920087,
+    "totalKeysExamined": 247872,
+    "totalDocsExamined": 10,
+    "executionStages": {
+      "isCached": false,
+      "stage": "LIMIT",
+      "nReturned": 10,
+      "executionTimeMillisEstimate": 1752,
+      "works": 247873,
+      "advanced": 10,
+      "needTime": 247862,
+      "needYield": 0,
+      "saveState": 116,
+      "restoreState": 116,
+      "isEOF": 1,
+      "limitAmount": 10,
+      "inputStage": {
+        "stage": "FETCH",
+        "nReturned": 10,
+        "executionTimeMillisEstimate": 1713,
+        "works": 247872,
+        "advanced": 10,
+        "needTime": 247862,
+        "needYield": 0,
+        "saveState": 116,
+        "restoreState": 116,
+        "isEOF": 0,
+        "nss": "geocaching.gk_moves",
+        "docsExamined": 10,
+        "alreadyHasObj": 0,
+        "inputStage": {
+          "stage": "IXSCAN",
+          "nReturned": 10,
+          "executionTimeMillisEstimate": 1626,
+          "works": 247872,
+          "advanced": 10,
+          "needTime": 247862,
+          "needYield": 0,
+          "saveState": 116,
+          "restoreState": 116,
+          "isEOF": 0,
+          "nss": "geocaching.gk_moves",
+          "keyPattern": {
+            "date": 1,
+            "gk_id": 1
+          },
+          "indexName": "idx_gk_moves_date_gk_id_SCARTATO",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+            "date": [],
+            "gk_id": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+            "date": [
+              "[new Date(1325376000000), new Date(1767225599000)]"
+            ],
+            "gk_id": [
+              "[33029, 33029]"
+            ]
+          },
+          "keysExamined": 247872,
+          "seeks": 247863,
+          "dupsTested": 0,
+          "dupsDropped": 0,
+          "peakTrackedMemBytes": 0
+        }
+      }
+    }
+  },
+  "queryShapeHash": "77C713F1930A836A7EBC71C7D44EE9A7A3CFCC172E54D5844804A15471D52A97",
+  "command": {
+    "find": "gk_moves",
+    "filter": {
+      "gk_id": 33029,
+      "date": {
+        "$gte": "2012-01-01T00:00:00.000Z",
+        "$lte": "2025-12-31T23:59:59.000Z"
+      }
+    },
+    "sort": {
+      "date": 1
+    },
+    "limit": 10,
+    "$db": "geocaching"
+  },
+  "serverInfo": {
+    "host": "MichelePC",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

@@ -1,0 +1,710 @@
+{
+ "explainVersion": "2",
+ "stages": [
+  {
+   "$cursor": {
+    "queryPlanner": {
+     "namespace": "geocaching_hw2.logs",
+     "parsedQuery": {
+      "$and": [
+       {
+        "type": {
+         "$eq": "Found it"
+        }
+       },
+       {
+        "user_id": {
+         "$in": [
+          "01face3cc73772c47f434d37d2b00325",
+          "046483af0d8c588d9a43f74b5a45278e",
+          "0756682410afa98d57a33b44a673b302",
+          "109d4cc3bea696b9eee9583114a7d8ec",
+          "1cd322691218caf38e4606d31953bc77",
+          "21ec242240d19c8e84bbd6ed1eafab20",
+          "3291b1b663bd0f3141be0cbde4e03875",
+          "46d94af581a243674dfe2c378ec62c51",
+          "5a99c6e24655ce34afde1762a996253c",
+          "5afaff513dcc676f27bc72234a931f91",
+          "618f9549784e01d976f278c07f469616",
+          "7956f85ca2d2de6d586a29d039dbb7ae",
+          "7fd0037519db33549a9f930aa5d93127",
+          "8206e9ffcf03f5b1f592cfb76877820e",
+          "88a686c5aca4203ec2df1faeddac745f",
+          "8e9a6046169c3eecf77ef1e3536943a0",
+          "91049ba8208185b58c47e0e779899d8b",
+          "91b7c6d34e896ea1f4294d57a1afffc7",
+          "9c59bbf07b85747516d6818b4db5edc4",
+          "a309e4ff1a3b37f324c4fcf8c73d93df",
+          "a5837e3ed57ca311b80744105257df1b",
+          "c7364f4c203229c1b78166e1186c0106",
+          "cfe388c2b00bd8b3e1e50c7d3d887ccb",
+          "d3d187f1e3c88b17cf79e2ea7431937c",
+          "d9d92390dd8f8e5a4a1b68fbbeacee99",
+          "db101cd01ec331d163021502db7597e2",
+          "e7bffce85745961c52257788d46ea275",
+          "ec0fad01f72ec05fb0b13432001a7c91",
+          "ed38adb67323789415c23930d9a5bf8a",
+          "efe99d1fdcd01e192a24be2e4713aeda",
+          "f42b95a8dfa1c08c09b7bf63aaa2c0ae",
+          "fa437a0cebd3f148a1b856a6aba0ec6f",
+          "ffae2e900ffcdf114c349331ac6c5c7d"
+         ]
+        }
+       },
+       {
+        "cache_code": {
+         "$not": {
+          "$eq": "OP9XRP"
+         }
+        }
+       }
+      ]
+     },
+     "indexFilterSet": false,
+     "queryHash": "E318C6F7",
+     "planCacheShapeHash": "E318C6F7",
+     "planCacheKey": "504943D8",
+     "optimizationTimeMillis": 26,
+     "optimizationTimeMicros": 26381,
+     "cursorType": "regular",
+     "ceSamplingMetadata": {},
+     "maxIndexedOrSolutionsReached": false,
+     "maxIndexedAndSolutionsReached": false,
+     "maxScansToExplodeReached": false,
+     "prunedSimilarIndexes": false,
+     "winningPlan": {
+      "isCached": false,
+      "queryPlan": {
+       "stage": "GROUP",
+       "planNodeId": 5,
+       "inputStage": {
+        "stage": "GROUP",
+        "planNodeId": 4,
+        "inputStage": {
+         "stage": "FETCH",
+         "planNodeId": 2,
+         "filter": {
+          "$and": [
+           {
+            "cache_code": {
+             "$not": {
+              "$eq": "OP9XRP"
+             }
+            }
+           },
+           {
+            "type": {
+             "$eq": "Found it"
+            }
+           }
+          ]
+         },
+         "nss": "geocaching_hw2.logs",
+         "inputStage": {
+          "stage": "IXSCAN",
+          "planNodeId": 1,
+          "nss": "geocaching_hw2.logs",
+          "keyPattern": {
+           "user_id": 1,
+           "date": -1,
+           "_id": -1
+          },
+          "indexName": "op4_user_id_date_id",
+          "isMultiKey": false,
+          "multiKeyPaths": {
+           "user_id": [],
+           "date": [],
+           "_id": []
+          },
+          "isUnique": false,
+          "isSparse": false,
+          "isPartial": false,
+          "indexVersion": 2,
+          "direction": "forward",
+          "indexBounds": {
+           "user_id": [
+            "[\"01face3cc73772c47f434d37d2b00325\", \"01face3cc73772c47f434d37d2b00325\"]",
+            "[\"046483af0d8c588d9a43f74b5a45278e\", \"046483af0d8c588d9a43f74b5a45278e\"]",
+            "[\"0756682410afa98d57a33b44a673b302\", \"0756682410afa98d57a33b44a673b302\"]",
+            "[\"109d4cc3bea696b9eee9583114a7d8ec\", \"109d4cc3bea696b9eee9583114a7d8ec\"]",
+            "[\"1cd322691218caf38e4606d31953bc77\", \"1cd322691218caf38e4606d31953bc77\"]",
+            "[\"21ec242240d19c8e84bbd6ed1eafab20\", \"21ec242240d19c8e84bbd6ed1eafab20\"]",
+            "[\"3291b1b663bd0f3141be0cbde4e03875\", \"3291b1b663bd0f3141be0cbde4e03875\"]",
+            "[\"46d94af581a243674dfe2c378ec62c51\", \"46d94af581a243674dfe2c378ec62c51\"]",
+            "[\"5a99c6e24655ce34afde1762a996253c\", \"5a99c6e24655ce34afde1762a996253c\"]",
+            "[\"5afaff513dcc676f27bc72234a931f91\", \"5afaff513dcc676f27bc72234a931f91\"]",
+            "[\"618f9549784e01d976f278c07f469616\", \"618f9549784e01d976f278c07f469616\"]",
+            "[\"7956f85ca2d2de6d586a29d039dbb7ae\", \"7956f85ca2d2de6d586a29d039dbb7ae\"]",
+            "[\"7fd0037519db33549a9f930aa5d93127\", \"7fd0037519db33549a9f930aa5d93127\"]",
+            "[\"8206e9ffcf03f5b1f592cfb76877820e\", \"8206e9ffcf03f5b1f592cfb76877820e\"]",
+            "[\"88a686c5aca4203ec2df1faeddac745f\", \"88a686c5aca4203ec2df1faeddac745f\"]",
+            "[\"8e9a6046169c3eecf77ef1e3536943a0\", \"8e9a6046169c3eecf77ef1e3536943a0\"]",
+            "[\"91049ba8208185b58c47e0e779899d8b\", \"91049ba8208185b58c47e0e779899d8b\"]",
+            "[\"91b7c6d34e896ea1f4294d57a1afffc7\", \"91b7c6d34e896ea1f4294d57a1afffc7\"]",
+            "[\"9c59bbf07b85747516d6818b4db5edc4\", \"9c59bbf07b85747516d6818b4db5edc4\"]",
+            "[\"a309e4ff1a3b37f324c4fcf8c73d93df\", \"a309e4ff1a3b37f324c4fcf8c73d93df\"]",
+            "[\"a5837e3ed57ca311b80744105257df1b\", \"a5837e3ed57ca311b80744105257df1b\"]",
+            "[\"c7364f4c203229c1b78166e1186c0106\", \"c7364f4c203229c1b78166e1186c0106\"]",
+            "[\"cfe388c2b00bd8b3e1e50c7d3d887ccb\", \"cfe388c2b00bd8b3e1e50c7d3d887ccb\"]",
+            "[\"d3d187f1e3c88b17cf79e2ea7431937c\", \"d3d187f1e3c88b17cf79e2ea7431937c\"]",
+            "[\"d9d92390dd8f8e5a4a1b68fbbeacee99\", \"d9d92390dd8f8e5a4a1b68fbbeacee99\"]",
+            "[\"db101cd01ec331d163021502db7597e2\", \"db101cd01ec331d163021502db7597e2\"]",
+            "[\"e7bffce85745961c52257788d46ea275\", \"e7bffce85745961c52257788d46ea275\"]",
+            "[\"ec0fad01f72ec05fb0b13432001a7c91\", \"ec0fad01f72ec05fb0b13432001a7c91\"]",
+            "[\"ed38adb67323789415c23930d9a5bf8a\", \"ed38adb67323789415c23930d9a5bf8a\"]",
+            "[\"efe99d1fdcd01e192a24be2e4713aeda\", \"efe99d1fdcd01e192a24be2e4713aeda\"]",
+            "[\"f42b95a8dfa1c08c09b7bf63aaa2c0ae\", \"f42b95a8dfa1c08c09b7bf63aaa2c0ae\"]",
+            "[\"fa437a0cebd3f148a1b856a6aba0ec6f\", \"fa437a0cebd3f148a1b856a6aba0ec6f\"]",
+            "[\"ffae2e900ffcdf114c349331ac6c5c7d\", \"ffae2e900ffcdf114c349331ac6c5c7d\"]"
+           ],
+           "date": [
+            "[MaxKey, MinKey]"
+           ],
+           "_id": [
+            "[MaxKey, MinKey]"
+           ]
+          }
+         }
+        }
+       }
+      },
+      "slotBasedPlan": {
+       "slots": "$$RESULT=s21 env: { s1 = [{\"l\" : KS(3C3031666163653363633733373732633437663433346433376432623030333235000F0F01), \"h\" : KS(3C303166616365336363373337373263343766343334643337643262303033323500F5F5FE)}, {\"l\" : KS(3C3034363438336166306438633538386439613433663734623561343532373865000F0F01), \"h\" : KS(3C303436343833616630643863353838643961343366373462356134353237386500F5F5FE)}, {\"l\" : KS(3C3037353636383234313061666139386435376133336234346136373362333032000F0F01), \"h\" : KS(3C303735363638323431306166613938643537613333623434613637336233303200F5F5FE)}, {\"l\" : KS(3C3130396434636333626561363936623965656539353833313134613764386563000F0F01), \"h\" : KS(3C313039643463633362656136393662396565653935383331313461376438656300F5F5FE)}, {\"l\" : KS(3C3163643332323639313231386361663338653436303664333139353362633737000F0F01), \"h\" : KS(3C316364333232363931323138636166333865343630366433313935336263373700F5F5FE)}, {\"l\" : KS(3C3231656332343232343064313963386538346262643665643165616661623230000F0F01), \"h\" : KS(3C323165633234323234306431396338653834626264366564316561666162323000F5F5FE)}, {\"l\" : KS(3C3332393162316236363362643066333134316265306362646534653033383735000F0F01), \"h\" : KS(3C333239316231623636336264306633313431626530636264653465303338373500F5F5FE)}, {\"l\" : KS(3C3436643934616635383161323433363734646665326333373865633632633531000F0F01), \"h\" : KS(3C343664393461663538316132343336373464666532633337386563363263353100F5F5FE)}, {...}, ...], s10 = {\"user_id\" : 1, \"date\" : -1, \"_id\" : -1} }",
+       "stages": "[5] project [s21 = newObj(\"_id\", s20, \"trovatori_comuni\", s18)] \n[5] group [s20] [s18 = _internalCount::accumulate(s18, 1)] spillSlots[s19] mergingExprs[_internalCount::merge(s19)] \n[5] project [s20 = (s17 ?: null)] \n[5] extract_field_paths inputs[s16 = Get(_id)/Id] outputs[s17 = Get(_id)/Traverse/Get(cache)/Id] \n[4] project [s16 = newObj(\"cache\", s13, \"utente\", s14)] \n[4] group [s13, s14] [] spillSlots[] mergingExprs[] \n[2] filter {(!(((s13 == \"OP9XRP\") ?: false)) && traverseF(s15, lambda(l2.0) { ((move(l2.0) == \"Found it\") ?: false) }, false))} \n[2] fetch s6 = seek, s11 = result, s12 = recordId, s9 = inSnapshotId, s7 = inIndexIdent, s8 = inIndexKey, s10 = inIndexKeyPattern [s13 = cache_code, s14 = user_id, s15 = type] @\"8e360013-dcc7-4b11-949a-8be9c2d49008\" \n[1] nlj inner [] [s4, s5] \n    left \n        [1] project [s4 = getField(s2, \"l\"), s5 = getField(s2, \"h\")] \n        [1] unwind s2 = outField, s3 = outIndex, s1 = inField !_preserveNullAndEmptyArrays \n        [1] limit 1ll \n        [1] coscan \n    right \n        [1] ixseek seekKeyLow = s4 seekKeyHigh = s5 [s8 = indexKey, s6 = recordId, s9 = snapshotId, s7 = indexIdent] [] @\"8e360013-dcc7-4b11-949a-8be9c2d49008\" @\"op4_user_id_date_id\" forward \n"
+      }
+     },
+     "rejectedPlans": [
+      {
+       "isCached": false,
+       "stage": "PROJECTION_SIMPLE",
+       "transformBy": {
+        "cache_code": 1,
+        "user_id": 1,
+        "_id": 0
+       },
+       "inputStage": {
+        "stage": "FETCH",
+        "filter": {
+         "$and": [
+          {
+           "type": {
+            "$eq": "Found it"
+           }
+          },
+          {
+           "user_id": {
+            "$in": [
+             "01face3cc73772c47f434d37d2b00325",
+             "046483af0d8c588d9a43f74b5a45278e",
+             "0756682410afa98d57a33b44a673b302",
+             "109d4cc3bea696b9eee9583114a7d8ec",
+             "1cd322691218caf38e4606d31953bc77",
+             "21ec242240d19c8e84bbd6ed1eafab20",
+             "3291b1b663bd0f3141be0cbde4e03875",
+             "46d94af581a243674dfe2c378ec62c51",
+             "5a99c6e24655ce34afde1762a996253c",
+             "5afaff513dcc676f27bc72234a931f91",
+             "618f9549784e01d976f278c07f469616",
+             "7956f85ca2d2de6d586a29d039dbb7ae",
+             "7fd0037519db33549a9f930aa5d93127",
+             "8206e9ffcf03f5b1f592cfb76877820e",
+             "88a686c5aca4203ec2df1faeddac745f",
+             "8e9a6046169c3eecf77ef1e3536943a0",
+             "91049ba8208185b58c47e0e779899d8b",
+             "91b7c6d34e896ea1f4294d57a1afffc7",
+             "9c59bbf07b85747516d6818b4db5edc4",
+             "a309e4ff1a3b37f324c4fcf8c73d93df",
+             "a5837e3ed57ca311b80744105257df1b",
+             "c7364f4c203229c1b78166e1186c0106",
+             "cfe388c2b00bd8b3e1e50c7d3d887ccb",
+             "d3d187f1e3c88b17cf79e2ea7431937c",
+             "d9d92390dd8f8e5a4a1b68fbbeacee99",
+             "db101cd01ec331d163021502db7597e2",
+             "e7bffce85745961c52257788d46ea275",
+             "ec0fad01f72ec05fb0b13432001a7c91",
+             "ed38adb67323789415c23930d9a5bf8a",
+             "efe99d1fdcd01e192a24be2e4713aeda",
+             "f42b95a8dfa1c08c09b7bf63aaa2c0ae",
+             "fa437a0cebd3f148a1b856a6aba0ec6f",
+             "ffae2e900ffcdf114c349331ac6c5c7d"
+            ]
+           }
+          }
+         ]
+        },
+        "nss": "geocaching_hw2.logs",
+        "inputStage": {
+         "stage": "IXSCAN",
+         "nss": "geocaching_hw2.logs",
+         "keyPattern": {
+          "cache_code": 1,
+          "date": -1,
+          "_id": -1
+         },
+         "indexName": "op2_cache_code_date_id",
+         "isMultiKey": false,
+         "multiKeyPaths": {
+          "cache_code": [],
+          "date": [],
+          "_id": []
+         },
+         "isUnique": false,
+         "isSparse": false,
+         "isPartial": false,
+         "indexVersion": 2,
+         "direction": "forward",
+         "indexBounds": {
+          "cache_code": [
+           "[MinKey, \"OP9XRP\")",
+           "(\"OP9XRP\", MaxKey]"
+          ],
+          "date": [
+           "[MaxKey, MinKey]"
+          ],
+          "_id": [
+           "[MaxKey, MinKey]"
+          ]
+         }
+        }
+       }
+      }
+     ]
+    },
+    "executionStats": {
+     "executionSuccess": true,
+     "nReturned": 72934,
+     "executionTimeMillis": 20826,
+     "executionTimeMicros": 20826381,
+     "totalKeysExamined": 344750,
+     "totalDocsExamined": 344750,
+     "executionStages": {
+      "stage": "project",
+      "planNodeId": 5,
+      "nReturned": 72934,
+      "executionTimeMillisEstimate": 3864,
+      "opens": 1,
+      "closes": 1,
+      "saveState": 230,
+      "restoreState": 229,
+      "isEOF": 1,
+      "projections": {
+       "21": "newObj(\"_id\", s20, \"trovatori_comuni\", s18) "
+      },
+      "inputStage": {
+       "stage": "group",
+       "planNodeId": 5,
+       "nReturned": 72934,
+       "executionTimeMillisEstimate": 3832,
+       "opens": 1,
+       "closes": 1,
+       "saveState": 230,
+       "restoreState": 229,
+       "isEOF": 1,
+       "groupBySlots": [
+        20
+       ],
+       "expressions": {
+        "18": "_internalCount::accumulate(s18, 1) ",
+        "initExprs": {
+         "18": null,
+         "mergingExprs": {
+          "19": "_internalCount::merge(s19) "
+         }
+        }
+       },
+       "usedDisk": false,
+       "spills": 0,
+       "spilledBytes": 0,
+       "spilledRecords": 0,
+       "spilledDataStorageSize": 0,
+       "peakTrackedMemBytes": 3644450,
+       "inputStage": {
+        "stage": "project",
+        "planNodeId": 5,
+        "nReturned": 320154,
+        "executionTimeMillisEstimate": 3621,
+        "opens": 1,
+        "closes": 2,
+        "saveState": 230,
+        "restoreState": 229,
+        "isEOF": 1,
+        "projections": {
+         "20": "(s17 ?: null) "
+        },
+        "inputStage": {
+         "stage": "extract_field_paths",
+         "planNodeId": 5,
+         "nReturned": 320154,
+         "executionTimeMillisEstimate": 3579,
+         "opens": 1,
+         "closes": 2,
+         "saveState": 230,
+         "restoreState": 229,
+         "isEOF": 1,
+         "inputStage": {
+          "stage": "project",
+          "planNodeId": 4,
+          "nReturned": 320154,
+          "executionTimeMillisEstimate": 3519,
+          "opens": 1,
+          "closes": 2,
+          "saveState": 230,
+          "restoreState": 229,
+          "isEOF": 1,
+          "projections": {
+           "16": "newObj(\"cache\", s13, \"utente\", s14) "
+          },
+          "inputStage": {
+           "stage": "group",
+           "planNodeId": 4,
+           "nReturned": 320154,
+           "executionTimeMillisEstimate": 3213,
+           "opens": 1,
+           "closes": 2,
+           "saveState": 230,
+           "restoreState": 229,
+           "isEOF": 1,
+           "groupBySlots": [
+            13,
+            14
+           ],
+           "usedDisk": false,
+           "spills": 0,
+           "spilledBytes": 0,
+           "spilledRecords": 0,
+           "spilledDataStorageSize": 0,
+           "peakTrackedMemBytes": 27795369,
+           "inputStage": {
+            "stage": "filter",
+            "planNodeId": 2,
+            "nReturned": 320154,
+            "executionTimeMillisEstimate": 2748,
+            "opens": 1,
+            "closes": 3,
+            "saveState": 230,
+            "restoreState": 229,
+            "isEOF": 1,
+            "numTested": 344750,
+            "filter": "(!(((s13 == \"OP9XRP\") ?: false)) && traverseF(s15, lambda(l2.0) { ((move(l2.0) == \"Found it\") ?: false) }, false)) ",
+            "inputStage": {
+             "stage": "fetch",
+             "planNodeId": 2,
+             "nReturned": 344750,
+             "executionTimeMillisEstimate": 2629,
+             "opens": 1,
+             "closes": 1,
+             "saveState": 230,
+             "restoreState": 229,
+             "isEOF": 1,
+             "numReads": 344750,
+             "inputStage": {
+              "stage": "nlj",
+              "planNodeId": 1,
+              "nReturned": 344750,
+              "executionTimeMillisEstimate": 534,
+              "opens": 1,
+              "closes": 1,
+              "saveState": 230,
+              "restoreState": 229,
+              "isEOF": 1,
+              "totalDocsExamined": 0,
+              "totalKeysExamined": 344750,
+              "collectionScans": 0,
+              "collectionSeeks": 0,
+              "indexScans": 0,
+              "indexSeeks": 33,
+              "indexesUsed": [
+               "op4_user_id_date_id"
+              ],
+              "innerOpens": 33,
+              "innerCloses": 1,
+              "outerProjects": [],
+              "outerCorrelated": [
+               4,
+               5
+              ],
+              "outerStage": {
+               "stage": "project",
+               "planNodeId": 1,
+               "nReturned": 33,
+               "executionTimeMillisEstimate": 0,
+               "opens": 1,
+               "closes": 1,
+               "saveState": 230,
+               "restoreState": 229,
+               "isEOF": 1,
+               "projections": {
+                "4": "getField(s2, \"l\") ",
+                "5": "getField(s2, \"h\") "
+               },
+               "inputStage": {
+                "stage": "unwind",
+                "planNodeId": 1,
+                "nReturned": 33,
+                "executionTimeMillisEstimate": 0,
+                "opens": 1,
+                "closes": 1,
+                "saveState": 230,
+                "restoreState": 229,
+                "isEOF": 1,
+                "inputSlot": 1,
+                "outSlot": 2,
+                "outIndexSlot": 3,
+                "preserveNullAndEmptyArrays": 0,
+                "inputStage": {
+                 "stage": "limit",
+                 "planNodeId": 1,
+                 "nReturned": 1,
+                 "executionTimeMillisEstimate": 0,
+                 "opens": 1,
+                 "closes": 1,
+                 "saveState": 230,
+                 "restoreState": 229,
+                 "isEOF": 1,
+                 "limit": 1,
+                 "inputStage": {
+                  "stage": "coscan",
+                  "planNodeId": 1,
+                  "nReturned": 1,
+                  "executionTimeMillisEstimate": 0,
+                  "opens": 1,
+                  "closes": 1,
+                  "saveState": 230,
+                  "restoreState": 229,
+                  "isEOF": 0
+                 }
+                }
+               }
+              },
+              "innerStage": {
+               "stage": "ixseek",
+               "planNodeId": 1,
+               "nReturned": 344750,
+               "executionTimeMillisEstimate": 499,
+               "opens": 33,
+               "closes": 1,
+               "saveState": 230,
+               "restoreState": 229,
+               "isEOF": 1,
+               "indexName": "op4_user_id_date_id",
+               "keysExamined": 344750,
+               "seeks": 33,
+               "numReads": 344783,
+               "indexKeySlot": 8,
+               "recordIdSlot": 6,
+               "snapshotIdSlot": 9,
+               "indexIdentSlot": 7,
+               "outputSlots": [],
+               "indexKeysToInclude": "00000000000000000000000000000000",
+               "seekKeyLow": "s4 ",
+               "seekKeyHigh": "s5 "
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "nReturned": 72934,
+   "executionTimeMillisEstimate": 3882
+  },
+  {
+   "$lookup": {
+    "from": "caches",
+    "as": "c",
+    "localField": "_id",
+    "foreignField": "_id",
+    "let": {},
+    "pipeline": [
+     {
+      "$project": {
+       "status": true,
+       "name": true,
+       "_id": false
+      }
+     },
+     {
+      "$match": {
+       "status": {
+        "$eq": "Available"
+       }
+      }
+     }
+    ],
+    "unwinding": {
+     "preserveNullAndEmptyArrays": false
+    }
+   },
+   "nReturned": 53373,
+   "executionTimeMillisEstimate": 20794,
+   "totalDocsExamined": 72934,
+   "totalKeysExamined": 72934,
+   "collectionScans": 0,
+   "indexesUsed": [
+    "_id_"
+   ],
+   "expressionEvaluationPeakMemoryBytes": 0
+  },
+  {
+   "$sort": {
+    "sortKey": {
+     "trovatori_comuni": -1,
+     "_id": 1
+    },
+    "limit": 10
+   },
+   "totalDataSizeSortedBytesEstimate": 6240,
+   "usedDisk": false,
+   "spills": 0,
+   "spilledBytes": 0,
+   "spilledRecords": 0,
+   "spilledDataStorageSize": 0,
+   "nReturned": 10,
+   "executionTimeMillisEstimate": 20794,
+   "peakTrackedMemBytes": 6240
+  },
+  {
+   "$project": {
+    "trovatori_comuni": true,
+    "code": "$_id",
+    "name": "$c.name",
+    "_id": false
+   },
+   "nReturned": 10,
+   "executionTimeMillisEstimate": 20794,
+   "expressionEvaluationPeakMemoryBytes": 0
+  }
+ ],
+ "queryShapeHash": "18A87C42438A481B2E4E1BE99DF021A445956F104FF5F2A696978599F4730869",
+ "peakTrackedMemBytes": 31439819,
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "command": {
+  "aggregate": "logs",
+  "pipeline": [
+   {
+    "$match": {
+     "user_id": {
+      "$in": [
+       "01face3cc73772c47f434d37d2b00325",
+       "046483af0d8c588d9a43f74b5a45278e",
+       "0756682410afa98d57a33b44a673b302",
+       "109d4cc3bea696b9eee9583114a7d8ec",
+       "1cd322691218caf38e4606d31953bc77",
+       "21ec242240d19c8e84bbd6ed1eafab20",
+       "3291b1b663bd0f3141be0cbde4e03875",
+       "46d94af581a243674dfe2c378ec62c51",
+       "5a99c6e24655ce34afde1762a996253c",
+       "5afaff513dcc676f27bc72234a931f91",
+       "618f9549784e01d976f278c07f469616",
+       "7956f85ca2d2de6d586a29d039dbb7ae",
+       "7fd0037519db33549a9f930aa5d93127",
+       "8206e9ffcf03f5b1f592cfb76877820e",
+       "88a686c5aca4203ec2df1faeddac745f",
+       "8e9a6046169c3eecf77ef1e3536943a0",
+       "91049ba8208185b58c47e0e779899d8b",
+       "91b7c6d34e896ea1f4294d57a1afffc7",
+       "9c59bbf07b85747516d6818b4db5edc4",
+       "a309e4ff1a3b37f324c4fcf8c73d93df",
+       "a5837e3ed57ca311b80744105257df1b",
+       "c7364f4c203229c1b78166e1186c0106",
+       "cfe388c2b00bd8b3e1e50c7d3d887ccb",
+       "d3d187f1e3c88b17cf79e2ea7431937c",
+       "d9d92390dd8f8e5a4a1b68fbbeacee99",
+       "db101cd01ec331d163021502db7597e2",
+       "e7bffce85745961c52257788d46ea275",
+       "ec0fad01f72ec05fb0b13432001a7c91",
+       "ed38adb67323789415c23930d9a5bf8a",
+       "efe99d1fdcd01e192a24be2e4713aeda",
+       "f42b95a8dfa1c08c09b7bf63aaa2c0ae",
+       "fa437a0cebd3f148a1b856a6aba0ec6f",
+       "ffae2e900ffcdf114c349331ac6c5c7d"
+      ]
+     },
+     "type": "Found it",
+     "cache_code": {
+      "$ne": "OP9XRP"
+     }
+    }
+   },
+   {
+    "$group": {
+     "_id": {
+      "cache": "$cache_code",
+      "utente": "$user_id"
+     }
+    }
+   },
+   {
+    "$group": {
+     "_id": "$_id.cache",
+     "trovatori_comuni": {
+      "$sum": 1
+     }
+    }
+   },
+   {
+    "$lookup": {
+     "from": "caches",
+     "localField": "_id",
+     "foreignField": "_id",
+     "as": "c",
+     "pipeline": [
+      {
+       "$project": {
+        "_id": 0,
+        "status": 1,
+        "name": 1
+       }
+      }
+     ]
+    }
+   },
+   {
+    "$unwind": "$c"
+   },
+   {
+    "$match": {
+     "c.status": "Available"
+    }
+   },
+   {
+    "$sort": {
+     "trovatori_comuni": -1,
+     "_id": 1
+    }
+   },
+   {
+    "$limit": 10
+   },
+   {
+    "$project": {
+     "_id": 0,
+     "code": "$_id",
+     "name": "$c.name",
+     "trovatori_comuni": 1
+    }
+   }
+  ],
+  "allowDiskUse": true,
+  "cursor": {},
+  "$db": "geocaching_hw2"
+ },
+ "ok": 1
+}

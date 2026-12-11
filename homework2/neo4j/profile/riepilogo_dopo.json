@@ -1,0 +1,1016 @@
+{
+ "fase": "dopo",
+ "database": "neo4j",
+ "eseguito_il": "2026-12-10 10:55:08",
+ "ripetizioni": 3,
+ "misure": {
+  "A-OP1": {
+   "file_query": "queries/A-OP1.cypher",
+   "parametri": {
+    "lon": 14.535974,
+    "lat": 53.441064,
+    "raggio_m": 5000,
+    "origine": "homework 1 del Gruppo A (cella con più cache disponibili)"
+   },
+   "righe_restituite": 20,
+   "operatori_di_accesso": [
+    "Projection",
+    "NodeIndexSeekByRange"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Top",
+    "Projection",
+    "Projection",
+    "Filter",
+    "Apply",
+    "Projection",
+    "NodeIndexSeekByRange"
+   ],
+   "db_hits_totali": 6266,
+   "ms_mediana": 16.7,
+   "ms_esecuzioni": [
+    18.1,
+    16.7,
+    15.7
+   ],
+   "ms_con_profile": 74.7,
+   "file_profile": "profile/A-OP1_after.txt",
+   "file_risultati": "profile/risultati/A-OP1_dopo.json"
+  },
+  "A-OP2": {
+   "file_query": "queries/A-OP2.cypher",
+   "parametri": {
+    "code": "OP18C6"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "EagerAggregation",
+    "Top",
+    "Projection",
+    "CacheProperties",
+    "OptionalExpand(All)",
+    "CacheProperties",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 5721,
+   "ms_mediana": 17.5,
+   "ms_esecuzioni": [
+    18.8,
+    17.5,
+    16.5
+   ],
+   "ms_con_profile": 60.0,
+   "file_profile": "profile/A-OP2_after.txt",
+   "file_risultati": "profile/risultati/A-OP2_dopo.json"
+  },
+  "A-OP4": {
+   "file_query": "queries/A-OP4.cypher",
+   "parametri": {
+    "user_id": "780ffc86c6fe1bfa0566457093eebd93"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "EagerAggregation",
+    "Top",
+    "Projection",
+    "CacheProperties",
+    "OptionalExpand(All)",
+    "CacheProperties",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 209327,
+   "ms_mediana": 95.2,
+   "ms_esecuzioni": [
+    102.7,
+    95.2,
+    82.6
+   ],
+   "ms_con_profile": 147.3,
+   "file_profile": "profile/A-OP4_after.txt",
+   "file_risultati": "profile/risultati/A-OP4_dopo.json"
+  },
+  "A2": {
+   "file_query": "queries/A2.cypher",
+   "parametri": {
+    "da": "2025-01-01T00:00:00Z",
+    "a": "2026-01-01T00:00:00Z",
+    "origine": "homework 1 del Gruppo A"
+   },
+   "righe_restituite": 10,
+   "operatori_di_accesso": [
+    "DirectedRelationshipIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Top",
+    "EagerAggregation",
+    "Filter",
+    "DirectedRelationshipIndexSeek"
+   ],
+   "db_hits_totali": 1496626,
+   "ms_mediana": 10588.0,
+   "ms_esecuzioni": [
+    10560.1,
+    10844.7,
+    10588.0
+   ],
+   "ms_con_profile": 11864.8,
+   "file_profile": "profile/A2_after.txt",
+   "file_risultati": "profile/risultati/A2_dopo.json"
+  },
+  "B-OP1": {
+   "file_query": "queries/B-OP1.cypher",
+   "parametri": {
+    "gk_id": 33029,
+    "da": "2012-01-01T00:00:00Z",
+    "a": "2025-12-31T23:59:59Z",
+    "origine": "homework 1 del Gruppo B (Q1)"
+   },
+   "righe_restituite": 5,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Skip",
+    "Top",
+    "Projection",
+    "Filter",
+    "Expand(All)",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 449,
+   "ms_mediana": 8.9,
+   "ms_esecuzioni": [
+    8.9,
+    9.3,
+    7.0
+   ],
+   "ms_con_profile": 53.0,
+   "file_profile": "profile/B-OP1_after.txt",
+   "file_risultati": "profile/risultati/B-OP1_dopo.json"
+  },
+  "B-OP2": {
+   "file_query": "queries/B-OP2.cypher",
+   "parametri": {
+    "lon": 14.51192,
+    "lat": 53.545,
+    "raggio_m": 5000,
+    "origine": "homework 1 del Gruppo B (Q2)"
+   },
+   "righe_restituite": 5,
+   "operatori_di_accesso": [
+    "Projection",
+    "NodeIndexSeekByRange"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "Top",
+    "Projection",
+    "CacheProperties",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Apply",
+    "Projection",
+    "NodeIndexSeekByRange"
+   ],
+   "db_hits_totali": 52614,
+   "ms_mediana": 26.9,
+   "ms_esecuzioni": [
+    31.5,
+    23.2,
+    26.9
+   ],
+   "ms_con_profile": 82.1,
+   "file_profile": "profile/B-OP2_after.txt",
+   "file_risultati": "profile/risultati/B-OP2_dopo.json"
+  },
+  "AGG2": {
+   "file_query": "queries/AGG2.cypher",
+   "parametri": {
+    "user_id": "a0bdd8417144d5031dd7e7ec93207071"
+   },
+   "righe_restituite": 5,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Top",
+    "Projection",
+    "CacheProperties",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 3901,
+   "ms_mediana": 8.1,
+   "ms_esecuzioni": [
+    8.5,
+    8.1,
+    7.4
+   ],
+   "ms_con_profile": 41.5,
+   "file_profile": "profile/AGG2_after.txt",
+   "file_risultati": "profile/risultati/AGG2_dopo.json"
+  },
+  "G1_tipica": {
+   "file_query": "queries/G1.cypher",
+   "parametri": {
+    "code": "OP9XRP"
+   },
+   "righe_restituite": 10,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "Top",
+    "Projection",
+    "EagerAggregation",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 1962697,
+   "ms_mediana": 365.4,
+   "ms_esecuzioni": [
+    447.6,
+    365.4,
+    361.3
+   ],
+   "ms_con_profile": 588.0,
+   "file_profile": "profile/G1_tipica_after.txt",
+   "file_risultati": "profile/risultati/G1_tipica_dopo.json"
+  },
+  "G1_pesante": {
+   "file_query": "queries/G1.cypher",
+   "parametri": {
+    "code": "OP18C6"
+   },
+   "righe_restituite": 10,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "Top",
+    "Projection",
+    "EagerAggregation",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 11048065,
+   "ms_mediana": 2398.3,
+   "ms_esecuzioni": [
+    2374.3,
+    2701.0,
+    2398.3
+   ],
+   "ms_con_profile": 2955.3,
+   "file_profile": "profile/G1_pesante_after.txt",
+   "file_risultati": "profile/risultati/G1_pesante_dopo.json"
+  },
+  "G2_tipico": {
+   "file_query": "queries/G2.cypher",
+   "parametri": {
+    "gk_id": 33029
+   },
+   "righe_restituite": 60,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Sort",
+    "Projection",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "VarLengthExpand(All)",
+    "Filter",
+    "Expand(All)",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 1199,
+   "ms_mediana": 17.9,
+   "ms_esecuzioni": [
+    19.0,
+    17.9,
+    16.5
+   ],
+   "ms_con_profile": 64.5,
+   "file_profile": "profile/G2_tipico_after.txt",
+   "file_risultati": "profile/risultati/G2_tipico_dopo.json"
+  },
+  "G2_pesante": {
+   "file_query": "queries/G2.cypher",
+   "parametri": {
+    "gk_id": 60492
+   },
+   "righe_restituite": 420,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Sort",
+    "Projection",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "VarLengthExpand(All)",
+    "Filter",
+    "Expand(All)",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 34667,
+   "ms_mediana": 69.7,
+   "ms_esecuzioni": [
+    69.7,
+    143.7,
+    65.3
+   ],
+   "ms_con_profile": 95.4,
+   "file_profile": "profile/G2_pesante_after.txt",
+   "file_risultati": "profile/risultati/G2_pesante_dopo.json"
+  },
+  "G3_raggiungibili": {
+   "file_query": "queries/G3_raggiungibili.cypher",
+   "parametri": {
+    "partenza": "OP9C1S"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "EagerAggregation",
+    "Filter",
+    "VarLengthExpand(Pruning,BFS,All)",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 581,
+   "ms_mediana": 5.6,
+   "ms_esecuzioni": [
+    5.6,
+    5.1,
+    5.9
+   ],
+   "ms_con_profile": 27.5,
+   "file_profile": "profile/G3_raggiungibili_after.txt",
+   "file_risultati": "profile/risultati/G3_raggiungibili_dopo.json"
+  },
+  "G3_cammino": {
+   "file_query": "queries/G3_cammino.cypher",
+   "parametri": {
+    "partenza": "OP9C1S",
+    "arrivo": "OC18203"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "MultiNodeIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "ShortestPath",
+    "MultiNodeIndexSeek"
+   ],
+   "db_hits_totali": 71,
+   "ms_mediana": 6.3,
+   "ms_esecuzioni": [
+    6.3,
+    6.5,
+    5.2
+   ],
+   "ms_con_profile": 24.1,
+   "file_profile": "profile/G3_cammino_after.txt",
+   "file_risultati": "profile/risultati/G3_cammino_dopo.json"
+  },
+  "G4_tipico": {
+   "file_query": "queries/G4.cypher",
+   "parametri": {
+    "user_id": "9a8f3716f274ebb7ebc8e014c3761b5e"
+   },
+   "righe_restituite": 5,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek",
+    "Argument",
+    "Argument"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Top",
+    "EagerAggregation",
+    "Filter",
+    "Expand(All)",
+    "CacheProperties",
+    "EagerAggregation",
+    "Apply",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "NodeUniqueIndexSeek",
+    "Optional",
+    "SelectOrAntiSemiApply",
+    "Filter",
+    "VarLengthExpand(All)",
+    "Argument",
+    "Anti",
+    "Limit",
+    "Expand(Into)",
+    "Argument"
+   ],
+   "db_hits_totali": 1498,
+   "ms_mediana": 18.3,
+   "ms_esecuzioni": [
+    19.5,
+    18.3,
+    16.2
+   ],
+   "ms_con_profile": 107.1,
+   "file_profile": "profile/G4_tipico_after.txt",
+   "file_risultati": "profile/risultati/G4_tipico_dopo.json"
+  },
+  "G4_pesante": {
+   "file_query": "queries/G4.cypher",
+   "parametri": {
+    "user_id": "0938cedc7a2ac822dd2c046c0b81b4b7"
+   },
+   "righe_restituite": 20,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek",
+    "Argument",
+    "Argument"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Top",
+    "EagerAggregation",
+    "Filter",
+    "Expand(All)",
+    "CacheProperties",
+    "EagerAggregation",
+    "Apply",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "NodeUniqueIndexSeek",
+    "Optional",
+    "SelectOrAntiSemiApply",
+    "Filter",
+    "VarLengthExpand(All)",
+    "Argument",
+    "Anti",
+    "Limit",
+    "Expand(Into)",
+    "Argument"
+   ],
+   "db_hits_totali": 1543211,
+   "ms_mediana": 319.0,
+   "ms_esecuzioni": [
+    537.0,
+    319.0,
+    274.4
+   ],
+   "ms_con_profile": 532.1,
+   "file_profile": "profile/G4_pesante_after.txt",
+   "file_risultati": "profile/risultati/G4_pesante_dopo.json"
+  },
+  "chiave_gk_code": {
+   "file_query": "queries/chiave_gk_code.cypher",
+   "parametri": {
+    "gk_code": "GK8105"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 5,
+   "ms_mediana": 7.6,
+   "ms_esecuzioni": [
+    7.6,
+    6.7,
+    8.1
+   ],
+   "ms_con_profile": 35.7,
+   "file_profile": "profile/chiave_gk_code_after.txt",
+   "file_risultati": "profile/risultati/chiave_gk_code_dopo.json"
+  },
+  "chiave_log_id": {
+   "file_query": "queries/chiave_log_id.cypher",
+   "parametri": {
+    "log_id": "48909f2c1d0244ce8aec45a71502a0dc"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "DirectedRelationshipUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Filter",
+    "DirectedRelationshipUniqueIndexSeek"
+   ],
+   "db_hits_totali": 12,
+   "ms_mediana": 10.5,
+   "ms_esecuzioni": [
+    9.3,
+    10.5,
+    11.8
+   ],
+   "ms_con_profile": 40.2,
+   "file_profile": "profile/chiave_log_id_after.txt",
+   "file_risultati": "profile/risultati/chiave_log_id_dopo.json"
+  },
+  "chiave_move_id": {
+   "file_query": "queries/chiave_move_id.cypher",
+   "parametri": {
+    "move_id": 697908
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Filter",
+    "Expand(All)",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 10,
+   "ms_mediana": 8.9,
+   "ms_esecuzioni": [
+    9.7,
+    7.4,
+    8.9
+   ],
+   "ms_con_profile": 36.7,
+   "file_profile": "profile/chiave_move_id_after.txt",
+   "file_risultati": "profile/risultati/chiave_move_id_dopo.json"
+  },
+  "chiave_osm_ref": {
+   "file_query": "queries/chiave_osm_ref.cypher",
+   "parametri": {
+    "osm_ref": "way:358309206"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeUniqueIndexSeek"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "Sort",
+    "Projection",
+    "Filter",
+    "Expand(All)",
+    "CacheProperties",
+    "NodeUniqueIndexSeek"
+   ],
+   "db_hits_totali": 11,
+   "ms_mediana": 8.0,
+   "ms_esecuzioni": [
+    7.7,
+    8.4,
+    8.0
+   ],
+   "ms_con_profile": 39.8,
+   "file_profile": "profile/chiave_osm_ref_after.txt",
+   "file_risultati": "profile/risultati/chiave_osm_ref_dopo.json"
+  }
+ },
+ "neo4j": {
+  "versione": "2026.10.2",
+  "edizione": "enterprise"
+ },
+ "conteggi": {
+  "nodi": 3693562,
+  "relazioni": 16211335
+ },
+ "schema": [
+  {
+   "istruzione": "CREATE CONSTRAINT cache_code IF NOT EXISTS FOR (c:Cache) REQUIRE c.code IS UNIQUE",
+   "esito": "ok",
+   "secondi": 2.1
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT ocuser_user_id IF NOT EXISTS FOR (u:OcUser) REQUIRE u.user_id IS UNIQUE",
+   "esito": "ok",
+   "secondi": 0.9
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT gkuser_user_id IF NOT EXISTS FOR (u:GkUser) REQUIRE u.user_id IS UNIQUE",
+   "esito": "ok",
+   "secondi": 0.2
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT geokret_gk_id IF NOT EXISTS FOR (g:GeoKret) REQUIRE g.gk_id IS UNIQUE",
+   "esito": "ok",
+   "secondi": 0.7
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT geokret_gk_code IF NOT EXISTS FOR (g:GeoKret) REQUIRE g.gk_code IS UNIQUE",
+   "esito": "ok",
+   "secondi": 0.4
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT osm_ref IF NOT EXISTS FOR (o:OsmFeature) REQUIRE o.osm_ref IS UNIQUE",
+   "esito": "ok",
+   "secondi": 0.1
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT move_move_id IF NOT EXISTS FOR (m:Move) REQUIRE m.move_id IS UNIQUE",
+   "esito": "ok",
+   "secondi": 1.4
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT logged_log_id IF NOT EXISTS FOR ()-[l:LOGGED]-() REQUIRE l.log_id IS UNIQUE",
+   "esito": "ok",
+   "secondi": 16.1
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT cache_code_esiste IF NOT EXISTS FOR (c:Cache) REQUIRE c.code IS NOT NULL",
+   "esito": "ok",
+   "secondi": 0.5
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT cache_status_esiste IF NOT EXISTS FOR (c:Cache) REQUIRE c.status IS NOT NULL",
+   "esito": "ok",
+   "secondi": 0.1
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT cache_status_tipo IF NOT EXISTS FOR (c:Cache) REQUIRE c.status IS :: STRING",
+   "esito": "ok",
+   "secondi": 0.2
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT cache_difficulty_tipo IF NOT EXISTS FOR (c:Cache) REQUIRE c.difficulty IS :: FLOAT",
+   "esito": "ok",
+   "secondi": 0.1
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT cache_terrain_tipo IF NOT EXISTS FOR (c:Cache) REQUIRE c.terrain IS :: FLOAT",
+   "esito": "ok",
+   "secondi": 0.1
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT cache_location_tipo IF NOT EXISTS FOR (c:Cache) REQUIRE c.location IS :: POINT",
+   "esito": "ok",
+   "secondi": 0.1
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT ocuser_user_id_esiste IF NOT EXISTS FOR (u:OcUser) REQUIRE u.user_id IS NOT NULL",
+   "esito": "ok",
+   "secondi": 0.1
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT logged_type_esiste IF NOT EXISTS FOR ()-[l:LOGGED]-() REQUIRE l.type IS NOT NULL",
+   "esito": "ok",
+   "secondi": 1.2
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT logged_date_esiste IF NOT EXISTS FOR ()-[l:LOGGED]-() REQUIRE l.date IS NOT NULL",
+   "esito": "ok",
+   "secondi": 1.0
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT logged_date_tipo IF NOT EXISTS FOR ()-[l:LOGGED]-() REQUIRE l.date IS :: ZONED DATETIME",
+   "esito": "ok",
+   "secondi": 1.1
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT logged_recommended_tipo IF NOT EXISTS FOR ()-[l:LOGGED]-() REQUIRE l.recommended IS :: BOOLEAN",
+   "esito": "ok",
+   "secondi": 0.9
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT geokret_gk_id_esiste IF NOT EXISTS FOR (g:GeoKret) REQUIRE g.gk_id IS NOT NULL",
+   "esito": "ok",
+   "secondi": 0.1
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT move_seq_esiste IF NOT EXISTS FOR (m:Move) REQUIRE m.seq IS NOT NULL",
+   "esito": "ok",
+   "secondi": 0.5
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT move_date_esiste IF NOT EXISTS FOR (m:Move) REQUIRE m.date IS NOT NULL",
+   "esito": "ok",
+   "secondi": 0.2
+  },
+  {
+   "istruzione": "CREATE CONSTRAINT move_date_tipo IF NOT EXISTS FOR (m:Move) REQUIRE m.date IS :: ZONED DATETIME",
+   "esito": "ok",
+   "secondi": 0.3
+  },
+  {
+   "istruzione": "CREATE POINT INDEX cache_location IF NOT EXISTS FOR (c:Cache) ON (c.location)",
+   "esito": "ok",
+   "secondi": 0.1
+  },
+  {
+   "istruzione": "CREATE INDEX logged_type_date IF NOT EXISTS FOR ()-[l:LOGGED]-() ON (l.type, l.date)",
+   "esito": "ok",
+   "secondi": 0.0
+  },
+  {
+   "istruzione": "CREATE POINT INDEX move_location IF NOT EXISTS FOR (m:Move) ON (m.location)",
+   "esito": "ok",
+   "secondi": 0.0
+  }
+ ],
+ "secondi_attesa_indici": 24.1,
+ "indici": [
+  {
+   "name": "cache_code",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "Cache"
+   ],
+   "properties": [
+    "code"
+   ],
+   "owningConstraint": "cache_code"
+  },
+  {
+   "name": "cache_location",
+   "type": "POINT",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "Cache"
+   ],
+   "properties": [
+    "location"
+   ],
+   "owningConstraint": null
+  },
+  {
+   "name": "geokret_gk_code",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "GeoKret"
+   ],
+   "properties": [
+    "gk_code"
+   ],
+   "owningConstraint": "geokret_gk_code"
+  },
+  {
+   "name": "geokret_gk_id",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "GeoKret"
+   ],
+   "properties": [
+    "gk_id"
+   ],
+   "owningConstraint": "geokret_gk_id"
+  },
+  {
+   "name": "gkuser_user_id",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "GkUser"
+   ],
+   "properties": [
+    "user_id"
+   ],
+   "owningConstraint": "gkuser_user_id"
+  },
+  {
+   "name": "index_1b9dcc97",
+   "type": "LOOKUP",
+   "entityType": "RELATIONSHIP",
+   "labelsOrTypes": null,
+   "properties": null,
+   "owningConstraint": null
+  },
+  {
+   "name": "index_460996c0",
+   "type": "LOOKUP",
+   "entityType": "NODE",
+   "labelsOrTypes": null,
+   "properties": null,
+   "owningConstraint": null
+  },
+  {
+   "name": "logged_log_id",
+   "type": "RANGE",
+   "entityType": "RELATIONSHIP",
+   "labelsOrTypes": [
+    "LOGGED"
+   ],
+   "properties": [
+    "log_id"
+   ],
+   "owningConstraint": "logged_log_id"
+  },
+  {
+   "name": "logged_type_date",
+   "type": "RANGE",
+   "entityType": "RELATIONSHIP",
+   "labelsOrTypes": [
+    "LOGGED"
+   ],
+   "properties": [
+    "type",
+    "date"
+   ],
+   "owningConstraint": null
+  },
+  {
+   "name": "move_location",
+   "type": "POINT",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "Move"
+   ],
+   "properties": [
+    "location"
+   ],
+   "owningConstraint": null
+  },
+  {
+   "name": "move_move_id",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "Move"
+   ],
+   "properties": [
+    "move_id"
+   ],
+   "owningConstraint": "move_move_id"
+  },
+  {
+   "name": "ocuser_user_id",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "OcUser"
+   ],
+   "properties": [
+    "user_id"
+   ],
+   "owningConstraint": "ocuser_user_id"
+  },
+  {
+   "name": "osm_ref",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "OsmFeature"
+   ],
+   "properties": [
+    "osm_ref"
+   ],
+   "owningConstraint": "osm_ref"
+  }
+ ],
+ "vincoli": [
+  {
+   "name": "cache_code",
+   "type": "NODE_PROPERTY_UNIQUENESS"
+  },
+  {
+   "name": "cache_code_esiste",
+   "type": "NODE_PROPERTY_EXISTENCE"
+  },
+  {
+   "name": "cache_difficulty_tipo",
+   "type": "NODE_PROPERTY_TYPE"
+  },
+  {
+   "name": "cache_location_tipo",
+   "type": "NODE_PROPERTY_TYPE"
+  },
+  {
+   "name": "cache_status_esiste",
+   "type": "NODE_PROPERTY_EXISTENCE"
+  },
+  {
+   "name": "cache_status_tipo",
+   "type": "NODE_PROPERTY_TYPE"
+  },
+  {
+   "name": "cache_terrain_tipo",
+   "type": "NODE_PROPERTY_TYPE"
+  },
+  {
+   "name": "geokret_gk_code",
+   "type": "NODE_PROPERTY_UNIQUENESS"
+  },
+  {
+   "name": "geokret_gk_id",
+   "type": "NODE_PROPERTY_UNIQUENESS"
+  },
+  {
+   "name": "geokret_gk_id_esiste",
+   "type": "NODE_PROPERTY_EXISTENCE"
+  },
+  {
+   "name": "gkuser_user_id",
+   "type": "NODE_PROPERTY_UNIQUENESS"
+  },
+  {
+   "name": "logged_date_esiste",
+   "type": "RELATIONSHIP_PROPERTY_EXISTENCE"
+  },
+  {
+   "name": "logged_date_tipo",
+   "type": "RELATIONSHIP_PROPERTY_TYPE"
+  },
+  {
+   "name": "logged_log_id",
+   "type": "RELATIONSHIP_PROPERTY_UNIQUENESS"
+  },
+  {
+   "name": "logged_recommended_tipo",
+   "type": "RELATIONSHIP_PROPERTY_TYPE"
+  },
+  {
+   "name": "logged_type_esiste",
+   "type": "RELATIONSHIP_PROPERTY_EXISTENCE"
+  },
+  {
+   "name": "move_date_esiste",
+   "type": "NODE_PROPERTY_EXISTENCE"
+  },
+  {
+   "name": "move_date_tipo",
+   "type": "NODE_PROPERTY_TYPE"
+  },
+  {
+   "name": "move_move_id",
+   "type": "NODE_PROPERTY_UNIQUENESS"
+  },
+  {
+   "name": "move_seq_esiste",
+   "type": "NODE_PROPERTY_EXISTENCE"
+  },
+  {
+   "name": "ocuser_user_id",
+   "type": "NODE_PROPERTY_UNIQUENESS"
+  },
+  {
+   "name": "ocuser_user_id_esiste",
+   "type": "NODE_PROPERTY_EXISTENCE"
+  },
+  {
+   "name": "osm_ref",
+   "type": "NODE_PROPERTY_UNIQUENESS"
+  }
+ ]
+}

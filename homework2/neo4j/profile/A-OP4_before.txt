@@ -1,0 +1,23 @@
+// A-OP4 - fase prima - Neo4j 2026.10.2
+// parametri: {"user_id": "780ffc86c6fe1bfa0566457093eebd93"}
+// righe restituite: 1 - db hits totali: 494426 - ms (mediana di 3): 462.3
+
+PROFILE
+MATCH (u:OcUser {user_id: $user_id})
+OPTIONAL MATCH (u)-[l:LOGGED]->(c:Cache)
+WITH u, l, c
+ORDER BY l.date DESC, l.log_id DESC
+LIMIT 20
+RETURN u.user_id AS user_id, u.logs_total AS logs_total, u.founds AS founds,
+       u.first_log AS first_log, u.last_log AS last_log,
+       collect({log_id: l.log_id, date: l.date, type: l.type, cache: c.code}) AS storico
+
++ProduceResults                     rows=1         db hits=0          user_id, logs_total, founds, first_log, last_log, storico
+| +EagerAggregation                   rows=1         db hits=80         cache[u.last_log] AS last_log, cache[u.founds] AS founds, cache[u.user_id] AS user_id, cache[u.first_log] AS first_log, cache[u.logs_total] AS logs_total, collect({log_id: cache[l.log_id], date: cache[l.date], type: l.type, cache: c.code}) AS storico
+| | +CacheProperties                    rows=20        db hits=100        cache[u.last_log], cache[u.first_log], cache[u.founds], cache[u.logs_total]
+| | | +Top                                rows=20        db hits=0          `l.date` DESC, `l.log_id` DESC LIMIT 20
+| | | | +Projection                         rows=41589     db hits=0          cache[l.date] AS `l.date`, cache[l.log_id] AS `l.log_id`
+| | | | | +CacheProperties                    rows=41589     db hits=166274     cache[l.date], cache[l.log_id]
+| | | | | | +OptionalExpand(All)                rows=41589     db hits=41671      (u)-[l:LOGGED]->(c) WHERE c:Cache
+| | | | | | | +Filter                             rows=1         db hits=143170     cache[u.user_id] = $user_id
+| | | | | | | | +NodeByLabelScan                    rows=143130    db hits=143131     u:OcUser

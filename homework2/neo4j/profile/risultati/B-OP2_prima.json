@@ -1,0 +1,62 @@
+[
+ {
+  "gk_id": 85368,
+  "seq": 197,
+  "date": "2026-11-01T09:57:00.000000000+00:00",
+  "type": "dip",
+  "elevation_m": 106,
+  "location_origin": "path",
+  "location": [
+   14.53198,
+   53.5084
+  ]
+ },
+ {
+  "gk_id": 89524,
+  "seq": 190,
+  "date": "2026-11-01T09:57:00.000000000+00:00",
+  "type": "dip",
+  "elevation_m": 106,
+  "location_origin": "path",
+  "location": [
+   14.53198,
+   53.5084
+  ]
+ },
+ {
+  "gk_id": 85368,
+  "seq": 196,
+  "date": "2026-11-01T09:40:00.000000000+00:00",
+  "type": "dip",
+  "elevation_m": 116,
+  "location_origin": "path",
+  "location": [
+   14.53077,
+   53.50695
+  ]
+ },
+ {
+  "gk_id": 89524,
+  "seq": 189,
+  "date": "2026-11-01T09:40:00.000000000+00:00",
+  "type": "dip",
+  "elevation_m": 116,
+  "location_origin": "path",
+  "location": [
+   14.53077,
+   53.50695
+  ]
+ },
+ {
+  "gk_id": 85368,
+  "seq": 195,
+  "date": "2026-11-01T09:28:00.000000000+00:00",
+  "type": null,
+  "elevation_m": 126,
+  "location_origin": "path",
+  "location": [
+   14.5307,
+   53.5045
+  ]
+ }
+]

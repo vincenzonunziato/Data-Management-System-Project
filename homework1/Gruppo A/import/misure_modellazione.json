@@ -1,0 +1,2016 @@
+{
+ "script": "misure_modellazione.py v1.0",
+ "generato_il": "2026-11-20T12:59:56+00:00",
+ "secondi": 179.0,
+ "nota_sulle_dimensioni": "i byte sono quelli della riga JSON nel file pulito; in MongoDB (BSON) la dimensione e' simile ma non identica",
+ "nodi": {
+  "DE": {
+   "cache": 87430,
+   "log": 1338685,
+   "utenti": 87068,
+   "secondi": 44.7
+  },
+  "PL": {
+   "cache": 107813,
+   "log": 5053023,
+   "utenti": 54672,
+   "secondi": 133.2
+  },
+  "RO": {
+   "cache": 722,
+   "log": 2144,
+   "utenti": 62,
+   "secondi": 0.1
+  },
+  "US": {
+   "cache": 3131,
+   "log": 9962,
+   "utenti": 1328,
+   "secondi": 0.5
+  }
+ },
+ "geocaches": {
+  "documenti": 199096,
+  "byte_per_riga_json": {
+   "n": 199096,
+   "min": 549,
+   "media": 852.91,
+   "p50": 833,
+   "p75": 885,
+   "p90": 961,
+   "p95": 1017,
+   "p99": 1178,
+   "p99_9": 1861,
+   "max": 14280
+  },
+  "campi": {
+   "alt_waypoints": {
+    "presente": 12334,
+    "tipi": {
+     "array": 12334
+    },
+    "percentuale_dei_documenti": 6.195,
+    "elementi_nell_array": {
+     "n": 12334,
+     "min": 1,
+     "media": 1.97,
+     "p50": 1,
+     "p75": 2,
+     "p90": 4,
+     "p95": 6,
+     "p99": 13,
+     "p99_9": 31,
+     "max": 125
+    }
+   },
+   "alt_waypoints[].location": {
+    "presente": 23513,
+    "tipi": {
+     "object": 23513
+    }
+   },
+   "alt_waypoints[].location.coordinates": {
+    "presente": 23513,
+    "tipi": {
+     "array": 23513
+    },
+    "elementi_nell_array": {
+     "n": 23513,
+     "min": 2,
+     "media": 2.0,
+     "p50": 2,
+     "p75": 2,
+     "p90": 2,
+     "p95": 2,
+     "p99": 2,
+     "p99_9": 2,
+     "max": 2
+    },
+    "coordinate": {
+     "non_di_due_numeri": 0,
+     "lon": [
+      -157.857333,
+      150.31105
+     ],
+     "lat": [
+      -54.510333,
+      78.2225
+     ]
+    }
+   },
+   "alt_waypoints[].location.type": {
+    "presente": 23513,
+    "tipi": {
+     "string": 23513
+    },
+    "lunghezza_testo_min_max": [
+     5,
+     5
+    ],
+    "valori": {
+     "Point": 23513
+    }
+   },
+   "alt_waypoints[].type": {
+    "presente": 24291,
+    "tipi": {
+     "string": 24291
+    },
+    "lunghezza_testo_min_max": [
+     3,
+     14
+    ],
+    "valori": {
+     "parking": 8415,
+     "stage": 6126,
+     "poi": 4548,
+     "virtual-stage": 1316,
+     "physical-stage": 1302,
+     "final": 1018,
+     "path": 977,
+     "trailhead": 589
+    }
+   },
+   "attributes": {
+    "presente": 164707,
+    "tipi": {
+     "array": 164707
+    },
+    "percentuale_dei_documenti": 82.727,
+    "elementi_nell_array": {
+     "n": 164707,
+     "min": 1,
+     "media": 4.49,
+     "p50": 4,
+     "p75": 6,
+     "p90": 7,
+     "p95": 8,
+     "p99": 12,
+     "p99_9": 16,
+     "max": 46
+    }
+   },
+   "attributes[]": {
+    "presente": 739180,
+    "tipi": {
+     "string": 739180
+    },
+    "lunghezza_testo_min_max": [
+     2,
+     4
+    ],
+    "valori": {
+     "A70": 80686,
+     "A50": 63059,
+     "A68": 59498,
+     "A28": 55499,
+     "A27": 55222,
+     "A44": 36831,
+     "A29": 34068,
+     "A39": 30985,
+     "A33": 28064,
+     "A6": 26881,
+     "A1": 22365,
+     "A20": 19852,
+     "A18": 14732,
+     "A19": 14676,
+     "A71": 13401,
+     "A64": 13183,
+     "A59": 12135,
+     "A47": 12091,
+     "A30": 10659,
+     "A34": 10026,
+     "A41": 9237,
+     "A63": 8030,
+     "A42": 7552,
+     "A56": 7349,
+     "A21": 6992,
+     "A23": 6093,
+     "A26": 6050,
+     "A52": 5822,
+     "A15": 5654,
+     "A36": 4557,
+     "A62": 3816,
+     "A58": 3510,
+     "A51": 3382,
+     "A49": 3356,
+     "A40": 3104,
+     "A35": 2864,
+     "A37": 2404,
+     "A24": 2092,
+     "A12": 2030,
+     "A16": 1982,
+     "A61": 1948,
+     "A14": 1946,
+     "A22": 1747,
+     "A72": 1645,
+     "A5": 1584,
+     "A38": 1583,
+     "A8": 1467,
+     "A43": 1409,
+     "A45": 1400,
+     "A60": 1299,
+     "A31": 1275,
+     "A13": 1100,
+     "A66": 1091,
+     "A67": 1065,
+     "A4": 976,
+     "A89": 904,
+     "A74": 866,
+     "A53": 752,
+     "A57": 709,
+     "A48": 646,
+     "A98": 417,
+     "A65": 380,
+     "A46": 363,
+     "A86": 340,
+     "A32": 273,
+     "A2": 238,
+     "A11": 235,
+     "A25": 223,
+     "A7": 201,
+     "A3": 189,
+     "A17": 188,
+     "A10": 128,
+     "A69": 126,
+     "A54": 123,
+     "A78": 106,
+     "A9": 90,
+     "A82": 87,
+     "A101": 78,
+     "A55": 51,
+     "A102": 51,
+     "A100": 46,
+     "A99": 40,
+     "A75": 5,
+     "A88": 1
+    }
+   },
+   "code": {
+    "presente": 199096,
+    "tipi": {
+     "string": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     6,
+     7
+    ]
+   },
+   "country": {
+    "presente": 198785,
+    "tipi": {
+     "string": 198785
+    },
+    "percentuale_dei_documenti": 99.844,
+    "lunghezza_testo_min_max": [
+     2,
+     2
+    ],
+    "valori": {
+     "PL": 104748,
+     "DE": 77795,
+     "AT": 3794,
+     "US": 2862,
+     "ES": 1261,
+     "IT": 994,
+     "RO": 790,
+     "HU": 787,
+     "CH": 666,
+     "FR": 625,
+     "CZ": 487,
+     "HR": 406,
+     "CA": 336,
+     "NO": 291,
+     "SK": 288,
+     "DK": 245,
+     "GR": 239,
+     "GB": 219,
+     "NL": 152,
+     "SE": 136,
+     "BE": 121,
+     "BG": 117,
+     "TR": 113,
+     "IS": 107,
+     "LT": 84,
+     "UA": 83,
+     "PT": 78,
+     "MT": 76,
+     "LU": 54,
+     "FI": 52,
+     "IE": 49,
+     "BY": 40,
+     "EE": 37,
+     "LI": 36,
+     "SI": 34,
+     "CY": 31,
+     "CN": 29,
+     "ZW": 28,
+     "EG": 23,
+     "LV": 23,
+     "MA": 22,
+     "DO": 20,
+     "ME": 20,
+     "GE": 19,
+     "JP": 19,
+     "AU": 17,
+     "MD": 17,
+     "AL": 16,
+     "TN": 15,
+     "SA": 15,
+     "RS": 15,
+     "MV": 13,
+     "NZ": 13,
+     "VN": 13,
+     "TH": 11,
+     "MX": 11,
+     "ZA": 10,
+     "BR": 9,
+     "BA": 8,
+     "MK": 8,
+     "MU": 7,
+     "QA": 7,
+     "RU": 6,
+     "AR": 6,
+     "TZ": 6,
+     "BS": 6,
+     "JO": 6,
+     "AE": 6,
+     "CL": 5,
+     "EC": 5,
+     "FK": 4,
+     "SC": 4,
+     "FO": 4,
+     "LK": 4,
+     "SY": 4,
+     "AD": 4,
+     "UZ": 3,
+     "IL": 3,
+     "PH": 3,
+     "HN": 3,
+     "KP": 3,
+     "CU": 3,
+     "CV": 3,
+     "AF": 3,
+     "PK": 3,
+     "GI": 2,
+     "NP": 2,
+     "VA": 2,
+     "MY": 2,
+     "TW": 2,
+     "UG": 2,
+     "IN": 2,
+     "YE": 2,
+     "SM": 2,
+     "NA": 2,
+     "CR": 2,
+     "SD": 2,
+     "KE": 1,
+     "SV": 1,
+     "GD": 1,
+     "PA": 1,
+     "AZ": 1,
+     "VC": 1,
+     "AM": 1,
+     "MC": 1,
+     "BM": 1,
+     "TT": 1,
+     "GL": 1,
+     "CO": 1,
+     "NI": 1,
+     "GT": 1,
+     "PG": 1,
+     "LA": 1,
+     "BW": 1,
+     "RW": 1,
+     "HK": 1,
+     "YT": 1,
+     "NU": 1,
+     "VI": 1,
+     "PR": 1
+    }
+   },
+   "country_raw": {
+    "presente": 198794,
+    "tipi": {
+     "string": 198794
+    },
+    "percentuale_dei_documenti": 99.848,
+    "lunghezza_testo_min_max": [
+     3,
+     38
+    ]
+   },
+   "date_created": {
+    "presente": 199096,
+    "tipi": {
+     "string": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "date": {
+     "min": "2005-08-14T00:00:00+02:00",
+     "max": "2026-10-27T23:10:04+01:00",
+     "scostamenti": {
+      "+02:00": 128765,
+      "+01:00": 66665,
+      "-05:00": 2236,
+      "-06:00": 895,
+      "+03:00": 535
+     }
+    }
+   },
+   "date_hidden": {
+    "presente": 199096,
+    "tipi": {
+     "string": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "date": {
+     "min": "0202-04-18T00:00:00+00:53",
+     "max": "2048-11-02T00:00:00+01:00",
+     "scostamenti": {
+      "+02:00": 131879,
+      "+01:00": 63679,
+      "-05:00": 2270,
+      "-06:00": 861,
+      "+03:00": 403,
+      "+00:53": 3,
+      "+01:24": 1
+     }
+    }
+   },
+   "description_length": {
+    "presente": 195877,
+    "tipi": {
+     "int": 195877
+    },
+    "percentuale_dei_documenti": 98.383,
+    "numeri": {
+     "n": 195877,
+     "min": 167,
+     "media": 2481.03,
+     "p50": 1515,
+     "p75": 2657,
+     "p90": 4486,
+     "p95": 6364,
+     "p99": 13009,
+     "p99_9": 46599,
+     "max": 2762139
+    }
+   },
+   "difficulty": {
+    "presente": 199096,
+    "tipi": {
+     "double": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 199096,
+     "min": 1.0,
+     "media": 1.76,
+     "p50": 1.5,
+     "p75": 2.0,
+     "p90": 3.0,
+     "p95": 3.5,
+     "p99": 5.0,
+     "p99_9": 5.0,
+     "max": 5.0
+    },
+    "valori": {
+     "1.0": 62754,
+     "1.5": 58415,
+     "2.0": 39808,
+     "2.5": 14068,
+     "3.0": 12008,
+     "3.5": 4791,
+     "4.0": 3899,
+     "5.0": 2101,
+     "4.5": 1252
+    }
+   },
+   "founds": {
+    "presente": 199096,
+    "tipi": {
+     "int": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 199096,
+     "min": 0,
+     "media": 28.43,
+     "p50": 16,
+     "p75": 36,
+     "p90": 69,
+     "p95": 99,
+     "p99": 188,
+     "p99_9": 385,
+     "max": 1108
+    }
+   },
+   "gc_code": {
+    "presente": 58787,
+    "tipi": {
+     "string": 58787
+    },
+    "percentuale_dei_documenti": 29.527,
+    "lunghezza_testo_min_max": [
+     4,
+     7
+    ]
+   },
+   "geokrety": {
+    "presente": 10244,
+    "tipi": {
+     "array": 10244
+    },
+    "percentuale_dei_documenti": 5.145,
+    "elementi_nell_array": {
+     "n": 10244,
+     "min": 1,
+     "media": 2.02,
+     "p50": 1,
+     "p75": 2,
+     "p90": 3,
+     "p95": 5,
+     "p99": 14,
+     "p99_9": 60,
+     "max": 377
+    }
+   },
+   "geokrety[].gk_code": {
+    "presente": 20664,
+    "tipi": {
+     "string": 20664
+    },
+    "lunghezza_testo_min_max": [
+     6,
+     7
+    ]
+   },
+   "geokrety[].gk_id": {
+    "presente": 20664,
+    "tipi": {
+     "int": 20664
+    },
+    "numeri": {
+     "n": 20664,
+     "min": 4,
+     "media": 51321.98,
+     "p50": 51017,
+     "p75": 78691,
+     "p90": 91696,
+     "p95": 97339,
+     "p99": 107021,
+     "p99_9": 109785,
+     "max": 110602
+    }
+   },
+   "images_count": {
+    "presente": 97403,
+    "tipi": {
+     "int": 97403
+    },
+    "percentuale_dei_documenti": 48.923,
+    "numeri": {
+     "n": 97403,
+     "min": 1,
+     "media": 2.19,
+     "p50": 2,
+     "p75": 3,
+     "p90": 4,
+     "p95": 5,
+     "p99": 8,
+     "p99_9": 15,
+     "max": 92
+    }
+   },
+   "languages": {
+    "presente": 195877,
+    "tipi": {
+     "array": 195877
+    },
+    "percentuale_dei_documenti": 98.383,
+    "elementi_nell_array": {
+     "n": 195877,
+     "min": 1,
+     "media": 1.04,
+     "p50": 1,
+     "p75": 1,
+     "p90": 1,
+     "p95": 1,
+     "p99": 2,
+     "p99_9": 4,
+     "max": 12
+    }
+   },
+   "languages[]": {
+    "presente": 203291,
+    "tipi": {
+     "string": 203291
+    },
+    "lunghezza_testo_min_max": [
+     2,
+     2
+    ],
+    "valori": {
+     "pl": 106354,
+     "de": 81976,
+     "en": 11575,
+     "ro": 686,
+     "es": 631,
+     "fr": 565,
+     "da": 422,
+     "it": 272,
+     "nl": 212,
+     "bg": 103,
+     "pt": 94,
+     "tr": 79,
+     "cs": 69,
+     "lb": 39,
+     "dk": 31,
+     "hr": 30,
+     "zh": 24,
+     "hu": 23,
+     "no": 21,
+     "sv": 18,
+     "ru": 12,
+     "el": 9,
+     "eu": 8,
+     "sk": 8,
+     "ja": 7,
+     "sl": 6,
+     "ca": 6,
+     "eo": 5,
+     "fi": 2,
+     "lv": 2,
+     "lt": 1,
+     "et": 1
+    }
+   },
+   "last_found": {
+    "presente": 184481,
+    "tipi": {
+     "string": 184481
+    },
+    "percentuale_dei_documenti": 92.659,
+    "date": {
+     "min": "2000-01-01T00:00:00+01:00",
+     "max": "2026-10-31T16:21:00-05:00",
+     "scostamenti": {
+      "+02:00": 132484,
+      "+01:00": 50066,
+      "-05:00": 1342,
+      "-06:00": 438,
+      "+03:00": 151
+     }
+    }
+   },
+   "last_modified": {
+    "presente": 199096,
+    "tipi": {
+     "string": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "date": {
+     "min": "2005-08-21T12:31:44+02:00",
+     "max": "2026-10-31T22:37:23+02:00",
+     "scostamenti": {
+      "+02:00": 131466,
+      "+01:00": 63993,
+      "-05:00": 2263,
+      "-06:00": 868,
+      "+03:00": 506
+     }
+    }
+   },
+   "location": {
+    "presente": 198986,
+    "tipi": {
+     "object": 198986
+    },
+    "percentuale_dei_documenti": 99.945
+   },
+   "location.coordinates": {
+    "presente": 198986,
+    "tipi": {
+     "array": 198986
+    },
+    "elementi_nell_array": {
+     "n": 198986,
+     "min": 2,
+     "media": 2.0,
+     "p50": 2,
+     "p75": 2,
+     "p90": 2,
+     "p95": 2,
+     "p99": 2,
+     "p99_9": 2,
+     "max": 2
+    },
+    "coordinate": {
+     "non_di_due_numeri": 0,
+     "lon": [
+      -170.0,
+      178.179917
+     ],
+     "lat": [
+      -89.9975,
+      89.014083
+     ]
+    }
+   },
+   "location.type": {
+    "presente": 198986,
+    "tipi": {
+     "string": 198986
+    },
+    "lunghezza_testo_min_max": [
+     5,
+     5
+    ],
+    "valori": {
+     "Point": 198986
+    }
+   },
+   "name": {
+    "presente": 198786,
+    "tipi": {
+     "string": 198786
+    },
+    "percentuale_dei_documenti": 99.844,
+    "lunghezza_testo_min_max": [
+     1,
+     93
+    ]
+   },
+   "needs_maintenance": {
+    "presente": 199096,
+    "tipi": {
+     "bool": 199096
+    },
+    "percentuale_dei_documenti": 100.0
+   },
+   "node": {
+    "presente": 199096,
+    "tipi": {
+     "string": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     2,
+     2
+    ],
+    "valori": {
+     "PL": 107813,
+     "DE": 87430,
+     "US": 3131,
+     "RO": 722
+    }
+   },
+   "notfounds": {
+    "presente": 199096,
+    "tipi": {
+     "int": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 199096,
+     "min": 0,
+     "media": 0.98,
+     "p50": 0,
+     "p75": 1,
+     "p90": 3,
+     "p95": 5,
+     "p99": 9,
+     "p99_9": 18,
+     "max": 43
+    }
+   },
+   "owner_id": {
+    "presente": 199096,
+    "tipi": {
+     "string": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     32,
+     32
+    ]
+   },
+   "protection_areas": {
+    "presente": 29904,
+    "tipi": {
+     "array": 29904
+    },
+    "percentuale_dei_documenti": 15.02,
+    "elementi_nell_array": {
+     "n": 29904,
+     "min": 1,
+     "media": 1.49,
+     "p50": 1,
+     "p75": 2,
+     "p90": 3,
+     "p95": 3,
+     "p99": 4,
+     "p99_9": 5,
+     "max": 6
+    }
+   },
+   "protection_areas[].name": {
+    "presente": 44315,
+    "tipi": {
+     "string": 44315
+    },
+    "lunghezza_testo_min_max": [
+     3,
+     150
+    ]
+   },
+   "protection_areas[].type": {
+    "presente": 44522,
+    "tipi": {
+     "string": 44522
+    },
+    "lunghezza_testo_min_max": [
+     9,
+     30
+    ],
+    "valori": {
+     "Landschaftsschutzgebiet": 15977,
+     "Naturpark": 10283,
+     "FFH-Gebiet": 5945,
+     "Vogelschutzgebiet": 3474,
+     "Natura 2000": 3396,
+     "Naturschutzgebiet": 2288,
+     "Park narodowy lub krajobrazowy": 1961,
+     "Biosphärenreservat": 942,
+     "Nationalpark": 256
+    }
+   },
+   "quality_flags": {
+    "presente": 790,
+    "tipi": {
+     "array": 790
+    },
+    "percentuale_dei_documenti": 0.397,
+    "elementi_nell_array": {
+     "n": 790,
+     "min": 1,
+     "media": 1.02,
+     "p50": 1,
+     "p75": 1,
+     "p90": 1,
+     "p95": 1,
+     "p99": 2,
+     "p99_9": 3,
+     "max": 3
+    }
+   },
+   "quality_flags[]": {
+    "presente": 808,
+    "tipi": {
+     "string": 808
+    },
+    "lunghezza_testo_min_max": [
+     12,
+     23
+    ],
+    "valori": {
+     "name_missing": 310,
+     "country_missing": 302,
+     "location_zero": 110,
+     "date_hidden_before_2000": 51,
+     "date_hidden_after_dump": 26,
+     "country_unmapped": 9
+    }
+   },
+   "rating": {
+    "presente": 98483,
+    "tipi": {
+     "int": 98483
+    },
+    "percentuale_dei_documenti": 49.465,
+    "numeri": {
+     "n": 98483,
+     "min": 1,
+     "media": 4.47,
+     "p50": 5,
+     "p75": 5,
+     "p90": 5,
+     "p95": 5,
+     "p99": 5,
+     "p99_9": 5,
+     "max": 5
+    },
+    "valori": {
+     "5": 54305,
+     "4": 36876,
+     "3": 6995,
+     "2": 256,
+     "1": 51
+    }
+   },
+   "rating_votes": {
+    "presente": 199096,
+    "tipi": {
+     "int": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 199096,
+     "min": 0,
+     "media": 15.46,
+     "p50": 2,
+     "p75": 21,
+     "p90": 45,
+     "p95": 66,
+     "p99": 125,
+     "p99_9": 241,
+     "max": 643
+    }
+   },
+   "recommendations": {
+    "presente": 199096,
+    "tipi": {
+     "int": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 199096,
+     "min": 0,
+     "media": 1.44,
+     "p50": 0,
+     "p75": 1,
+     "p90": 3,
+     "p95": 7,
+     "p99": 25,
+     "p99_9": 65,
+     "max": 211
+    }
+   },
+   "req_passwd": {
+    "presente": 199096,
+    "tipi": {
+     "bool": 199096
+    },
+    "percentuale_dei_documenti": 100.0
+   },
+   "short_description": {
+    "presente": 115506,
+    "tipi": {
+     "string": 115506
+    },
+    "percentuale_dei_documenti": 58.015,
+    "lunghezza_testo_min_max": [
+     1,
+     120
+    ]
+   },
+   "size": {
+    "presente": 199096,
+    "tipi": {
+     "string": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     4,
+     7
+    ],
+    "valori": {
+     "micro": 85229,
+     "small": 56727,
+     "regular": 32681,
+     "none": 17249,
+     "large": 3964,
+     "other": 1236,
+     "nano": 1147,
+     "xlarge": 863
+    }
+   },
+   "state": {
+    "presente": 192749,
+    "tipi": {
+     "string": 192749
+    },
+    "percentuale_dei_documenti": 96.812,
+    "lunghezza_testo_min_max": [
+     1,
+     61
+    ]
+   },
+   "status": {
+    "presente": 199096,
+    "tipi": {
+     "string": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     8,
+     23
+    ],
+    "valori": {
+     "Archived": 103705,
+     "Available": 94549,
+     "Temporarily unavailable": 842
+    }
+   },
+   "terrain": {
+    "presente": 199096,
+    "tipi": {
+     "double": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 199096,
+     "min": 1.0,
+     "media": 1.74,
+     "p50": 1.5,
+     "p75": 2.0,
+     "p90": 3.0,
+     "p95": 3.5,
+     "p99": 5.0,
+     "p99_9": 5.0,
+     "max": 5.0
+    },
+    "valori": {
+     "1.0": 66049,
+     "1.5": 58932,
+     "2.0": 35028,
+     "2.5": 15049,
+     "3.0": 11854,
+     "3.5": 4816,
+     "4.0": 3689,
+     "5.0": 2513,
+     "4.5": 1166
+    }
+   },
+   "trip_distance": {
+    "presente": 40064,
+    "tipi": {
+     "int": 18632,
+     "double": 21432
+    },
+    "percentuale_dei_documenti": 20.123,
+    "numeri": {
+     "n": 40064,
+     "min": 0,
+     "media": 249611.89,
+     "p50": 1,
+     "p75": 2.5,
+     "p90": 5,
+     "p95": 8,
+     "p99": 32.7,
+     "p99_9": 600,
+     "max": 9999999999
+    }
+   },
+   "trip_time": {
+    "presente": 53203,
+    "tipi": {
+     "double": 40217,
+     "int": 12986
+    },
+    "percentuale_dei_documenti": 26.722,
+    "numeri": {
+     "n": 53203,
+     "min": 0.01,
+     "media": 5.92,
+     "p50": 0.5,
+     "p75": 1,
+     "p90": 2,
+     "p95": 3,
+     "p99": 10,
+     "p99_9": 99.98,
+     "max": 100000
+    }
+   },
+   "type": {
+    "presente": 199096,
+    "tipi": {
+     "string": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     3,
+     11
+    ],
+    "valori": {
+     "Traditional": 126346,
+     "Quiz": 20983,
+     "Multi": 18524,
+     "Other": 14349,
+     "Virtual": 9817,
+     "Event": 4971,
+     "Webcam": 2083,
+     "Moving": 1092,
+     "Own": 931
+    }
+   },
+   "url": {
+    "presente": 199096,
+    "tipi": {
+     "string": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     46,
+     51
+    ]
+   },
+   "watchers": {
+    "presente": 199096,
+    "tipi": {
+     "int": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 199096,
+     "min": -1,
+     "media": 1.65,
+     "p50": 1,
+     "p75": 2,
+     "p90": 4,
+     "p95": 6,
+     "p99": 11,
+     "p99_9": 20,
+     "max": 248
+    }
+   },
+   "willattends": {
+    "presente": 199096,
+    "tipi": {
+     "int": 199096
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 199096,
+     "min": 0,
+     "media": 0.12,
+     "p50": 0,
+     "p75": 0,
+     "p90": 0,
+     "p95": 0,
+     "p99": 3,
+     "p99_9": 23,
+     "max": 126
+    }
+   }
+  }
+ },
+ "logs": {
+  "documenti": 6403814,
+  "byte_per_riga_json": {
+   "n": 6403814,
+   "min": 217,
+   "media": 247.52,
+   "p50": 246,
+   "p75": 246,
+   "p90": 251,
+   "p95": 263,
+   "p99": 284,
+   "p99_9": 307,
+   "max": 326
+  },
+  "campi": {
+   "cache_code": {
+    "presente": 6403814,
+    "tipi": {
+     "string": 6403814
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     6,
+     7
+    ]
+   },
+   "comment_length": {
+    "presente": 6403814,
+    "tipi": {
+     "int": 6403814
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 6403814,
+     "min": 0,
+     "media": 171.63,
+     "p50": 98,
+     "p75": 201,
+     "p90": 377,
+     "p95": 556,
+     "p99": 1161,
+     "p99_9": 2732,
+     "max": 406722
+    }
+   },
+   "date": {
+    "presente": 6403814,
+    "tipi": {
+     "string": 6403814
+    },
+    "percentuale_dei_documenti": 100.0,
+    "date": {
+     "min": "1980-01-06T01:21:00+01:00",
+     "max": "2026-10-31T17:05:00+02:00",
+     "scostamenti": {
+      "+02:00": 4472563,
+      "+01:00": 1919857,
+      "-05:00": 7445,
+      "-06:00": 2517,
+      "+03:00": 1432
+     }
+    }
+   },
+   "date_created": {
+    "presente": 6403773,
+    "tipi": {
+     "string": 6403773
+    },
+    "percentuale_dei_documenti": 99.999,
+    "date": {
+     "min": "2005-08-14",
+     "max": "2026-10-31",
+     "scostamenti": {
+      "solo_giorno": 6403773
+     }
+    }
+   },
+   "images_count": {
+    "presente": 268903,
+    "tipi": {
+     "int": 268903
+    },
+    "percentuale_dei_documenti": 4.199,
+    "numeri": {
+     "n": 268903,
+     "min": 1,
+     "media": 1.36,
+     "p50": 1,
+     "p75": 1,
+     "p90": 2,
+     "p95": 3,
+     "p99": 5,
+     "p99_9": 10,
+     "max": 352
+    }
+   },
+   "location": {
+    "presente": 13759,
+    "tipi": {
+     "object": 13759
+    },
+    "percentuale_dei_documenti": 0.215
+   },
+   "location.coordinates": {
+    "presente": 13759,
+    "tipi": {
+     "array": 13759
+    },
+    "elementi_nell_array": {
+     "n": 13759,
+     "min": 2,
+     "media": 2.0,
+     "p50": 2,
+     "p75": 2,
+     "p90": 2,
+     "p95": 2,
+     "p99": 2,
+     "p99_9": 2,
+     "max": 2
+    },
+    "coordinate": {
+     "non_di_due_numeri": 0,
+     "lon": [
+      -87.769983,
+      160.0
+     ],
+     "lat": [
+      -80.0,
+      82.214217
+     ]
+    }
+   },
+   "location.type": {
+    "presente": 13759,
+    "tipi": {
+     "string": 13759
+    },
+    "lunghezza_testo_min_max": [
+     5,
+     5
+    ],
+    "valori": {
+     "Point": 13759
+    }
+   },
+   "log_id": {
+    "presente": 6403814,
+    "tipi": {
+     "string": 6403814
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     32,
+     32
+    ]
+   },
+   "needs_maintenance": {
+    "presente": 129165,
+    "tipi": {
+     "bool": 129165
+    },
+    "percentuale_dei_documenti": 2.017
+   },
+   "node": {
+    "presente": 6403814,
+    "tipi": {
+     "string": 6403814
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     2,
+     2
+    ],
+    "valori": {
+     "PL": 5053023,
+     "DE": 1338685,
+     "US": 9962,
+     "RO": 2144
+    }
+   },
+   "oc_team_entry": {
+    "presente": 55947,
+    "tipi": {
+     "bool": 55947
+    },
+    "percentuale_dei_documenti": 0.874
+   },
+   "quality_flags": {
+    "presente": 18,
+    "tipi": {
+     "array": 18
+    },
+    "percentuale_dei_documenti": 0.0,
+    "elementi_nell_array": {
+     "n": 18,
+     "min": 1,
+     "media": 1.0,
+     "p50": 1,
+     "p75": 1,
+     "p90": 1,
+     "p95": 1,
+     "p99": 1,
+     "p99_9": 1,
+     "max": 1
+    }
+   },
+   "quality_flags[]": {
+    "presente": 18,
+    "tipi": {
+     "string": 18
+    },
+    "lunghezza_testo_min_max": [
+     13,
+     16
+    ],
+    "valori": {
+     "location_zero": 11,
+     "date_before_2000": 7
+    }
+   },
+   "recommended": {
+    "presente": 6403814,
+    "tipi": {
+     "bool": 6403814
+    },
+    "percentuale_dei_documenti": 100.0
+   },
+   "type": {
+    "presente": 6403814,
+    "tipi": {
+     "string": 6403814
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     5,
+     23
+    ],
+    "valori": {
+     "Found it": 5627033,
+     "Comment": 230212,
+     "Didn't find it": 195229,
+     "Archived": 76910,
+     "Temporarily unavailable": 63130,
+     "Maintenance performed": 44236,
+     "Ready to search": 41723,
+     "Attended": 33154,
+     "Needs maintenance": 29356,
+     "Will attend": 24499,
+     "OC Team comment": 23066,
+     "Moved": 14687,
+     "Locked": 579
+    }
+   },
+   "user_id": {
+    "presente": 6403814,
+    "tipi": {
+     "string": 6403814
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     32,
+     32
+    ]
+   }
+  }
+ },
+ "users": {
+  "documenti": 143130,
+  "byte_per_riga_json": {
+   "n": 143130,
+   "min": 101,
+   "media": 178.2,
+   "p50": 180,
+   "p75": 182,
+   "p90": 182,
+   "p95": 183,
+   "p99": 185,
+   "p99_9": 188,
+   "max": 190
+  },
+  "campi": {
+   "caches_owned": {
+    "presente": 143130,
+    "tipi": {
+     "int": 143130
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 143130,
+     "min": 0,
+     "media": 1.39,
+     "p50": 0,
+     "p75": 0,
+     "p90": 1,
+     "p95": 4,
+     "p99": 23,
+     "p99_9": 169,
+     "max": 5757
+    }
+   },
+   "first_log": {
+    "presente": 138615,
+    "tipi": {
+     "string": 138615
+    },
+    "percentuale_dei_documenti": 96.846,
+    "date": {
+     "min": "2000-01-01T00:00:00+01:00",
+     "max": "2026-10-28T19:09:05+01:00",
+     "scostamenti": {
+      "+02:00": 96601,
+      "+01:00": 40922,
+      "-05:00": 740,
+      "-06:00": 308,
+      "+03:00": 44
+     }
+    }
+   },
+   "founds": {
+    "presente": 143130,
+    "tipi": {
+     "int": 143130
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 143130,
+     "min": 0,
+     "media": 39.31,
+     "p50": 3,
+     "p75": 10,
+     "p90": 39,
+     "p95": 94,
+     "p99": 538,
+     "p99_9": 4753,
+     "max": 40415
+    }
+   },
+   "last_log": {
+    "presente": 138615,
+    "tipi": {
+     "string": 138615
+    },
+    "percentuale_dei_documenti": 96.846,
+    "date": {
+     "min": "2002-11-27T14:50:00-06:00",
+     "max": "2026-10-31T17:05:00+02:00",
+     "scostamenti": {
+      "+02:00": 98601,
+      "+01:00": 38925,
+      "-05:00": 746,
+      "-06:00": 302,
+      "+03:00": 41
+     }
+    }
+   },
+   "logs_total": {
+    "presente": 143130,
+    "tipi": {
+     "int": 143130
+    },
+    "percentuale_dei_documenti": 100.0,
+    "numeri": {
+     "n": 143130,
+     "min": 0,
+     "media": 44.74,
+     "p50": 3,
+     "p75": 12,
+     "p90": 43,
+     "p95": 106,
+     "p99": 611,
+     "p99_9": 5492,
+     "max": 41589
+    }
+   },
+   "node": {
+    "presente": 143130,
+    "tipi": {
+     "string": 143130
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     2,
+     2
+    ],
+    "valori": {
+     "DE": 87068,
+     "PL": 54672,
+     "US": 1328,
+     "RO": 62
+    }
+   },
+   "user_id": {
+    "presente": 143130,
+    "tipi": {
+     "string": 143130
+    },
+    "percentuale_dei_documenti": 100.0,
+    "lunghezza_testo_min_max": [
+     32,
+     32
+    ]
+   }
+  }
+ },
+ "cache_e_log": {
+  "log_per_cache": {
+   "n": 199096,
+   "min": 0,
+   "media": 32.16,
+   "p50": 18,
+   "p75": 40,
+   "p90": 76,
+   "p95": 108,
+   "p99": 205,
+   "p99_9": 415,
+   "max": 1117,
+   "fasce": {
+    "0": 5583,
+    "1-10": 61937,
+    "11-50": 94350,
+    "51-100": 25584,
+    "101-500": 11548,
+    "501-1000": 90,
+    "1001-5000": 4,
+    ">5000": 0
+   }
+  },
+  "byte_dei_log_di_una_cache": {
+   "n": 199096,
+   "min": 0,
+   "media": 7961.35,
+   "p50": 4574,
+   "p75": 9927,
+   "p90": 18751,
+   "p95": 26669,
+   "p99": 50739,
+   "p99_9": 102322,
+   "max": 275126
+  },
+  "byte_di_cache_piu_tutti_i_suoi_log": {
+   "n": 199096,
+   "min": 549,
+   "media": 8814.26,
+   "p50": 5451,
+   "p75": 10812,
+   "p90": 19621,
+   "p95": 27528,
+   "p99": 51617,
+   "p99_9": 103420,
+   "max": 275905
+  },
+  "limite_documento_byte": 16777216,
+  "massimo_in_percentuale_del_limite": 1.645,
+  "cache_con_piu_log": [
+   {
+    "code": "OP18C6",
+    "type": "Virtual",
+    "log": 1117,
+    "byte_dei_log": 275126
+   },
+   {
+    "code": "OP0FC4",
+    "type": "Virtual",
+    "log": 1084,
+    "byte_dei_log": 265568
+   },
+   {
+    "code": "OC6E6B",
+    "type": "Event",
+    "log": 1053,
+    "byte_dei_log": 262387
+   },
+   {
+    "code": "OP1465",
+    "type": "Virtual",
+    "log": 1047,
+    "byte_dei_log": 257758
+   },
+   {
+    "code": "OP0C7D",
+    "type": "Virtual",
+    "log": 995,
+    "byte_dei_log": 243658
+   }
+  ],
+  "log_senza_codice_cache": 0,
+  "log_di_cache_assenti": 0,
+  "contatore_founds_rispetto_ai_log": {
+   "uguale_a_found_piu_attended": 199033,
+   "minore_dei_log": 59,
+   "maggiore_dei_log": 4
+  },
+  "contatore_notfounds_rispetto_ai_log": {
+   "uguale_ai_log": 199089,
+   "minore_dei_log": 7
+  }
+ },
+ "utenti_e_log": {
+  "log_per_utente": {
+   "n": 143130,
+   "min": 0,
+   "media": 44.74,
+   "p50": 3,
+   "p75": 12,
+   "p90": 43,
+   "p95": 106,
+   "p99": 611,
+   "p99_9": 5492,
+   "max": 41589,
+   "fasce": {
+    "0": 4515,
+    "1-10": 100527,
+    "11-50": 25309,
+    "51-100": 5313,
+    "101-500": 5733,
+    "501-1000": 800,
+    "1001-5000": 770,
+    ">5000": 163
+   }
+  },
+  "found_per_utente": {
+   "n": 143130,
+   "min": 0,
+   "media": 39.31,
+   "p50": 3,
+   "p75": 10,
+   "p90": 39,
+   "p95": 94,
+   "p99": 538,
+   "p99_9": 4753,
+   "max": 40415,
+   "fasce": {
+    "0": 10929,
+    "1-10": 96553,
+    "11-50": 23860,
+    "51-100": 5002,
+    "101-500": 5257,
+    "501-1000": 700,
+    "1001-5000": 692,
+    ">5000": 137
+   }
+  },
+  "utenti_senza_log": 4515,
+  "log_senza_utente": 0,
+  "coppie_utente_cache_con_piu_found": {
+   "coppie_con_piu_found": 8135,
+   "found_oltre_il_primo": 9528,
+   "found_oltre_il_primo_per_tipo_di_cache": {
+    "Traditional": 4914,
+    "Virtual": 2714,
+    "Multi": 1129,
+    "Quiz": 534,
+    "Webcam": 89,
+    "Other": 83,
+    "Moving": 63,
+    "Event": 2
+   }
+  }
+ },
+ "utenti_e_cache": {
+  "proprietari": 24573,
+  "cache_per_proprietario": {
+   "n": 24573,
+   "min": 1,
+   "media": 8.1,
+   "p50": 2,
+   "p75": 5,
+   "p90": 13,
+   "p95": 28,
+   "p99": 111,
+   "p99_9": 432,
+   "max": 5757,
+   "fasce": {
+    "0": 0,
+    "1-10": 21490,
+    "11-50": 2442,
+    "51-100": 358,
+    "101-500": 264,
+    "501-1000": 16,
+    "1001-5000": 2,
+    ">5000": 1
+   }
+  }
+ },
+ "cache_e_geokrety": {
+  "geokrety_distinti": 20664,
+  "geokrety_presenti_in_piu_cache": 0
+ },
+ "ricerca_per_caratteristiche": {
+  "combinazioni_paese_tipo_stato_distinte": 651,
+  "combinazioni_piu_frequenti": [
+   {
+    "country": "PL",
+    "type": "Traditional",
+    "status": "Available",
+    "cache": 47306
+   },
+   {
+    "country": "DE",
+    "type": "Traditional",
+    "status": "Archived",
+    "cache": 34033
+   },
+   {
+    "country": "PL",
+    "type": "Traditional",
+    "status": "Archived",
+    "cache": 26411
+   },
+   {
+    "country": "DE",
+    "type": "Multi",
+    "status": "Archived",
+    "cache": 11421
+   },
+   {
+    "country": "DE",
+    "type": "Traditional",
+    "status": "Available",
+    "cache": 9267
+   },
+   {
+    "country": "DE",
+    "type": "Quiz",
+    "status": "Archived",
+    "cache": 7677
+   },
+   {
+    "country": "PL",
+    "type": "Other",
+    "status": "Available",
+    "cache": 7471
+   },
+   {
+    "country": "PL",
+    "type": "Quiz",
+    "status": "Available",
+    "cache": 6746
+   },
+   {
+    "country": "PL",
+    "type": "Other",
+    "status": "Archived",
+    "cache": 4895
+   },
+   {
+    "country": "DE",
+    "type": "Virtual",
+    "status": "Available",
+    "cache": 4721
+   },
+   {
+    "country": "PL",
+    "type": "Quiz",
+    "status": "Archived",
+    "cache": 2883
+   },
+   {
+    "country": "DE",
+    "type": "Quiz",
+    "status": "Available",
+    "cache": 2706
+   },
+   {
+    "country": "DE",
+    "type": "Multi",
+    "status": "Available",
+    "cache": 2353
+   },
+   {
+    "country": "DE",
+    "type": "Event",
+    "status": "Archived",
+    "cache": 2318
+   },
+   {
+    "country": "PL",
+    "type": "Multi",
+    "status": "Archived",
+    "cache": 2145
+   },
+   {
+    "country": "PL",
+    "type": "Event",
+    "status": "Archived",
+    "cache": 2081
+   },
+   {
+    "country": "PL",
+    "type": "Multi",
+    "status": "Available",
+    "cache": 1395
+   },
+   {
+    "country": "AT",
+    "type": "Traditional",
+    "status": "Archived",
+    "cache": 1164
+   },
+   {
+    "country": "DE",
+    "type": "Virtual",
+    "status": "Archived",
+    "cache": 969
+   },
+   {
+    "country": "AT",
+    "type": "Traditional",
+    "status": "Available",
+    "cache": 856
+   }
+  ],
+  "cache_disponibili_per_paese": {
+   "PL": 64625,
+   "DE": 19858,
+   "US": 1762,
+   "AT": 1713,
+   "ES": 839,
+   "HU": 773,
+   "IT": 561,
+   "FR": 434,
+   "CZ": 423,
+   "RO": 350,
+   "HR": 343,
+   "CH": 308,
+   "SK": 254,
+   "NO": 229,
+   "CA": 222,
+   "GR": 184,
+   "None": 170,
+   "DK": 145,
+   "GB": 124,
+   "TR": 89
+  }
+ },
+ "log_nel_tempo": {
+  "log_senza_data": 0,
+  "log_con_data_segnalata_esclusi": 7,
+  "log_per_anno": {
+   "2000": 11,
+   "2001": 15,
+   "2002": 212,
+   "2003": 1470,
+   "2004": 4534,
+   "2005": 21444,
+   "2006": 55624,
+   "2007": 110394,
+   "2008": 183073,
+   "2009": 228890,
+   "2010": 218718,
+   "2011": 304292,
+   "2012": 345980,
+   "2013": 379437,
+   "2014": 494505,
+   "2015": 495202,
+   "2016": 427052,
+   "2017": 329242,
+   "2018": 339159,
+   "2019": 327616,
+   "2020": 341677,
+   "2021": 325586,
+   "2022": 308998,
+   "2023": 314568,
+   "2024": 299045,
+   "2025": 329595,
+   "2026": 217468
+  },
+  "found_it_per_anno": {
+   "2000": 10,
+   "2001": 14,
+   "2002": 207,
+   "2003": 1439,
+   "2004": 4450,
+   "2005": 20519,
+   "2006": 51576,
+   "2007": 100089,
+   "2008": 165037,
+   "2009": 204197,
+   "2010": 188769,
+   "2011": 264263,
+   "2012": 295061,
+   "2013": 324418,
+   "2014": 434100,
+   "2015": 433831,
+   "2016": 369463,
+   "2017": 285949,
+   "2018": 299067,
+   "2019": 288738,
+   "2020": 298397,
+   "2021": 286864,
+   "2022": 272701,
+   "2023": 279934,
+   "2024": 265742,
+   "2025": 299361,
+   "2026": 192830
+  },
+  "log_al_giorno_negli_ultimi_anni": {
+   "2024": {
+    "n": 366,
+    "min": 80,
+    "media": 817.06,
+    "p50": 579,
+    "p75": 1177,
+    "p90": 1717,
+    "p95": 2046,
+    "p99": 3276,
+    "p99_9": 4197,
+    "max": 4197,
+    "log_nell_anno": 299045,
+    "anno_completo": true
+   },
+   "2025": {
+    "n": 365,
+    "min": 114,
+    "media": 903.0,
+    "p50": 652,
+    "p75": 1243,
+    "p90": 1897,
+    "p95": 2130,
+    "p99": 3297,
+    "p99_9": 3791,
+    "max": 3791,
+    "log_nell_anno": 329595,
+    "anno_completo": true,
+    "per_mese": {
+     "01": 21778,
+     "02": 22569,
+     "03": 28883,
+     "04": 25942,
+     "05": 33094,
+     "06": 34936,
+     "07": 38501,
+     "08": 40599,
+     "09": 25596,
+     "10": 18918,
+     "11": 23172,
+     "12": 15607
+    }
+   },
+   "2026": {
+    "n": 304,
+    "min": 0,
+    "media": 715.36,
+    "p50": 538,
+    "p75": 963,
+    "p90": 1507,
+    "p95": 1769,
+    "p99": 2646,
+    "p99_9": 3363,
+    "max": 3363,
+    "log_nell_anno": 217468,
+    "anno_completo": false,
+    "fino_al": "2026-10-31"
+   }
+  }
+ }
+}

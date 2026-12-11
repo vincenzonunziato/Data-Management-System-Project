@@ -1,0 +1,137 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "geocaching.gk_moves",
+    "parsedQuery": {
+      "location": {
+        "$geoWithin": {
+          "$centerSphere": [
+            [
+              14.51192,
+              53.545
+            ],
+            0.0007839325190887568
+          ]
+        }
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "F9BC95BE",
+    "planCacheShapeHash": "F9BC95BE",
+    "planCacheKey": "FA0FC8CF",
+    "optimizationTimeMillis": 8,
+    "optimizationTimeMicros": 8707,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "LIMIT",
+      "limitAmount": 20,
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "location": {
+            "$geoWithin": {
+              "$centerSphere": [
+                [
+                  14.51192,
+                  53.545
+                ],
+                0.0007839325190887568
+              ]
+            }
+          }
+        },
+        "nss": "geocaching.gk_moves",
+        "direction": "forward"
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 20,
+    "executionTimeMillis": 31,
+    "executionTimeMicros": 31757,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 3048,
+    "executionStages": {
+      "isCached": false,
+      "stage": "LIMIT",
+      "nReturned": 20,
+      "executionTimeMillisEstimate": 21,
+      "works": 3049,
+      "advanced": 20,
+      "needTime": 3028,
+      "needYield": 0,
+      "saveState": 1,
+      "restoreState": 1,
+      "isEOF": 1,
+      "limitAmount": 20,
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "location": {
+            "$geoWithin": {
+              "$centerSphere": [
+                [
+                  14.51192,
+                  53.545
+                ],
+                0.0007839325190887568
+              ]
+            }
+          }
+        },
+        "nReturned": 20,
+        "executionTimeMillisEstimate": 21,
+        "works": 3048,
+        "advanced": 20,
+        "needTime": 3028,
+        "needYield": 0,
+        "saveState": 1,
+        "restoreState": 1,
+        "isEOF": 0,
+        "nss": "geocaching.gk_moves",
+        "direction": "forward",
+        "docsExamined": 3048,
+        "seeks": 0
+      }
+    }
+  },
+  "queryShapeHash": "4417F89658A62367BCC286F71006AB69E06BC3B566BE42329247736561A568C1",
+  "command": {
+    "find": "gk_moves",
+    "filter": {
+      "location": {
+        "$geoWithin": {
+          "$centerSphere": [
+            [
+              14.51192,
+              53.545
+            ],
+            0.0007839325190887568
+          ]
+        }
+      }
+    },
+    "limit": 20,
+    "$db": "geocaching"
+  },
+  "serverInfo": {
+    "host": "MichelePC",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

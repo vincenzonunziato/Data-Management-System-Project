@@ -1,0 +1,689 @@
+{
+ "script": "misura_query.js",
+ "eseguito_il": {
+  "$date": "2026-12-10T10:00:19.841Z"
+ },
+ "server": "9.0.4",
+ "database": "geocaching_hw2",
+ "ripetizioni": 3,
+ "indici": {
+  "caches": [
+   "_id_",
+   "op1_status_location",
+   "op5_country_status_type_rec_founds_diff_terr"
+  ],
+  "logs": [
+   "_id_",
+   "op2_cache_code_date_id",
+   "op4_user_id_date_id"
+  ],
+  "users": [
+   "_id_"
+  ],
+  "geokrety": [
+   "_id_",
+   "idx_geokrety_gk_code_unique"
+  ],
+  "gk_moves": [
+   "_id_",
+   "idx_gk_moves_gk_id_date",
+   "idx_gk_moves_user_id_date",
+   "idx_gk_moves_location_2dsphere"
+  ],
+  "gk_users": [
+   "_id_",
+   "idx_gk_users_user_id_unique"
+  ],
+  "osm_links": [
+   "_id_",
+   "idx_osm_links_country_cat_dist"
+  ]
+ },
+ "misure": {
+  "A-OP1": {
+   "ms_mediana": 7,
+   "ms_esecuzioni": [
+    9,
+    7,
+    6
+   ],
+   "righe": 20,
+   "explain": {
+    "find": {
+     "file": "explain/A-OP1__find.json",
+     "stage": [
+      "LIMIT",
+      "PROJECTION_SIMPLE",
+      "GEO_NEAR_2DSPHERE",
+      "FETCH",
+      "IXSCAN",
+      "FETCH",
+      "IXSCAN"
+     ],
+     "indici": [
+      "op1_status_location"
+     ],
+     "chiavi_esaminate": 276,
+     "documenti_esaminati": 221,
+     "collection_scan": 0,
+     "n_restituiti": 20
+    }
+   },
+   "file_risultati": "risultati/A-OP1.json"
+  },
+  "A-OP2": {
+   "ms_mediana": 4,
+   "ms_esecuzioni": [
+    4,
+    5,
+    4
+   ],
+   "righe": 1,
+   "explain": {
+    "find": {
+     "file": "explain/A-OP2__find.json",
+     "stage": [
+      "PROJECTION_DEFAULT",
+      "IDHACK"
+     ],
+     "indici": [],
+     "chiavi_esaminate": 1,
+     "documenti_esaminati": 1,
+     "collection_scan": 0,
+     "n_restituiti": 1
+    }
+   },
+   "file_risultati": "risultati/A-OP2.json"
+  },
+  "A-OP4": {
+   "ms_mediana": 6,
+   "ms_esecuzioni": [
+    7,
+    6,
+    6
+   ],
+   "righe": 21,
+   "explain": {
+    "utente": {
+     "file": "explain/A-OP4__utente.json",
+     "stage": [
+      "EXPRESS_IXSCAN"
+     ],
+     "indici": [
+      "_id_"
+     ],
+     "chiavi_esaminate": 1,
+     "documenti_esaminati": 1,
+     "collection_scan": 0,
+     "n_restituiti": 1
+    },
+    "storico": {
+     "file": "explain/A-OP4__storico.json",
+     "stage": [
+      "LIMIT",
+      "PROJECTION_SIMPLE",
+      "FETCH",
+      "IXSCAN"
+     ],
+     "indici": [
+      "op4_user_id_date_id"
+     ],
+     "chiavi_esaminate": 20,
+     "documenti_esaminati": 20,
+     "collection_scan": 0,
+     "n_restituiti": 20
+    }
+   },
+   "file_risultati": "risultati/A-OP4.json"
+  },
+  "A2": {
+   "ms_mediana": 8328,
+   "ms_esecuzioni": [
+    9939,
+    7783,
+    8328
+   ],
+   "righe": 10,
+   "explain": {
+    "aggregate": {
+     "file": "explain/A2__aggregate.json",
+     "stage": [
+      "GROUP",
+      "COLLSCAN",
+      "$lookup",
+      "$group",
+      "$sort"
+     ],
+     "indici": [
+      "_id_"
+     ],
+     "chiavi_esaminate": 51738,
+     "documenti_esaminati": 6455552,
+     "collection_scan": 1
+    }
+   },
+   "file_risultati": "risultati/A2.json"
+  },
+  "B-OP1": {
+   "ms_mediana": 3,
+   "ms_esecuzioni": [
+    2,
+    4,
+    3
+   ],
+   "righe": 5,
+   "explain": {
+    "find": {
+     "file": "explain/B-OP1__find.json",
+     "stage": [
+      "PROJECTION_SIMPLE",
+      "SKIP",
+      "SORT",
+      "FETCH",
+      "IXSCAN"
+     ],
+     "indici": [
+      "idx_gk_moves_gk_id_date"
+     ],
+     "chiavi_esaminate": 67,
+     "documenti_esaminati": 67,
+     "collection_scan": 0,
+     "n_restituiti": 5
+    }
+   },
+   "file_risultati": "risultati/B-OP1.json"
+  },
+  "B-OP2": {
+   "ms_mediana": 107,
+   "ms_esecuzioni": [
+    107,
+    106,
+    119
+   ],
+   "righe": 5,
+   "explain": {
+    "find": {
+     "file": "explain/B-OP2__find.json",
+     "stage": [
+      "PROJECTION_DEFAULT",
+      "SORT",
+      "FETCH",
+      "IXSCAN"
+     ],
+     "indici": [
+      "idx_gk_moves_location_2dsphere"
+     ],
+     "chiavi_esaminate": 18407,
+     "documenti_esaminati": 18379,
+     "collection_scan": 0,
+     "n_restituiti": 5
+    }
+   },
+   "file_risultati": "risultati/B-OP2.json"
+  },
+  "AGG2": {
+   "ms_mediana": 288,
+   "ms_esecuzioni": [
+    308,
+    288,
+    288
+   ],
+   "righe": 5,
+   "explain": {
+    "aggregate": {
+     "file": "explain/AGG2__aggregate.json",
+     "stage": [
+      "PROJECTION_SIMPLE",
+      "SORT",
+      "FETCH",
+      "IXSCAN",
+      "$lookup",
+      "$project"
+     ],
+     "indici": [
+      "idx_gk_moves_user_id_date"
+     ],
+     "chiavi_esaminate": 322,
+     "documenti_esaminati": 555852,
+     "collection_scan": 5
+    }
+   },
+   "file_risultati": "risultati/AGG2.json"
+  },
+  "G1_tipica": {
+   "ms_mediana": 17390,
+   "ms_esecuzioni": [
+    17910,
+    17390,
+    15286
+   ],
+   "righe": 10,
+   "explain": {
+    "utenti": {
+     "file": "explain/G1_tipica__utenti.json",
+     "stage": [
+      "FETCH",
+      "IXSCAN"
+     ],
+     "indici": [
+      "op2_cache_code_date_id"
+     ],
+     "chiavi_esaminate": 33,
+     "documenti_esaminati": 33,
+     "collection_scan": 0,
+     "n_restituiti": 33
+    },
+    "cache_comuni": {
+     "file": "explain/G1_tipica__cache_comuni.json",
+     "stage": [
+      "GROUP",
+      "GROUP",
+      "FETCH",
+      "IXSCAN",
+      "$lookup",
+      "$sort",
+      "$project"
+     ],
+     "indici": [
+      "op4_user_id_date_id",
+      "_id_"
+     ],
+     "chiavi_esaminate": 762434,
+     "documenti_esaminati": 417684,
+     "collection_scan": 0
+    }
+   },
+   "file_risultati": "risultati/G1_tipica.json"
+  },
+  "G1_pesante": {
+   "ms_mediana": 59796,
+   "ms_esecuzioni": [
+    56917,
+    59796,
+    60202
+   ],
+   "righe": 10,
+   "explain": {
+    "utenti": {
+     "file": "explain/G1_pesante__utenti.json",
+     "stage": [
+      "FETCH",
+      "IXSCAN"
+     ],
+     "indici": [
+      "op2_cache_code_date_id"
+     ],
+     "chiavi_esaminate": 1117,
+     "documenti_esaminati": 1117,
+     "collection_scan": 0,
+     "n_restituiti": 1108
+    },
+    "cache_comuni": {
+     "file": "explain/G1_pesante__cache_comuni.json",
+     "stage": [
+      "GROUP",
+      "GROUP",
+      "FETCH",
+      "IXSCAN",
+      "$lookup",
+      "$sort",
+      "$project"
+     ],
+     "indici": [
+      "op4_user_id_date_id",
+      "_id_"
+     ],
+     "chiavi_esaminate": 2265777,
+     "documenti_esaminati": 2264676,
+     "collection_scan": 0
+    }
+   },
+   "file_risultati": "risultati/G1_pesante.json"
+  },
+  "G2_tipico": {
+   "ms_mediana": 13,
+   "ms_esecuzioni": [
+    13,
+    11,
+    15
+   ],
+   "righe": 60,
+   "explain": {
+    "viaggio": {
+     "file": "explain/G2_tipico__viaggio.json",
+     "stage": [
+      "SORT",
+      "PROJECTION_SIMPLE",
+      "FETCH",
+      "IXSCAN",
+      "$lookup",
+      "$project"
+     ],
+     "indici": [
+      "idx_gk_moves_gk_id_date",
+      "_id_"
+     ],
+     "chiavi_esaminate": 127,
+     "documenti_esaminati": 127,
+     "collection_scan": 0
+    }
+   },
+   "file_risultati": "risultati/G2_tipico.json"
+  },
+  "G2_pesante": {
+   "ms_mediana": 71,
+   "ms_esecuzioni": [
+    54,
+    75,
+    71
+   ],
+   "righe": 420,
+   "explain": {
+    "viaggio": {
+     "file": "explain/G2_pesante__viaggio.json",
+     "stage": [
+      "SORT",
+      "PROJECTION_SIMPLE",
+      "FETCH",
+      "IXSCAN",
+      "$lookup",
+      "$project"
+     ],
+     "indici": [
+      "idx_gk_moves_gk_id_date",
+      "_id_"
+     ],
+     "chiavi_esaminate": 4174,
+     "documenti_esaminati": 4174,
+     "collection_scan": 0
+    }
+   },
+   "file_risultati": "risultati/G2_pesante.json"
+  },
+  "G3_raggiungibili": {
+   "ms_mediana": 5,
+   "ms_esecuzioni": [
+    5,
+    4,
+    6
+   ],
+   "righe": 1,
+   "explain": {
+    "graphLookup": {
+     "file": "explain/G3_raggiungibili__graphLookup.json",
+     "stage": [
+      "EXPRESS_IXSCAN",
+      "$graphLookup",
+      "$project"
+     ],
+     "indici": [
+      "_id_"
+     ],
+     "chiavi_esaminate": 1,
+     "documenti_esaminati": 1,
+     "collection_scan": 0
+    }
+   },
+   "file_risultati": "risultati/G3_raggiungibili.json"
+  },
+  "G3_cammino": {
+   "ms_mediana": 55,
+   "ms_esecuzioni": [
+    51,
+    55,
+    68
+   ],
+   "righe": 1,
+   "explain": {
+    "graphLookup": {
+     "file": "explain/G3_cammino__graphLookup.json",
+     "stage": [
+      "EXPRESS_IXSCAN",
+      "$graphLookup",
+      "$project"
+     ],
+     "indici": [
+      "_id_"
+     ],
+     "chiavi_esaminate": 1,
+     "documenti_esaminati": 1,
+     "collection_scan": 0
+    }
+   },
+   "file_risultati": "risultati/G3_cammino.json"
+  },
+  "G4_tipico": {
+   "ms_mediana": 82,
+   "ms_esecuzioni": [
+    81,
+    83,
+    82
+   ],
+   "righe": 5,
+   "explain": {
+    "geokrety": {
+     "file": "explain/G4_tipico__geokrety.json",
+     "stage": [
+      "PROJECTION_SIMPLE",
+      "COLLSCAN"
+     ],
+     "indici": [],
+     "chiavi_esaminate": 0,
+     "documenti_esaminati": 111106,
+     "collection_scan": 1,
+     "n_restituiti": 3
+    },
+    "permanenze": {
+     "file": "explain/G4_tipico__permanenze.json",
+     "stage": [
+      "PROJECTION_SIMPLE",
+      "FETCH",
+      "IXSCAN",
+      "$lookup",
+      "$set",
+      "$lookup",
+      "$project",
+      "$match",
+      "$sort"
+     ],
+     "indici": [
+      "idx_gk_moves_gk_id_date",
+      "op2_cache_code_date_id"
+     ],
+     "chiavi_esaminate": 180,
+     "documenti_esaminati": 178,
+     "collection_scan": 0
+    }
+   },
+   "file_risultati": "risultati/G4_tipico.json"
+  },
+  "G4_pesante": {
+   "ms_mediana": 3649,
+   "ms_esecuzioni": [
+    3777,
+    3649,
+    3527
+   ],
+   "righe": 20,
+   "explain": {
+    "geokrety": {
+     "file": "explain/G4_pesante__geokrety.json",
+     "stage": [
+      "PROJECTION_SIMPLE",
+      "COLLSCAN"
+     ],
+     "indici": [],
+     "chiavi_esaminate": 0,
+     "documenti_esaminati": 111106,
+     "collection_scan": 1,
+     "n_restituiti": 2325
+    },
+    "permanenze": {
+     "file": "explain/G4_pesante__permanenze.json",
+     "stage": [
+      "PROJECTION_SIMPLE",
+      "FETCH",
+      "IXSCAN",
+      "$lookup",
+      "$set",
+      "$lookup",
+      "$project",
+      "$match",
+      "$sort"
+     ],
+     "indici": [
+      "idx_gk_moves_gk_id_date",
+      "op2_cache_code_date_id"
+     ],
+     "chiavi_esaminate": 354161,
+     "documenti_esaminati": 353955,
+     "collection_scan": 0
+    }
+   },
+   "file_risultati": "risultati/G4_pesante.json"
+  }
+ },
+ "gk_hops": {
+  "documenti": 260071,
+  "secondi_per_costruirla": 44.725,
+  "impronta": {
+   "archi": 260071,
+   "somma_geokrety": 2231044,
+   "somma_passaggi": 2236164,
+   "sha256": "28b938f69bb67fed2f1d1916025b783fd30e6f1f77ef01f7ebc2ebbb6f0d0281"
+  }
+ },
+ "indici_extra": {
+  "indici": [
+   "geokrety.gk_id (extra_gk_id)",
+   "geokrety.owner_id (extra_owner_id)"
+  ],
+  "misure": {
+   "AGG2": {
+    "ms_mediana": 7,
+    "ms_esecuzioni": [
+     8,
+     7,
+     6
+    ],
+    "righe": 5,
+    "explain": {
+     "aggregate": {
+      "file": "explain/AGG2_indici_extra__aggregate.json",
+      "stage": [
+       "PROJECTION_SIMPLE",
+       "SORT",
+       "FETCH",
+       "IXSCAN",
+       "$lookup",
+       "$project"
+      ],
+      "indici": [
+       "idx_gk_moves_user_id_date",
+       "extra_gk_id"
+      ],
+      "chiavi_esaminate": 327,
+      "documenti_esaminati": 327,
+      "collection_scan": 0
+     }
+    }
+   },
+   "G4_tipico": {
+    "ms_mediana": 14,
+    "ms_esecuzioni": [
+     15,
+     14,
+     14
+    ],
+    "righe": 5,
+    "explain": {
+     "geokrety": {
+      "file": "explain/G4_tipico_indici_extra__geokrety.json",
+      "stage": [
+       "PROJECTION_SIMPLE",
+       "FETCH",
+       "IXSCAN"
+      ],
+      "indici": [
+       "extra_owner_id"
+      ],
+      "chiavi_esaminate": 3,
+      "documenti_esaminati": 3,
+      "collection_scan": 0,
+      "n_restituiti": 3
+     },
+     "permanenze": {
+      "file": "explain/G4_tipico_indici_extra__permanenze.json",
+      "stage": [
+       "PROJECTION_SIMPLE",
+       "FETCH",
+       "IXSCAN",
+       "$lookup",
+       "$set",
+       "$lookup",
+       "$project",
+       "$match",
+       "$sort"
+      ],
+      "indici": [
+       "idx_gk_moves_gk_id_date",
+       "op2_cache_code_date_id"
+      ],
+      "chiavi_esaminate": 180,
+      "documenti_esaminati": 178,
+      "collection_scan": 0
+     }
+    }
+   },
+   "G4_pesante": {
+    "ms_mediana": 3520,
+    "ms_esecuzioni": [
+     3509,
+     3556,
+     3520
+    ],
+    "righe": 20,
+    "explain": {
+     "geokrety": {
+      "file": "explain/G4_pesante_indici_extra__geokrety.json",
+      "stage": [
+       "PROJECTION_SIMPLE",
+       "FETCH",
+       "IXSCAN"
+      ],
+      "indici": [
+       "extra_owner_id"
+      ],
+      "chiavi_esaminate": 2325,
+      "documenti_esaminati": 2325,
+      "collection_scan": 0,
+      "n_restituiti": 2325
+     },
+     "permanenze": {
+      "file": "explain/G4_pesante_indici_extra__permanenze.json",
+      "stage": [
+       "PROJECTION_SIMPLE",
+       "FETCH",
+       "IXSCAN",
+       "$lookup",
+       "$set",
+       "$lookup",
+       "$project",
+       "$match",
+       "$sort"
+      ],
+      "indici": [
+       "idx_gk_moves_gk_id_date",
+       "op2_cache_code_date_id"
+      ],
+      "chiavi_esaminate": 354161,
+      "documenti_esaminati": 353955,
+      "collection_scan": 0
+     }
+    }
+   }
+  },
+  "secondi_extra_gk_id": 0.341,
+  "secondi_extra_owner_id": 0.33
+ }
+}

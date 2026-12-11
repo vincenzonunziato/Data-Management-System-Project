@@ -1,0 +1,49 @@
+{
+ "righe_per_file": {
+  "oc_users.csv (OcUser)": 143130,
+  "gk_users.csv (GkUser)": 28385,
+  "geokrety.csv (GeoKret)": 111106,
+  "gk_owns.csv (OWNS)": 110349,
+  "gk_holds.csv (HOLDS)": 32158,
+  "caches.csv (Cache)": 199096,
+  "oc_owns.csv (OWNS)": 199096,
+  "in_cache.csv (IN_CACHE)": 20663,
+  "logged.csv (LOGGED)": 6403814,
+  "moves.csv (Move)": 3190978,
+  "of.csv (OF)": 3190978,
+  "next.csv (NEXT)": 3094909,
+  "made.csv (MADE)": 517396,
+  "at.csv (AT)": 2355267,
+  "gk_hop.csv (GK_HOP)": 260071,
+  "osm_features.csv (OsmFeature)": 20867,
+  "near.csv (NEAR)": 26634
+ },
+ "nodi": 3693562,
+ "relazioni": 16211335,
+ "righe_non_scritte": {
+  "IN_CACHE: gk_id senza GeoKret": 1,
+  "NEAR: collegamento OSM senza cache": 16786,
+  "OWNS (GkUser): GeoKret senza owner_id": 757
+ },
+ "note": {
+  "date in millisecondi convertite": 26,
+  "NEAR doppie (stessa cache, elemento e categoria): tenuta la distanza minore": 639,
+  "passaggi tra cache diverse (prima di unire le coppie)": 2236164
+ },
+ "catena_dei_movimenti": {
+  "movimenti": 3190978,
+  "geokret_con_movimenti": 96069,
+  "seq_diversi_da_1_n": 0,
+  "relazioni_next_attese": 3094909,
+  "next_con_data_precedente": 0
+ },
+ "secondi_per_collezione": {
+  "users": 16.0,
+  "gk_users": 2.2,
+  "geokrety": 45.4,
+  "caches": 96.9,
+  "logs": 322.7,
+  "gk_moves": 284.0,
+  "osm_links": 4.7
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "database": "geocaching_hw2",
+ "versione_server": "9.0.4",
+ "import": {},
+ "controlli": {
+  "users": {
+   "documenti": 143130,
+   "attesi_homework_1": 143130,
+   "uguali": true,
+   "first_log di tipo date": 138615,
+   "first_log di tipo string": 0
+  },
+  "caches": {
+   "documenti": 199096,
+   "attesi_homework_1": 199096,
+   "uguali": true,
+   "date_hidden di tipo date": 199096,
+   "date_hidden di tipo string": 0
+  },
+  "logs": {
+   "documenti": 6403814,
+   "attesi_homework_1": 6403814,
+   "uguali": true,
+   "date di tipo date": 6403814,
+   "date di tipo string": 0
+  },
+  "gk_users": {
+   "documenti": 28385,
+   "attesi_homework_1": 28385,
+   "uguali": true,
+   "first_move di tipo date": 25236,
+   "first_move di tipo string": 0
+  },
+  "geokrety": {
+   "documenti": 111106,
+   "attesi_homework_1": 111106,
+   "uguali": true,
+   "date_created di tipo date": 111106,
+   "date_created di tipo string": 0
+  },
+  "gk_moves": {
+   "documenti": 3190978,
+   "attesi_homework_1": 3190978,
+   "uguali": true,
+   "date di tipo date": 3190978,
+   "date di tipo string": 0
+  },
+  "osm_links": {
+   "documenti": 44059,
+   "attesi_homework_1": 44059,
+   "uguali": true
+  }
+ },
+ "indici": [
+  {
+   "gruppo": "A",
+   "collezione": "caches",
+   "nome": "op1_status_location",
+   "esito": "già presente",
+   "secondi": 0.0
+  },
+  {
+   "gruppo": "A",
+   "collezione": "logs",
+   "nome": "op2_cache_code_date_id",
+   "esito": "già presente",
+   "secondi": 0.0
+  },
+  {
+   "gruppo": "A",
+   "collezione": "logs",
+   "nome": "op4_user_id_date_id",
+   "esito": "già presente",
+   "secondi": 0.0
+  },
+  {
+   "gruppo": "A",
+   "collezione": "caches",
+   "nome": "op5_country_status_type_rec_founds_diff_terr",
+   "esito": "già presente",
+   "secondi": 0.0
+  },
+  {
+   "gruppo": "B",
+   "collezione": "gk_moves",
+   "nome": "idx_gk_moves_gk_id_date",
+   "esito": "già presente",
+   "secondi": 0.0
+  },
+  {
+   "gruppo": "B",
+   "collezione": "gk_moves",
+   "nome": "idx_gk_moves_user_id_date",
+   "esito": "già presente",
+   "secondi": 0.0
+  },
+  {
+   "gruppo": "B",
+   "collezione": "gk_moves",
+   "nome": "idx_gk_moves_location_2dsphere",
+   "esito": "già presente",
+   "secondi": 0.0
+  },
+  {
+   "gruppo": "B",
+   "collezione": "osm_links",
+   "nome": "idx_osm_links_country_cat_dist",
+   "esito": "già presente",
+   "secondi": 0.0
+  },
+  {
+   "gruppo": "B",
+   "collezione": "geokrety",
+   "nome": "idx_geokrety_gk_code_unique",
+   "esito": "già presente",
+   "secondi": 0.0
+  },
+  {
+   "gruppo": "B",
+   "collezione": "gk_users",
+   "nome": "idx_gk_users_user_id_unique",
+   "esito": "già presente",
+   "secondi": 0.0
+  }
+ ],
+ "indici_presenti": {
+  "users": [
+   "_id_"
+  ],
+  "caches": [
+   "_id_",
+   "op1_status_location",
+   "op5_country_status_type_rec_founds_diff_terr"
+  ],
+  "logs": [
+   "_id_",
+   "op2_cache_code_date_id",
+   "op4_user_id_date_id"
+  ],
+  "gk_users": [
+   "_id_",
+   "idx_gk_users_user_id_unique"
+  ],
+  "geokrety": [
+   "_id_",
+   "idx_geokrety_gk_code_unique"
+  ],
+  "gk_moves": [
+   "_id_",
+   "idx_gk_moves_gk_id_date",
+   "idx_gk_moves_user_id_date",
+   "idx_gk_moves_location_2dsphere"
+  ],
+  "osm_links": [
+   "_id_",
+   "idx_osm_links_country_cat_dist"
+  ]
+ }
+}

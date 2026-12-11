@@ -1,0 +1,81 @@
+[
+ {
+  "gk_id": 85368,
+  "seq": 197,
+  "date": {
+   "$date": "2026-11-01T09:57:00Z"
+  },
+  "type": "dip",
+  "location": {
+   "coordinates": [
+    14.53198,
+    53.5084
+   ]
+  },
+  "location_origin": "path",
+  "elevation_m": 106
+ },
+ {
+  "gk_id": 89524,
+  "seq": 190,
+  "date": {
+   "$date": "2026-11-01T09:57:00Z"
+  },
+  "type": "dip",
+  "location": {
+   "coordinates": [
+    14.53198,
+    53.5084
+   ]
+  },
+  "location_origin": "path",
+  "elevation_m": 106
+ },
+ {
+  "gk_id": 85368,
+  "seq": 196,
+  "date": {
+   "$date": "2026-11-01T09:40:00Z"
+  },
+  "type": "dip",
+  "location": {
+   "coordinates": [
+    14.53077,
+    53.50695
+   ]
+  },
+  "location_origin": "path",
+  "elevation_m": 116
+ },
+ {
+  "gk_id": 89524,
+  "seq": 189,
+  "date": {
+   "$date": "2026-11-01T09:40:00Z"
+  },
+  "type": "dip",
+  "location": {
+   "coordinates": [
+    14.53077,
+    53.50695
+   ]
+  },
+  "location_origin": "path",
+  "elevation_m": 116
+ },
+ {
+  "gk_id": 85368,
+  "seq": 195,
+  "date": {
+   "$date": "2026-11-01T09:28:00Z"
+  },
+  "location": {
+   "coordinates": [
+    14.5307,
+    53.5045
+   ]
+  },
+  "location_origin": "path",
+  "elevation_m": 126
+ }
+]

@@ -1,0 +1,20 @@
+{
+  "_nota": "Elenco chiuso dei tag OpenStreetMap conservati in osm_links.jsonl. Tutti gli altri tag vengono scartati e contati nel rapporto di qualita'. Sono esclusi di proposito indirizzi web e social, testi liberi (description, note, inscription), indirizzi postali, telefoni, nomi di gestori, proprietari, architetti e riferimenti a registri. Versione 1 (16/11/2026), costruita sui tag piu' frequenti per categoria.",
+  "tag": [
+    "name",
+
+    "landuse", "natural", "leisure", "highway", "tourism", "historic",
+    "boundary", "amenity", "man_made", "building",
+
+    "leaf_type", "leaf_cycle",
+
+    "surface", "smoothness", "tracktype", "width", "incline",
+    "trail_visibility", "sac_scale", "mtb:scale",
+    "bicycle", "foot", "horse", "access", "segregated", "lit",
+
+    "wheelchair", "heritage", "protect_class", "protection_title",
+    "castle_type", "start_date",
+
+    "wikidata", "wikipedia"
+  ]
+}

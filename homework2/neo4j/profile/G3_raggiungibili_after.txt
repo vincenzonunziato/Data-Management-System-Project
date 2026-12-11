@@ -1,0 +1,14 @@
+// G3_raggiungibili - fase dopo - Neo4j 2026.10.2
+// parametri: {"partenza": "OP9C1S"}
+// righe restituite: 1 - db hits totali: 581 - ms (mediana di 3): 5.6
+
+PROFILE
+MATCH (a:Cache {code: $partenza})-[:GK_HOP*1..3]->(b:Cache)
+WHERE b <> a
+RETURN count(DISTINCT b) AS raggiungibili
+
++ProduceResults                     rows=1         db hits=0          raggiungibili
+| +EagerAggregation                   rows=1         db hits=0          count(b) AS raggiungibili
+| | +Filter                             rows=175       db hits=350        NOT b = a AND b:Cache
+| | | +VarLengthExpand(Pruning,BFS,All)   rows=176       db hits=229        (a)-[:GK_HOP*..3]->(b) 
+| | | | +NodeUniqueIndexSeek                rows=1         db hits=2          UNIQUE a:Cache(code) WHERE code = $partenza

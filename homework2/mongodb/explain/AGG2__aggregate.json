@@ -1,0 +1,293 @@
+{
+ "explainVersion": "1",
+ "stages": [
+  {
+   "$cursor": {
+    "queryPlanner": {
+     "namespace": "geocaching_hw2.gk_moves",
+     "parsedQuery": {
+      "user_id": {
+       "$eq": "a0bdd8417144d5031dd7e7ec93207071"
+      }
+     },
+     "indexFilterSet": false,
+     "queryHash": "A091624B",
+     "planCacheShapeHash": "A091624B",
+     "planCacheKey": "9190DC27",
+     "optimizationTimeMillis": 9,
+     "optimizationTimeMicros": 9575,
+     "cursorType": "regular",
+     "maxIndexedOrSolutionsReached": false,
+     "maxIndexedAndSolutionsReached": false,
+     "maxScansToExplodeReached": false,
+     "prunedSimilarIndexes": false,
+     "winningPlan": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+       "date": 1,
+       "gk_id": 1,
+       "seq": 1,
+       "type": 1,
+       "waypoint": 1,
+       "_id": 0
+      },
+      "inputStage": {
+       "stage": "SORT",
+       "sortPattern": {
+        "date": -1,
+        "gk_id": 1,
+        "seq": -1
+       },
+       "memLimit": 104857600,
+       "limitAmount": 5,
+       "type": "simple",
+       "inputStage": {
+        "stage": "FETCH",
+        "nss": "geocaching_hw2.gk_moves",
+        "inputStage": {
+         "stage": "IXSCAN",
+         "nss": "geocaching_hw2.gk_moves",
+         "keyPattern": {
+          "user_id": 1,
+          "date": -1
+         },
+         "indexName": "idx_gk_moves_user_id_date",
+         "isMultiKey": false,
+         "multiKeyPaths": {
+          "user_id": [],
+          "date": []
+         },
+         "isUnique": false,
+         "isSparse": true,
+         "isPartial": false,
+         "indexVersion": 2,
+         "direction": "forward",
+         "indexBounds": {
+          "user_id": [
+           "[\"a0bdd8417144d5031dd7e7ec93207071\", \"a0bdd8417144d5031dd7e7ec93207071\"]"
+          ],
+          "date": [
+           "[MaxKey, MinKey]"
+          ]
+         }
+        }
+       }
+      }
+     },
+     "rejectedPlans": []
+    },
+    "executionStats": {
+     "executionSuccess": true,
+     "nReturned": 5,
+     "executionTimeMillis": 1072,
+     "executionTimeMicros": 1072910,
+     "totalKeysExamined": 322,
+     "totalDocsExamined": 322,
+     "executionStages": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 5,
+      "executionTimeMillisEstimate": 143,
+      "works": 329,
+      "advanced": 5,
+      "needTime": 323,
+      "needYield": 0,
+      "saveState": 10,
+      "restoreState": 9,
+      "isEOF": 1,
+      "transformBy": {
+       "date": 1,
+       "gk_id": 1,
+       "seq": 1,
+       "type": 1,
+       "waypoint": 1,
+       "_id": 0
+      },
+      "inputStage": {
+       "stage": "SORT",
+       "nReturned": 5,
+       "executionTimeMillisEstimate": 143,
+       "works": 329,
+       "advanced": 5,
+       "needTime": 323,
+       "needYield": 0,
+       "saveState": 10,
+       "restoreState": 9,
+       "isEOF": 1,
+       "sortPattern": {
+        "date": -1,
+        "gk_id": 1,
+        "seq": -1
+       },
+       "memLimit": 104857600,
+       "limitAmount": 5,
+       "type": "simple",
+       "totalDataSizeSorted": 2177,
+       "usedDisk": false,
+       "spills": 0,
+       "spilledRecords": 0,
+       "spilledBytes": 0,
+       "spilledDataStorageSize": 0,
+       "peakTrackedMemBytes": 2177,
+       "inputStage": {
+        "stage": "FETCH",
+        "nReturned": 322,
+        "executionTimeMillisEstimate": 143,
+        "works": 323,
+        "advanced": 322,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 10,
+        "restoreState": 9,
+        "isEOF": 1,
+        "nss": "geocaching_hw2.gk_moves",
+        "docsExamined": 322,
+        "alreadyHasObj": 0,
+        "inputStage": {
+         "stage": "IXSCAN",
+         "nReturned": 322,
+         "executionTimeMillisEstimate": 0,
+         "works": 323,
+         "advanced": 322,
+         "needTime": 0,
+         "needYield": 0,
+         "saveState": 10,
+         "restoreState": 9,
+         "isEOF": 1,
+         "nss": "geocaching_hw2.gk_moves",
+         "keyPattern": {
+          "user_id": 1,
+          "date": -1
+         },
+         "indexName": "idx_gk_moves_user_id_date",
+         "isMultiKey": false,
+         "multiKeyPaths": {
+          "user_id": [],
+          "date": []
+         },
+         "isUnique": false,
+         "isSparse": true,
+         "isPartial": false,
+         "indexVersion": 2,
+         "direction": "forward",
+         "indexBounds": {
+          "user_id": [
+           "[\"a0bdd8417144d5031dd7e7ec93207071\", \"a0bdd8417144d5031dd7e7ec93207071\"]"
+          ],
+          "date": [
+           "[MaxKey, MinKey]"
+          ]
+         },
+         "keysExamined": 322,
+         "seeks": 1,
+         "dupsTested": 0,
+         "dupsDropped": 0,
+         "peakTrackedMemBytes": 0
+        }
+       }
+      }
+     }
+    }
+   },
+   "nReturned": 5,
+   "executionTimeMillisEstimate": 148
+  },
+  {
+   "$lookup": {
+    "from": "geokrety",
+    "as": "geokret_info",
+    "localField": "gk_id",
+    "foreignField": "gk_id",
+    "unwinding": {
+     "preserveNullAndEmptyArrays": false
+    }
+   },
+   "nReturned": 5,
+   "executionTimeMillisEstimate": 1058,
+   "totalDocsExamined": 555530,
+   "totalKeysExamined": 0,
+   "collectionScans": 5,
+   "indexesUsed": [],
+   "expressionEvaluationPeakMemoryBytes": 0
+  },
+  {
+   "$project": {
+    "date": true,
+    "type": true,
+    "waypoint": true,
+    "gk_id": true,
+    "seq": true,
+    "gk_code": "$geokret_info.gk_code",
+    "gk_type": "$geokret_info.type",
+    "stato_attuale": "$geokret_info.state",
+    "_id": false
+   },
+   "nReturned": 5,
+   "executionTimeMillisEstimate": 1058,
+   "expressionEvaluationPeakMemoryBytes": 0
+  }
+ ],
+ "queryShapeHash": "2BD1B57AB8A73BF3FC155281E60106319BA873A8C8BCE0A60308EE016606F7E5",
+ "peakTrackedMemBytes": 2177,
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "command": {
+  "aggregate": "gk_moves",
+  "pipeline": [
+   {
+    "$match": {
+     "user_id": "a0bdd8417144d5031dd7e7ec93207071"
+    }
+   },
+   {
+    "$sort": {
+     "date": -1,
+     "gk_id": 1,
+     "seq": -1
+    }
+   },
+   {
+    "$limit": 5
+   },
+   {
+    "$lookup": {
+     "from": "geokrety",
+     "localField": "gk_id",
+     "foreignField": "gk_id",
+     "as": "geokret_info"
+    }
+   },
+   {
+    "$unwind": "$geokret_info"
+   },
+   {
+    "$project": {
+     "_id": 0,
+     "date": 1,
+     "type": 1,
+     "waypoint": 1,
+     "gk_id": 1,
+     "seq": 1,
+     "gk_code": "$geokret_info.gk_code",
+     "gk_type": "$geokret_info.type",
+     "stato_attuale": "$geokret_info.state"
+    }
+   }
+  ],
+  "cursor": {},
+  "$db": "geocaching_hw2"
+ },
+ "ok": 1
+}

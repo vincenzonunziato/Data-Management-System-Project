@@ -1,0 +1,20 @@
+{
+ "nota": "Mediane (ms) delle tre esecuzioni complete di misura_query.js precedenti a quella in misura_query_output.json, sullo stesso computer e con Neo4j fermo. I file di quelle esecuzioni sono stati sovrascritti: i valori sono stati trascritti dagli output prima della sovrascrittura. Nella prima esecuzione i riassunti degli explain sottostimavano i documenti letti dai $lookup (contatori NumberLong), per questo qui si riportano solo i tempi.",
+ "esecuzioni": [
+  {"iniziata_utc": "2026-12-09T11:51", "gk_hops_secondi": 24.1,
+   "ms_mediana": {"A-OP1": 7, "A-OP2": 2, "A-OP4": 4, "A-OP5": 5, "A2": 7633, "B-OP1": 3, "B-OP2": 10, "AGG2": 342,
+                  "G1_tipica": 14148, "G1_pesante": 65029, "G2_tipico": 16, "G2_pesante": 82,
+                  "G3_raggiungibili": 6, "G3_cammino": 44, "G4_tipico": 114, "G4_pesante": 5639},
+   "nota": "G3_cammino rimisurato alle 11:56 dopo la correzione di G3.js"},
+  {"iniziata_utc": "2026-12-09T12:13", "gk_hops_secondi": 37.6,
+   "ms_mediana": {"A-OP1": 9, "A-OP2": 3, "A-OP4": 4, "A-OP5": 5, "A2": 21858, "B-OP1": 5, "B-OP2": 17, "AGG2": 408,
+                  "G1_tipica": 45821, "G1_pesante": 83616, "G2_tipico": 14, "G2_pesante": 73,
+                  "G3_raggiungibili": 5, "G3_cammino": 47, "G4_tipico": 114, "G4_pesante": 4708}},
+  {"iniziata_utc": "2026-12-09T12:41", "gk_hops_secondi": 44.7,
+   "ms_mediana": {"A-OP1": 12, "A-OP2": 3, "A-OP4": 6, "A2": 14661, "B-OP1": 4, "B-OP2": 13, "AGG2": 454,
+                  "G1_tipica": 31185, "G1_pesante": 157618, "G2_tipico": 12, "G2_pesante": 96,
+                  "G3_raggiungibili": 7, "G3_cammino": 59, "G4_tipico": 122, "G4_pesante": 6509},
+   "nota": "sovrascritta il 10 dicembre dall'esecuzione in mongodb/storico/; A-OP5 non trascritta"}
+ ],
+ "nota_query_cambiate": "Dal 10 dicembre B-OP2 ordina per data (prima prendeva 5 passaggi qualsiasi), AGG2 e G4 hanno un criterio di parità in più e le find restituiscono solo i campi delle query Cypher: per B-OP2 i tempi delle esecuzioni qui sopra non sono confrontabili con quelli successivi."
+}

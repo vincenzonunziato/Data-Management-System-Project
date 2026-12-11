@@ -1,0 +1,43 @@
+[
+ {
+  "seq": 63,
+  "date": {
+   "$date": "2023-03-26T12:31:00Z"
+  },
+  "type": "dip",
+  "distance_km": 11
+ },
+ {
+  "seq": 64,
+  "date": {
+   "$date": "2023-03-26T13:54:00Z"
+  },
+  "type": "dip",
+  "distance_km": 0
+ },
+ {
+  "seq": 65,
+  "date": {
+   "$date": "2023-03-26T14:10:00Z"
+  },
+  "type": "dip",
+  "distance_km": 1
+ },
+ {
+  "seq": 66,
+  "date": {
+   "$date": "2023-03-26T17:02:00Z"
+  },
+  "type": "dip",
+  "distance_km": 1
+ },
+ {
+  "seq": 67,
+  "date": {
+   "$date": "2023-03-26T17:12:00Z"
+  },
+  "type": "drop",
+  "distance_km": 0,
+  "waypoint": "OP9D87"
+ }
+]

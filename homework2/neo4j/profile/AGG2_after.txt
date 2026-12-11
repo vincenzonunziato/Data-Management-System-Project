@@ -1,0 +1,22 @@
+// AGG2 - fase dopo - Neo4j 2026.10.2
+// parametri: {"user_id": "a0bdd8417144d5031dd7e7ec93207071"}
+// righe restituite: 5 - db hits totali: 3901 - ms (mediana di 3): 8.1
+
+PROFILE
+MATCH (:GkUser {user_id: $user_id})-[:MADE]->(m:Move)-[:OF]->(g:GeoKret)
+RETURN m.date AS date, m.type AS type, m.waypoint AS waypoint, g.gk_id AS gk_id, m.seq AS seq,
+       g.gk_code AS gk_code, g.type AS gk_type, g.state AS stato_attuale
+ORDER BY date DESC, gk_id, seq DESC
+LIMIT 5
+
++ProduceResults                     rows=5         db hits=0          date, type, waypoint, gk_id, seq, gk_code, gk_type, stato_attuale
+| +Projection                         rows=5         db hits=3          cache[g.state] AS stato_attuale, cache[g.type] AS gk_type, cache[m.type] AS type, cache[m.waypoint] AS waypoint, cache[g.gk_code] AS gk_code
+| | +CacheProperties                    rows=5         db hits=32         cache[m.type], cache[m.waypoint], cache[g.state], cache[g.type], cache[g.gk_code]
+| | | +Top                                rows=5         db hits=0          date DESC, gk_id ASC, seq DESC LIMIT 5
+| | | | +Projection                         rows=322       db hits=644        cache[m.date] AS date, g.gk_id AS gk_id, cache[m.seq] AS seq
+| | | | | +CacheProperties                    rows=322       db hits=966        cache[m.date], cache[m.seq]
+| | | | | | +Filter                             rows=322       db hits=644        g:GeoKret
+| | | | | | | +Expand(All)                        rows=322       db hits=644        (m)-[:OF]->(g)
+| | | | | | | | +Filter                             rows=322       db hits=644        m:Move
+| | | | | | | | | +Expand(All)                        rows=322       db hits=322        (anon_0)-[:MADE]->(m)
+| | | | | | | | | | +NodeUniqueIndexSeek                rows=1         db hits=2          UNIQUE anon_0:GkUser(user_id) WHERE user_id = $user_id

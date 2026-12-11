@@ -1,0 +1,23 @@
+// G1_tipica - fase dopo - Neo4j 2026.10.2
+// parametri: {"code": "OP9XRP"}
+// righe restituite: 10 - db hits totali: 1962697 - ms (mediana di 3): 365.4
+
+PROFILE
+MATCH (c:Cache {code: $code})<-[:LOGGED {type: 'Found it'}]-(u:OcUser)
+      -[:LOGGED {type: 'Found it'}]->(altra:Cache)
+WHERE altra <> c AND altra.status = 'Available'
+WITH altra, count(DISTINCT u) AS trovatori_comuni
+RETURN altra.code AS code, altra.name AS name, trovatori_comuni
+ORDER BY trovatori_comuni DESC, code
+LIMIT 10
+
++ProduceResults                     rows=10        db hits=0          code, name, trovatori_comuni
+| +Projection                         rows=10        db hits=20         altra.name AS name
+| | +Top                                rows=10        db hits=0          trovatori_comuni DESC, code ASC LIMIT 10
+| | | +Projection                         rows=53373     db hits=106746     altra.code AS code
+| | | | +EagerAggregation                   rows=53373     db hits=0          altra, count(DISTINCT u) AS trovatori_comuni
+| | | | | +Filter                             rows=259951    db hits=1504927    NOT altra = c AND NOT anon_1 = anon_0 AND anon_1.type = $autostring_1 AND altra.status = $autostring_2 AND altra:Cache
+| | | | | | +Expand(All)                        rows=344750    db hits=344783     (u)-[anon_1:LOGGED]->(altra)
+| | | | | | | +Filter                             rows=33        db hits=6186       anon_0.type = $autostring_0 AND u:OcUser
+| | | | | | | | +Expand(All)                        rows=33        db hits=33         (c)<-[anon_0:LOGGED]-(u)
+| | | | | | | | | +NodeUniqueIndexSeek                rows=1         db hits=2          UNIQUE c:Cache(code) WHERE code = $code

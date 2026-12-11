@@ -1,0 +1,37 @@
+[
+ {
+  "gk_id": 1025,
+  "cache": "OP2DEA",
+  "lasciato": "2010-10-19T10:00:00.000000000+00:00",
+  "ripreso": "2010-10-31T11:00:00.000000000+00:00",
+  "possibili_testimoni": 7
+ },
+ {
+  "gk_id": 1087,
+  "cache": "OP13B3",
+  "lasciato": "2008-09-24T10:00:00.000000000+00:00",
+  "ripreso": null,
+  "possibili_testimoni": 5
+ },
+ {
+  "gk_id": 1025,
+  "cache": "OP10E0",
+  "lasciato": "2011-07-17T10:00:00.000000000+00:00",
+  "ripreso": "2011-09-28T10:00:00.000000000+00:00",
+  "possibili_testimoni": 4
+ },
+ {
+  "gk_id": 1025,
+  "cache": "OP4594",
+  "lasciato": "2012-05-04T10:05:00.000000000+00:00",
+  "ripreso": null,
+  "possibili_testimoni": 2
+ },
+ {
+  "gk_id": 1025,
+  "cache": "OP28A2",
+  "lasciato": "2012-05-03T10:00:00.000000000+00:00",
+  "ripreso": "2012-05-04T10:00:00.000000000+00:00",
+  "possibili_testimoni": 1
+ }
+]

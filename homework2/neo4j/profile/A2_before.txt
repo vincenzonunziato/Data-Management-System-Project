@@ -1,0 +1,18 @@
+// A2 - fase prima - Neo4j 2026.10.2
+// parametri: {"da": "2025-01-01T00:00:00Z", "a": "2026-01-01T00:00:00Z", "origine": "homework 1 del Gruppo A"}
+// righe restituite: 10 - db hits totali: 18932943 - ms (mediana di 3): 3351.2
+
+PROFILE
+MATCH ()-[l:LOGGED]->(c:Cache)
+WHERE l.type = 'Found it' AND l.date >= datetime($da) AND l.date < datetime($a)
+WITH c.country AS paese, count(l) AS trovate, count(DISTINCT c) AS cache_trovate
+RETURN paese, trovate, cache_trovate
+ORDER BY trovate DESC, paese
+LIMIT 10
+
++ProduceResults                     rows=10        db hits=0          paese, trovate, cache_trovate
+| +Top                                rows=10        db hits=0          trovate DESC, paese ASC LIMIT 10
+| | +EagerAggregation                   rows=63        db hits=299185     c.country AS paese, count(l) AS trovate, count(DISTINCT c) ASC AS cache_trovate
+| | | +Filter                             rows=299360    db hits=12030847   l.type = $autostring_0 AND (cache[l.date] < RuntimeConstant(datetime($a)) AND cache[l.date] >= RuntimeConstant(datetime($da)))
+| | | | +Expand(All)                        rows=6403814   db hits=6403814    (c)<-[l:LOGGED]-()
+| | | | | +NodeByLabelScan                    rows=199096    db hits=199097     c:Cache

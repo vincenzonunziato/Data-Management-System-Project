@@ -1,0 +1,172 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "geocaching_hw2.logs",
+  "parsedQuery": {
+   "$and": [
+    {
+     "cache_code": {
+      "$eq": "OP18C6"
+     }
+    },
+    {
+     "type": {
+      "$eq": "Found it"
+     }
+    }
+   ]
+  },
+  "indexFilterSet": false,
+  "queryHash": "CF1EBBC6",
+  "planCacheShapeHash": "CF1EBBC6",
+  "planCacheKey": "69AED842",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 410,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "FETCH",
+   "filter": {
+    "type": {
+     "$eq": "Found it"
+    }
+   },
+   "nss": "geocaching_hw2.logs",
+   "inputStage": {
+    "stage": "IXSCAN",
+    "nss": "geocaching_hw2.logs",
+    "keyPattern": {
+     "cache_code": 1,
+     "date": -1,
+     "_id": -1
+    },
+    "indexName": "op2_cache_code_date_id",
+    "isMultiKey": false,
+    "multiKeyPaths": {
+     "cache_code": [],
+     "date": [],
+     "_id": []
+    },
+    "isUnique": false,
+    "isSparse": false,
+    "isPartial": false,
+    "indexVersion": 2,
+    "direction": "forward",
+    "indexBounds": {
+     "cache_code": [
+      "[\"OP18C6\", \"OP18C6\"]"
+     ],
+     "date": [
+      "[MaxKey, MinKey]"
+     ],
+     "_id": [
+      "[MaxKey, MinKey]"
+     ]
+    }
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 1108,
+  "executionTimeMillis": 6,
+  "executionTimeMicros": 6587,
+  "totalKeysExamined": 1117,
+  "totalDocsExamined": 1117,
+  "executionStages": {
+   "isCached": false,
+   "stage": "FETCH",
+   "filter": {
+    "type": {
+     "$eq": "Found it"
+    }
+   },
+   "nReturned": 1108,
+   "executionTimeMillisEstimate": 0,
+   "works": 1118,
+   "advanced": 1108,
+   "needTime": 9,
+   "needYield": 0,
+   "saveState": 0,
+   "restoreState": 0,
+   "isEOF": 1,
+   "nss": "geocaching_hw2.logs",
+   "docsExamined": 1117,
+   "alreadyHasObj": 0,
+   "inputStage": {
+    "stage": "IXSCAN",
+    "nReturned": 1117,
+    "executionTimeMillisEstimate": 0,
+    "works": 1118,
+    "advanced": 1117,
+    "needTime": 0,
+    "needYield": 0,
+    "saveState": 0,
+    "restoreState": 0,
+    "isEOF": 1,
+    "nss": "geocaching_hw2.logs",
+    "keyPattern": {
+     "cache_code": 1,
+     "date": -1,
+     "_id": -1
+    },
+    "indexName": "op2_cache_code_date_id",
+    "isMultiKey": false,
+    "multiKeyPaths": {
+     "cache_code": [],
+     "date": [],
+     "_id": []
+    },
+    "isUnique": false,
+    "isSparse": false,
+    "isPartial": false,
+    "indexVersion": 2,
+    "direction": "forward",
+    "indexBounds": {
+     "cache_code": [
+      "[\"OP18C6\", \"OP18C6\"]"
+     ],
+     "date": [
+      "[MaxKey, MinKey]"
+     ],
+     "_id": [
+      "[MaxKey, MinKey]"
+     ]
+    },
+    "keysExamined": 1117,
+    "seeks": 1,
+    "dupsTested": 0,
+    "dupsDropped": 0,
+    "peakTrackedMemBytes": 0
+   }
+  }
+ },
+ "queryShapeHash": "FB5AA8FFBF4E46AD4DC33EBECFE8A8E320422881FB09F2C720758CB1F66A9099",
+ "command": {
+  "distinct": "logs",
+  "key": "user_id",
+  "query": {
+   "cache_code": "OP18C6",
+   "type": "Found it"
+  },
+  "$db": "geocaching_hw2"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

@@ -1,0 +1,266 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "opencaching.caches",
+  "parsedQuery": {
+   "$and": [
+    {
+     "country": {
+      "$eq": "PL"
+     }
+    },
+    {
+     "status": {
+      "$eq": "Available"
+     }
+    },
+    {
+     "type": {
+      "$eq": "Traditional"
+     }
+    },
+    {
+     "difficulty": {
+      "$lte": 2
+     }
+    },
+    {
+     "terrain": {
+      "$lte": 2
+     }
+    }
+   ]
+  },
+  "indexFilterSet": false,
+  "queryHash": "4FEACD0D",
+  "planCacheShapeHash": "4FEACD0D",
+  "planCacheKey": "1E673BF1",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 379,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "FETCH",
+   "nss": "opencaching.caches",
+   "inputStage": {
+    "stage": "SORT",
+    "sortPattern": {
+     "recommendations": -1,
+     "founds": -1
+    },
+    "memLimit": 104857600,
+    "limitAmount": 20,
+    "type": "default",
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nss": "opencaching.caches",
+     "keyPattern": {
+      "country": 1,
+      "status": 1,
+      "type": 1,
+      "difficulty": 1,
+      "terrain": 1,
+      "recommendations": -1,
+      "founds": -1
+     },
+     "indexName": "confronto_op5_ordine_ERS",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "country": [],
+      "status": [],
+      "type": [],
+      "difficulty": [],
+      "terrain": [],
+      "recommendations": [],
+      "founds": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "country": [
+       "[\"PL\", \"PL\"]"
+      ],
+      "status": [
+       "[\"Available\", \"Available\"]"
+      ],
+      "type": [
+       "[\"Traditional\", \"Traditional\"]"
+      ],
+      "difficulty": [
+       "[-inf, 2]"
+      ],
+      "terrain": [
+       "[-inf, 2]"
+      ],
+      "recommendations": [
+       "[MaxKey, MinKey]"
+      ],
+      "founds": [
+       "[MaxKey, MinKey]"
+      ]
+     }
+    }
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 20,
+  "executionTimeMillis": 127,
+  "executionTimeMicros": 127092,
+  "totalKeysExamined": 38885,
+  "totalDocsExamined": 20,
+  "executionStages": {
+   "isCached": false,
+   "stage": "FETCH",
+   "nReturned": 20,
+   "executionTimeMillisEstimate": 126,
+   "works": 38906,
+   "advanced": 20,
+   "needTime": 38885,
+   "needYield": 0,
+   "saveState": 7,
+   "restoreState": 7,
+   "isEOF": 1,
+   "nss": "opencaching.caches",
+   "docsExamined": 20,
+   "alreadyHasObj": 0,
+   "inputStage": {
+    "stage": "SORT",
+    "nReturned": 20,
+    "executionTimeMillisEstimate": 126,
+    "works": 38905,
+    "advanced": 20,
+    "needTime": 38885,
+    "needYield": 0,
+    "saveState": 7,
+    "restoreState": 7,
+    "isEOF": 1,
+    "sortPattern": {
+     "recommendations": -1,
+     "founds": -1
+    },
+    "memLimit": 104857600,
+    "limitAmount": 20,
+    "type": "default",
+    "totalDataSizeSorted": 4000,
+    "usedDisk": false,
+    "spills": 0,
+    "spilledRecords": 0,
+    "spilledBytes": 0,
+    "spilledDataStorageSize": 0,
+    "peakTrackedMemBytes": 4000,
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nReturned": 38882,
+     "executionTimeMillisEstimate": 71,
+     "works": 38885,
+     "advanced": 38882,
+     "needTime": 2,
+     "needYield": 0,
+     "saveState": 7,
+     "restoreState": 7,
+     "isEOF": 1,
+     "nss": "opencaching.caches",
+     "keyPattern": {
+      "country": 1,
+      "status": 1,
+      "type": 1,
+      "difficulty": 1,
+      "terrain": 1,
+      "recommendations": -1,
+      "founds": -1
+     },
+     "indexName": "confronto_op5_ordine_ERS",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "country": [],
+      "status": [],
+      "type": [],
+      "difficulty": [],
+      "terrain": [],
+      "recommendations": [],
+      "founds": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "country": [
+       "[\"PL\", \"PL\"]"
+      ],
+      "status": [
+       "[\"Available\", \"Available\"]"
+      ],
+      "type": [
+       "[\"Traditional\", \"Traditional\"]"
+      ],
+      "difficulty": [
+       "[-inf, 2]"
+      ],
+      "terrain": [
+       "[-inf, 2]"
+      ],
+      "recommendations": [
+       "[MaxKey, MinKey]"
+      ],
+      "founds": [
+       "[MaxKey, MinKey]"
+      ]
+     },
+     "keysExamined": 38885,
+     "seeks": 3,
+     "dupsTested": 0,
+     "dupsDropped": 0,
+     "peakTrackedMemBytes": 0
+    }
+   }
+  }
+ },
+ "queryShapeHash": "522EF5308FE78CB11058B98EDAFD1616BB6014932C79F70ADF7BA4533C2782B6",
+ "peakTrackedMemBytes": 4000,
+ "command": {
+  "find": "caches",
+  "filter": {
+   "country": "PL",
+   "status": "Available",
+   "type": "Traditional",
+   "difficulty": {
+    "$lte": 2
+   },
+   "terrain": {
+    "$lte": 2
+   }
+  },
+  "sort": {
+   "recommendations": -1,
+   "founds": -1
+  },
+  "hint": "confronto_op5_ordine_ERS",
+  "limit": 20,
+  "$db": "opencaching"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

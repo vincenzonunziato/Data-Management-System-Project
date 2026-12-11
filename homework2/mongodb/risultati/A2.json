@@ -1,0 +1,52 @@
+[
+ {
+  "_id": "PL",
+  "trovate": 277543,
+  "cache_trovate": 42502
+ },
+ {
+  "_id": "DE",
+  "trovate": 16689,
+  "cache_trovate": 7182
+ },
+ {
+  "_id": "CZ",
+  "trovate": 1260,
+  "cache_trovate": 227
+ },
+ {
+  "_id": "AT",
+  "trovate": 428,
+  "cache_trovate": 281
+ },
+ {
+  "_id": "ES",
+  "trovate": 419,
+  "cache_trovate": 184
+ },
+ {
+  "_id": "SK",
+  "trovate": 417,
+  "cache_trovate": 120
+ },
+ {
+  "_id": "CH",
+  "trovate": 375,
+  "cache_trovate": 142
+ },
+ {
+  "_id": "HR",
+  "trovate": 293,
+  "cache_trovate": 152
+ },
+ {
+  "_id": "IT",
+  "trovate": 288,
+  "cache_trovate": 152
+ },
+ {
+  "_id": "DK",
+  "trovate": 205,
+  "cache_trovate": 72
+ }
+]

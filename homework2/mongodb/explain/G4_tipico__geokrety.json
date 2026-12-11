@@ -1,0 +1,112 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "geocaching_hw2.geokrety",
+  "parsedQuery": {
+   "owner_id": {
+    "$eq": "9a8f3716f274ebb7ebc8e014c3761b5e"
+   }
+  },
+  "indexFilterSet": false,
+  "queryHash": "07D6747C",
+  "planCacheShapeHash": "07D6747C",
+  "planCacheKey": "FA692643",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 287,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "PROJECTION_SIMPLE",
+   "transformBy": {
+    "_id": 0,
+    "gk_id": 1
+   },
+   "inputStage": {
+    "stage": "COLLSCAN",
+    "filter": {
+     "owner_id": {
+      "$eq": "9a8f3716f274ebb7ebc8e014c3761b5e"
+     }
+    },
+    "nss": "geocaching_hw2.geokrety",
+    "direction": "forward"
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 3,
+  "executionTimeMillis": 127,
+  "executionTimeMicros": 127841,
+  "totalKeysExamined": 0,
+  "totalDocsExamined": 111106,
+  "executionStages": {
+   "isCached": false,
+   "stage": "PROJECTION_SIMPLE",
+   "nReturned": 3,
+   "executionTimeMillisEstimate": 119,
+   "works": 111107,
+   "advanced": 3,
+   "needTime": 111103,
+   "needYield": 0,
+   "saveState": 7,
+   "restoreState": 7,
+   "isEOF": 1,
+   "transformBy": {
+    "_id": 0,
+    "gk_id": 1
+   },
+   "inputStage": {
+    "stage": "COLLSCAN",
+    "filter": {
+     "owner_id": {
+      "$eq": "9a8f3716f274ebb7ebc8e014c3761b5e"
+     }
+    },
+    "nReturned": 3,
+    "executionTimeMillisEstimate": 107,
+    "works": 111107,
+    "advanced": 3,
+    "needTime": 111103,
+    "needYield": 0,
+    "saveState": 7,
+    "restoreState": 7,
+    "isEOF": 1,
+    "nss": "geocaching_hw2.geokrety",
+    "direction": "forward",
+    "docsExamined": 111106,
+    "seeks": 0
+   }
+  }
+ },
+ "queryShapeHash": "8A5DF09B3F6ACFE73055196D2D14A627FAEDC187BC79EAC7A87D149DF3FA4F00",
+ "command": {
+  "find": "geokrety",
+  "filter": {
+   "owner_id": "9a8f3716f274ebb7ebc8e014c3761b5e"
+  },
+  "projection": {
+   "_id": 0,
+   "gk_id": 1
+  },
+  "$db": "geocaching_hw2"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

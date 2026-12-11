@@ -1,0 +1,277 @@
+{
+  "requisiti_a_cui_si_e_rinunciato": [
+    "da_2_a_3_log"
+  ],
+  "caches": {
+    "_id": "OC10412",
+    "node": "DE",
+    "name": "Die Ypsilon-Burg",
+    "type": "Other",
+    "status": "Available",
+    "size": "none",
+    "difficulty": 1.0,
+    "terrain": 1.5,
+    "rating_votes": 0,
+    "recommendations": 1,
+    "founds": 13,
+    "notfounds": 0,
+    "watchers": 13,
+    "willattends": 0,
+    "trip_time": 0.33,
+    "trip_distance": 0.3,
+    "req_passwd": true,
+    "needs_maintenance": false,
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        9.343633,
+        48.786083
+      ]
+    },
+    "country_raw": "Germany",
+    "country": "DE",
+    "state": "Baden-Württemberg",
+    "date_hidden": {
+      "$date": "2013-11-15T23:00:00Z"
+    },
+    "date_created": {
+      "$date": "2013-11-16T19:41:11Z"
+    },
+    "last_modified": {
+      "$date": "2020-04-26T15:41:25Z"
+    },
+    "last_found": {
+      "$date": "2022-02-12T23:00:00Z"
+    },
+    "owner_id": "6cff3696432c29120e38b2da5cad3f8e",
+    "attributes": [
+      "A1",
+      "A33",
+      "A21",
+      "A30",
+      "A39",
+      "A44",
+      "A47",
+      "A52",
+      "A71"
+    ],
+    "languages": [
+      "de"
+    ],
+    "description_length": 1762,
+    "short_description": "Die Eibenburg der Stettener Herrschaft",
+    "images_count": 6,
+    "protection_areas": [
+      {
+        "type": "Landschaftsschutzgebiet",
+        "name": "Kappelberg, Kernen, Haldenbach-, Strümpfelbach- und Beutelsbachtal mit"
+      }
+    ],
+    "alt_waypoints": [
+      {
+        "type": "parking",
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            9.34265,
+            48.784933
+          ]
+        }
+      },
+      {
+        "type": "stage",
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            9.341317,
+            48.787583
+          ]
+        }
+      },
+      {
+        "type": "poi",
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            9.344867,
+            48.790717
+          ]
+        }
+      },
+      {
+        "type": "stage",
+        "location": {
+          "type": "Point",
+          "coordinates": [
+            9.344083,
+            48.780283
+          ]
+        }
+      }
+    ],
+    "geokrety": [
+      {
+        "gk_code": "GK8F03",
+        "gk_id": 36611
+      }
+    ],
+    "url": "https://www.opencaching.de/viewcache.php?wp=OC10412",
+    "recent_logs": [
+      {
+        "log_id": "5764814d89e0dc0f14017ccf991b2578",
+        "user_id": "b44eac2ea618f18fa7196e70bca55e87",
+        "type": "Found it",
+        "date": {
+          "$date": "2022-02-12T23:00:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "0ae82b2f594d54c5c692b791e284988d",
+        "user_id": "6cff3696432c29120e38b2da5cad3f8e",
+        "type": "Ready to search",
+        "date": {
+          "$date": "2017-11-11T23:00:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "38cd4a79d2a0cfe4c27c93b4c683c0ed",
+        "user_id": "863498e96a3af9b24a8f1955c5a8db8b",
+        "type": "Found it",
+        "date": {
+          "$date": "2014-11-30T15:10:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "e8a7be685e3132139219720fb6deaf0b",
+        "user_id": "1c4ee49c1a119a481705af0484837022",
+        "type": "Found it",
+        "date": {
+          "$date": "2014-08-06T18:30:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "99282cd2fecf6b69312150d7faead6f5",
+        "user_id": "dd47cd4c2b31ad574a0cd7126889a941",
+        "type": "Found it",
+        "date": {
+          "$date": "2014-06-24T20:00:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "dea421533a6cfa0e5abdbe40da3a6260",
+        "user_id": "754d160f37f9041bb8c13441eb9bf751",
+        "type": "Found it",
+        "date": {
+          "$date": "2014-04-26T15:20:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "b97c44381384b193cbdae3ace574f1a8",
+        "user_id": "5884352a30e5313b5493be45ac86a3ca",
+        "type": "Found it",
+        "date": {
+          "$date": "2014-03-01T08:39:44Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "63ba1808e1800f4ab3db37b9167b00d1",
+        "user_id": "6f89522806ca4be69aa4711d71373c27",
+        "type": "Found it",
+        "date": {
+          "$date": "2014-02-22T23:00:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "874fd9ea77e8bbaa00be13625069a93d",
+        "user_id": "2e6997afd31f8e53a5db224cde91b62b",
+        "type": "Found it",
+        "date": {
+          "$date": "2014-02-08T10:10:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "7d4e1f12ba3eb0a0ee51eec6cf813fca",
+        "user_id": "143ab205de55e36c6ba87e871186c0f0",
+        "type": "Found it",
+        "date": {
+          "$date": "2014-01-19T14:00:00Z"
+        },
+        "recommended": true
+      },
+      {
+        "log_id": "dd48f18ee23a83942707dd5f0186df02",
+        "user_id": "96ebad95fd33ab0905b080f880587896",
+        "type": "Found it",
+        "date": {
+          "$date": "2014-01-18T23:00:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "9c7919cc429fdc441d898a2cdfbd40d9",
+        "user_id": "c2630fc36d97d106027ec3e7aee61e0b",
+        "type": "Found it",
+        "date": {
+          "$date": "2014-01-04T23:00:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "a57abed2be98859ff205849b8a9d5bf0",
+        "user_id": "840f1a9dea2a190f66640fbce0a83885",
+        "type": "Found it",
+        "date": {
+          "$date": "2013-12-30T23:00:00Z"
+        },
+        "recommended": false
+      },
+      {
+        "log_id": "384fde37a01dcadc92d0045d7c9c9605",
+        "user_id": "5308eeb038f27451e7dbf8d502a2bfd4",
+        "type": "Found it",
+        "date": {
+          "$date": "2013-12-26T23:00:00Z"
+        },
+        "recommended": false
+      }
+    ]
+  },
+  "logs": {
+    "_id": "5764814d89e0dc0f14017ccf991b2578",
+    "node": "DE",
+    "cache_code": "OC10412",
+    "user_id": "b44eac2ea618f18fa7196e70bca55e87",
+    "type": "Found it",
+    "date": {
+      "$date": "2022-02-12T23:00:00Z"
+    },
+    "date_created": {
+      "$date": "2022-02-13T00:00:00Z"
+    },
+    "recommended": false,
+    "comment_length": 130,
+    "images_count": 1
+  },
+  "users": {
+    "_id": "b44eac2ea618f18fa7196e70bca55e87",
+    "node": "DE",
+    "caches_owned": 32,
+    "logs_total": 249,
+    "founds": 209,
+    "first_log": {
+      "$date": "2015-03-21T23:00:00Z"
+    },
+    "last_log": {
+      "$date": "2026-10-20T10:42:34Z"
+    }
+  }
+}

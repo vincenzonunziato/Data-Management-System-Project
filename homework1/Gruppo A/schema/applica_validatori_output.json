@@ -1,0 +1,45 @@
+{
+ "script": "applica_validatori.js v1.0",
+ "eseguito_il": "2026-11-21T15:27:15.243Z",
+ "server": "9.0.4",
+ "database": "opencaching",
+ "collezioni": {
+  "caches": {
+   "documenti": 199096,
+   "violazioni": 0,
+   "collMod_ok": 1,
+   "applicato": {
+    "validationLevel": "strict",
+    "validationAction": "error"
+   },
+   "secondi": 29.4
+  },
+  "logs": {
+   "documenti": 6403814,
+   "violazioni": 0,
+   "collMod_ok": 1,
+   "applicato": {
+    "validationLevel": "strict",
+    "validationAction": "error"
+   },
+   "secondi": 69.9
+  },
+  "users": {
+   "documenti": 143130,
+   "violazioni": 0,
+   "collMod_ok": 1,
+   "applicato": {
+    "validationLevel": "strict",
+    "validationAction": "error"
+   },
+   "secondi": 1.3
+  }
+ },
+ "vincoli_non_imposti": {
+  "caches_watchers_negativo": 4,
+  "caches_date_hidden_prima_del_2000": 55,
+  "logs_date_prima_del_2000": 9,
+  "caches_senza_location": 110,
+  "caches_senza_country": 311
+ }
+}

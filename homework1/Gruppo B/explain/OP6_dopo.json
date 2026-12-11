@@ -1,0 +1,169 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "geocaching.osm_links",
+    "parsedQuery": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "forest"
+          }
+        },
+        {
+          "country": {
+            "$eq": "PL"
+          }
+        },
+        {
+          "distance_m": {
+            "$lte": 200
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "644C5541",
+    "planCacheShapeHash": "644C5541",
+    "planCacheKey": "860B9520",
+    "optimizationTimeMillis": 1,
+    "optimizationTimeMicros": 1108,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "FETCH",
+      "nss": "geocaching.osm_links",
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nss": "geocaching.osm_links",
+        "keyPattern": {
+          "country": 1,
+          "category": 1,
+          "distance_m": 1
+        },
+        "indexName": "idx_osm_links_country_cat_dist",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "country": [],
+          "category": [],
+          "distance_m": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "country": [
+            "[\"PL\", \"PL\"]"
+          ],
+          "category": [
+            "[\"forest\", \"forest\"]"
+          ],
+          "distance_m": [
+            "[-inf, 200]"
+          ]
+        }
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 9050,
+    "executionTimeMillis": 71,
+    "executionTimeMicros": 71016,
+    "totalKeysExamined": 9050,
+    "totalDocsExamined": 9050,
+    "executionStages": {
+      "isCached": false,
+      "stage": "FETCH",
+      "nReturned": 9050,
+      "executionTimeMillisEstimate": 70,
+      "works": 9051,
+      "advanced": 9050,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 4,
+      "restoreState": 4,
+      "isEOF": 1,
+      "nss": "geocaching.osm_links",
+      "docsExamined": 9050,
+      "alreadyHasObj": 0,
+      "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 9050,
+        "executionTimeMillisEstimate": 30,
+        "works": 9051,
+        "advanced": 9050,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 4,
+        "restoreState": 4,
+        "isEOF": 1,
+        "nss": "geocaching.osm_links",
+        "keyPattern": {
+          "country": 1,
+          "category": 1,
+          "distance_m": 1
+        },
+        "indexName": "idx_osm_links_country_cat_dist",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+          "country": [],
+          "category": [],
+          "distance_m": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+          "country": [
+            "[\"PL\", \"PL\"]"
+          ],
+          "category": [
+            "[\"forest\", \"forest\"]"
+          ],
+          "distance_m": [
+            "[-inf, 200]"
+          ]
+        },
+        "keysExamined": 9050,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0,
+        "peakTrackedMemBytes": 0
+      }
+    }
+  },
+  "queryShapeHash": "3707C84F122CB951B011CC334422D991B4A61B0545F30A9795225C6F7A1CB89F",
+  "command": {
+    "find": "osm_links",
+    "filter": {
+      "country": "PL",
+      "category": "forest",
+      "distance_m": {
+        "$lte": 200
+      }
+    },
+    "$db": "geocaching"
+  },
+  "serverInfo": {
+    "host": "MichelePC",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

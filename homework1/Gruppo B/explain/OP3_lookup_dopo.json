@@ -1,0 +1,72 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "geocaching.gk_users",
+    "parsedQuery": {
+      "user_id": {
+        "$eq": "a0bdd8417144d5031dd7e7ec93207071"
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "B7DB20EA",
+    "planCacheShapeHash": "B7DB20EA",
+    "planCacheKey": "0FC3A482",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 108,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "EXPRESS_IXSCAN",
+      "keyPattern": {
+        "user_id": 1
+      },
+      "indexName": "idx_gk_users_user_id_unique"
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 1,
+    "executionTimeMillis": 25,
+    "executionTimeMicros": 25843,
+    "totalKeysExamined": 1,
+    "totalDocsExamined": 1,
+    "executionStages": {
+      "isCached": false,
+      "stage": "EXPRESS_IXSCAN",
+      "keyPattern": {
+        "user_id": 1
+      },
+      "indexName": "idx_gk_users_user_id_unique",
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 26,
+      "keysExamined": 1,
+      "docsExamined": 1
+    }
+  },
+  "queryShapeHash": "2C725E5F014C989421F2D40978533239FA963264D0BC49E1B593E9956FE5A5AD",
+  "command": {
+    "find": "gk_users",
+    "filter": {
+      "user_id": "a0bdd8417144d5031dd7e7ec93207071"
+    },
+    "$db": "geocaching"
+  },
+  "serverInfo": {
+    "host": "MichelePC",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

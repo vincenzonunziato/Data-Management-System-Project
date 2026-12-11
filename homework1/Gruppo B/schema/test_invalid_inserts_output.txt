@@ -1,0 +1,30 @@
+TEST SUPERATO: inserimento rifiutato
+Messaggio: Document failed validation
+Dettagli:
+{
+  failingDocumentId: ObjectId('6b055d46efd152294a1dc245'),
+  details: {
+    operatorName: '$jsonSchema',
+    schemaRulesNotSatisfied: [
+      {
+        operatorName: 'properties',
+        propertiesNotSatisfied: [
+          {
+            propertyName: 'gk_id',
+            details: [
+              {
+                operatorName: 'bsonType',
+                specifiedAs: {
+                  bsonType: 'int'
+                },
+                reason: 'type did not match',
+                consideredValue: '12345',
+                consideredType: 'string'
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

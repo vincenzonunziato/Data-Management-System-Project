@@ -1,0 +1,173 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "opencaching.logs",
+  "parsedQuery": {
+   "user_id": {
+    "$eq": "780ffc86c6fe1bfa0566457093eebd93"
+   }
+  },
+  "indexFilterSet": false,
+  "queryHash": "44DC4022",
+  "planCacheShapeHash": "44DC4022",
+  "planCacheKey": "1D34DE9D",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 282,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "LIMIT",
+   "limitAmount": 20,
+   "inputStage": {
+    "stage": "FETCH",
+    "nss": "opencaching.logs",
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nss": "opencaching.logs",
+     "keyPattern": {
+      "user_id": 1,
+      "date": -1,
+      "_id": -1
+     },
+     "indexName": "op4_user_id_date_id",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "user_id": [],
+      "date": [],
+      "_id": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "user_id": [
+       "[\"780ffc86c6fe1bfa0566457093eebd93\", \"780ffc86c6fe1bfa0566457093eebd93\"]"
+      ],
+      "date": [
+       "[MaxKey, MinKey]"
+      ],
+      "_id": [
+       "[MaxKey, MinKey]"
+      ]
+     }
+    }
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 20,
+  "executionTimeMillis": 0,
+  "executionTimeMicros": 766,
+  "totalKeysExamined": 20,
+  "totalDocsExamined": 20,
+  "executionStages": {
+   "isCached": false,
+   "stage": "LIMIT",
+   "nReturned": 20,
+   "executionTimeMillisEstimate": 0,
+   "works": 21,
+   "advanced": 20,
+   "needTime": 0,
+   "needYield": 0,
+   "saveState": 0,
+   "restoreState": 0,
+   "isEOF": 1,
+   "limitAmount": 20,
+   "inputStage": {
+    "stage": "FETCH",
+    "nReturned": 20,
+    "executionTimeMillisEstimate": 0,
+    "works": 20,
+    "advanced": 20,
+    "needTime": 0,
+    "needYield": 0,
+    "saveState": 0,
+    "restoreState": 0,
+    "isEOF": 0,
+    "nss": "opencaching.logs",
+    "docsExamined": 20,
+    "alreadyHasObj": 0,
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nReturned": 20,
+     "executionTimeMillisEstimate": 0,
+     "works": 20,
+     "advanced": 20,
+     "needTime": 0,
+     "needYield": 0,
+     "saveState": 0,
+     "restoreState": 0,
+     "isEOF": 0,
+     "nss": "opencaching.logs",
+     "keyPattern": {
+      "user_id": 1,
+      "date": -1,
+      "_id": -1
+     },
+     "indexName": "op4_user_id_date_id",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "user_id": [],
+      "date": [],
+      "_id": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "user_id": [
+       "[\"780ffc86c6fe1bfa0566457093eebd93\", \"780ffc86c6fe1bfa0566457093eebd93\"]"
+      ],
+      "date": [
+       "[MaxKey, MinKey]"
+      ],
+      "_id": [
+       "[MaxKey, MinKey]"
+      ]
+     },
+     "keysExamined": 20,
+     "seeks": 1,
+     "dupsTested": 0,
+     "dupsDropped": 0,
+     "peakTrackedMemBytes": 0
+    }
+   }
+  }
+ },
+ "queryShapeHash": "A760F1C956BA822F5328F428CFC8BAFB5F6D5354E26FB9EB4DFF2CD4F0DF727A",
+ "command": {
+  "find": "logs",
+  "filter": {
+   "user_id": "780ffc86c6fe1bfa0566457093eebd93"
+  },
+  "sort": {
+   "date": -1,
+   "_id": -1
+  },
+  "limit": 20,
+  "$db": "opencaching"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

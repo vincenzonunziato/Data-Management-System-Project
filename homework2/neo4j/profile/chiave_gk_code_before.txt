@@ -1,0 +1,13 @@
+// chiave_gk_code - fase prima - Neo4j 2026.10.2
+// parametri: {"gk_code": "GK8105"}
+// righe restituite: 1 - db hits totali: 222216 - ms (mediana di 3): 42.7
+
+PROFILE
+MATCH (g:GeoKret {gk_code: $gk_code})
+RETURN g.gk_id AS gk_id, g.gk_code AS gk_code, g.type AS type, g.state AS state
+
++ProduceResults                     rows=1         db hits=0          gk_id, gk_code, type, state
+| +Projection                         rows=1         db hits=0          cache[g.gk_id] AS gk_id, cache[g.gk_code] AS gk_code, cache[g.type] AS type, cache[g.state] AS state
+| | +CacheProperties                    rows=1         db hits=3          cache[g.gk_id], cache[g.type], cache[g.state]
+| | | +Filter                             rows=1         db hits=111106     cache[g.gk_code] = $gk_code
+| | | | +NodeByLabelScan                    rows=111106    db hits=111107     g:GeoKret

@@ -1,0 +1,15 @@
+// chiave_log_id - fase prima - Neo4j 2026.10.2
+// parametri: {"log_id": "48909f2c1d0244ce8aec45a71502a0dc"}
+// righe restituite: 1 - db hits totali: 13093895 - ms (mediana di 3): 4584.8
+
+PROFILE
+MATCH (u:OcUser)-[l:LOGGED {log_id: $log_id}]->(c:Cache)
+RETURN u.user_id AS user_id, c.code AS cache, l.type AS type, l.date AS date
+
++ProduceResults                     rows=1         db hits=0          user_id, cache, type, date
+| +Projection                         rows=1         db hits=2          cache[u.user_id] AS user_id, c.code AS cache, cache[l.type] AS type, cache[l.date] AS date
+| | +CacheProperties                    rows=1         db hits=2          cache[l.type], cache[l.date]
+| | | +Filter                             rows=1         db hits=6403816    l.log_id = $log_id AND c:Cache
+| | | | +Expand(All)                        rows=6403814   db hits=6403814    (u)-[l:LOGGED]->(c)
+| | | | | +CacheProperties                    rows=143130    db hits=143130     cache[u.user_id]
+| | | | | | +NodeByLabelScan                    rows=143130    db hits=143131     u:OcUser

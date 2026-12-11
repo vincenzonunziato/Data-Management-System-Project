@@ -1,0 +1,237 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "opencaching.logs",
+  "parsedQuery": {
+   "$and": [
+    {
+     "$or": [
+      {
+       "$and": [
+        {
+         "date": {
+          "$eq": {
+           "$date": "2024-11-30T09:10:00Z"
+          }
+         }
+        },
+        {
+         "_id": {
+          "$lt": "6613b17df9fe0a2e6d0ab57827a218f6"
+         }
+        }
+       ]
+      },
+      {
+       "date": {
+        "$lt": {
+         "$date": "2024-11-30T09:10:00Z"
+        }
+       }
+      }
+     ]
+    },
+    {
+     "cache_code": {
+      "$eq": "OP18C6"
+     }
+    }
+   ]
+  },
+  "indexFilterSet": false,
+  "queryHash": "554199CA",
+  "planCacheShapeHash": "554199CA",
+  "planCacheKey": "39DA76A1",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 280,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "SORT",
+   "sortPattern": {
+    "date": -1,
+    "_id": -1
+   },
+   "memLimit": 104857600,
+   "limitAmount": 20,
+   "type": "simple",
+   "inputStage": {
+    "stage": "COLLSCAN",
+    "filter": {
+     "$and": [
+      {
+       "$or": [
+        {
+         "$and": [
+          {
+           "date": {
+            "$eq": {
+             "$date": "2024-11-30T09:10:00Z"
+            }
+           }
+          },
+          {
+           "_id": {
+            "$lt": "6613b17df9fe0a2e6d0ab57827a218f6"
+           }
+          }
+         ]
+        },
+        {
+         "date": {
+          "$lt": {
+           "$date": "2024-11-30T09:10:00Z"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "cache_code": {
+        "$eq": "OP18C6"
+       }
+      }
+     ]
+    },
+    "nss": "opencaching.logs",
+    "direction": "forward"
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 20,
+  "executionTimeMillis": 8597,
+  "executionTimeMicros": 8597979,
+  "totalKeysExamined": 0,
+  "totalDocsExamined": 6403814,
+  "executionStages": {
+   "isCached": false,
+   "stage": "SORT",
+   "nReturned": 20,
+   "executionTimeMillisEstimate": 7802,
+   "works": 6403836,
+   "advanced": 20,
+   "needTime": 6403815,
+   "needYield": 0,
+   "saveState": 520,
+   "restoreState": 520,
+   "isEOF": 1,
+   "sortPattern": {
+    "date": -1,
+    "_id": -1
+   },
+   "memLimit": 104857600,
+   "limitAmount": 20,
+   "type": "simple",
+   "totalDataSizeSorted": 7632,
+   "usedDisk": false,
+   "spills": 0,
+   "spilledRecords": 0,
+   "spilledBytes": 0,
+   "spilledDataStorageSize": 0,
+   "peakTrackedMemBytes": 7650,
+   "inputStage": {
+    "stage": "COLLSCAN",
+    "filter": {
+     "$and": [
+      {
+       "$or": [
+        {
+         "$and": [
+          {
+           "date": {
+            "$eq": {
+             "$date": "2024-11-30T09:10:00Z"
+            }
+           }
+          },
+          {
+           "_id": {
+            "$lt": "6613b17df9fe0a2e6d0ab57827a218f6"
+           }
+          }
+         ]
+        },
+        {
+         "date": {
+          "$lt": {
+           "$date": "2024-11-30T09:10:00Z"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "cache_code": {
+        "$eq": "OP18C6"
+       }
+      }
+     ]
+    },
+    "nReturned": 1097,
+    "executionTimeMillisEstimate": 7110,
+    "works": 6403815,
+    "advanced": 1097,
+    "needTime": 6402717,
+    "needYield": 0,
+    "saveState": 520,
+    "restoreState": 520,
+    "isEOF": 1,
+    "nss": "opencaching.logs",
+    "direction": "forward",
+    "docsExamined": 6403814,
+    "seeks": 0
+   }
+  }
+ },
+ "queryShapeHash": "96942A235EFB1C375AA77C3A2DF5D6F2726EBE0149E994D5724C852B1CC99B7D",
+ "peakTrackedMemBytes": 7650,
+ "command": {
+  "find": "logs",
+  "filter": {
+   "cache_code": "OP18C6",
+   "$or": [
+    {
+     "date": {
+      "$lt": {
+       "$date": "2024-11-30T09:10:00Z"
+      }
+     }
+    },
+    {
+     "date": {
+      "$date": "2024-11-30T09:10:00Z"
+     },
+     "_id": {
+      "$lt": "6613b17df9fe0a2e6d0ab57827a218f6"
+     }
+    }
+   ]
+  },
+  "sort": {
+   "date": -1,
+   "_id": -1
+  },
+  "limit": 20,
+  "$db": "opencaching"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

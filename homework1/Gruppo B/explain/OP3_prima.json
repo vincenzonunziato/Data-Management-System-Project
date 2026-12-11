@@ -1,0 +1,128 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "geocaching.gk_moves",
+    "parsedQuery": {
+      "user_id": {
+        "$eq": "a0bdd8417144d5031dd7e7ec93207071"
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "76197120",
+    "planCacheShapeHash": "76197120",
+    "planCacheKey": "280CAE4E",
+    "optimizationTimeMillis": 2,
+    "optimizationTimeMicros": 2011,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "SORT",
+      "sortPattern": {
+        "date": -1
+      },
+      "memLimit": 104857600,
+      "limitAmount": 10,
+      "type": "simple",
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "user_id": {
+            "$eq": "a0bdd8417144d5031dd7e7ec93207071"
+          }
+        },
+        "nss": "geocaching.gk_moves",
+        "direction": "forward"
+      }
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 10,
+    "executionTimeMillis": 8042,
+    "executionTimeMicros": 8042804,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 3190978,
+    "executionStages": {
+      "isCached": false,
+      "stage": "SORT",
+      "nReturned": 10,
+      "executionTimeMillisEstimate": 6999,
+      "works": 3190990,
+      "advanced": 10,
+      "needTime": 3190979,
+      "needYield": 0,
+      "saveState": 471,
+      "restoreState": 471,
+      "isEOF": 1,
+      "sortPattern": {
+        "date": -1
+      },
+      "memLimit": 104857600,
+      "limitAmount": 10,
+      "type": "simple",
+      "totalDataSizeSorted": 3506,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledRecords": 0,
+      "spilledBytes": 0,
+      "spilledDataStorageSize": 0,
+      "peakTrackedMemBytes": 3921,
+      "inputStage": {
+        "stage": "COLLSCAN",
+        "filter": {
+          "user_id": {
+            "$eq": "a0bdd8417144d5031dd7e7ec93207071"
+          }
+        },
+        "nReturned": 322,
+        "executionTimeMillisEstimate": 6075,
+        "works": 3190979,
+        "advanced": 322,
+        "needTime": 3190656,
+        "needYield": 0,
+        "saveState": 471,
+        "restoreState": 471,
+        "isEOF": 1,
+        "nss": "geocaching.gk_moves",
+        "direction": "forward",
+        "docsExamined": 3190978,
+        "seeks": 0
+      }
+    }
+  },
+  "queryShapeHash": "5ED7A16876F45C7776F56271471296E484E5A50B46302C6B4F67E111F2974BA3",
+  "peakTrackedMemBytes": {
+    "high": 0,
+    "low": 3921,
+    "unsigned": false
+  },
+  "command": {
+    "find": "gk_moves",
+    "filter": {
+      "user_id": "a0bdd8417144d5031dd7e7ec93207071"
+    },
+    "sort": {
+      "date": -1
+    },
+    "limit": 10,
+    "$db": "geocaching"
+  },
+  "serverInfo": {
+    "host": "MichelePC",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

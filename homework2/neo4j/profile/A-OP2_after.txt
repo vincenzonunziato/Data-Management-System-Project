@@ -1,0 +1,22 @@
+// A-OP2 - fase dopo - Neo4j 2026.10.2
+// parametri: {"code": "OP18C6"}
+// righe restituite: 1 - db hits totali: 5721 - ms (mediana di 3): 17.5
+
+PROFILE
+MATCH (c:Cache {code: $code})
+OPTIONAL MATCH (c)<-[l:LOGGED]-(u:OcUser)
+WITH c, l, u
+ORDER BY l.date DESC, l.log_id DESC
+LIMIT 20
+RETURN c.code AS code, c.name AS name, c.type AS type, c.status AS status,
+       c.difficulty AS difficulty, c.terrain AS terrain, c.founds AS founds,
+       collect({log_id: l.log_id, type: l.type, date: l.date, user_id: u.user_id}) AS ultimi_log
+
++ProduceResults                     rows=1         db hits=0          code, name, type, status, difficulty, terrain, founds, ultimi_log
+| +EagerAggregation                   rows=1         db hits=80         cache[c.terrain] AS terrain, cache[c.status] AS status, cache[c.code] AS code, cache[c.name] AS name, cache[c.founds] AS founds, cache[c.difficulty] AS difficulty, cache[c.type] AS type, collect({log_id: cache[l.log_id], type: l.type, date: cache[l.date], user_id: u.user_id}) AS ultimi_log
+| | +Top                                rows=20        db hits=0          `l.date` DESC, `l.log_id` DESC LIMIT 20
+| | | +Projection                         rows=1117      db hits=0          cache[l.date] AS `l.date`, cache[l.log_id] AS `l.log_id`
+| | | | +CacheProperties                    rows=1117      db hits=4450       cache[l.date], cache[l.log_id]
+| | | | | +OptionalExpand(All)                rows=1117      db hits=1135       (c)<-[l:LOGGED]-(u) WHERE u:OcUser
+| | | | | | +CacheProperties                    rows=1         db hits=54         cache[c.status], cache[c.name], cache[c.difficulty], cache[c.type], cache[c.terrain], cache[c.founds]
+| | | | | | | +NodeUniqueIndexSeek                rows=1         db hits=2          UNIQUE c:Cache(code) WHERE code = $code, cache[c.code]

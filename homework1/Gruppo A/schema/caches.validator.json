@@ -1,0 +1,348 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "caches",
+    "required": [
+      "_id",
+      "node",
+      "type",
+      "status",
+      "size",
+      "difficulty",
+      "terrain",
+      "founds",
+      "notfounds",
+      "recommendations",
+      "owner_id",
+      "date_hidden",
+      "date_created",
+      "last_modified",
+      "recent_logs"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "string",
+        "pattern": "^O[CPRU][0-9A-Z]{4,5}$"
+      },
+      "node": {
+        "enum": [
+          "PL",
+          "DE",
+          "US",
+          "RO"
+        ]
+      },
+      "name": {
+        "bsonType": "string",
+        "minLength": 1
+      },
+      "type": {
+        "enum": [
+          "Traditional",
+          "Multi",
+          "Quiz",
+          "Virtual",
+          "Event",
+          "Webcam",
+          "Moving",
+          "Own",
+          "Other"
+        ]
+      },
+      "status": {
+        "enum": [
+          "Available",
+          "Temporarily unavailable",
+          "Archived"
+        ]
+      },
+      "size": {
+        "enum": [
+          "nano",
+          "micro",
+          "small",
+          "regular",
+          "large",
+          "xlarge",
+          "other",
+          "none"
+        ]
+      },
+      "difficulty": {
+        "bsonType": "number",
+        "minimum": 1,
+        "maximum": 5,
+        "multipleOf": 0.5
+      },
+      "terrain": {
+        "bsonType": "number",
+        "minimum": 1,
+        "maximum": 5,
+        "multipleOf": 0.5
+      },
+      "rating": {
+        "bsonType": "int",
+        "minimum": 1,
+        "maximum": 5
+      },
+      "rating_votes": {
+        "bsonType": "int",
+        "minimum": 0
+      },
+      "recommendations": {
+        "bsonType": "int",
+        "minimum": 0
+      },
+      "founds": {
+        "bsonType": "int",
+        "minimum": 0
+      },
+      "notfounds": {
+        "bsonType": "int",
+        "minimum": 0
+      },
+      "willattends": {
+        "bsonType": "int",
+        "minimum": 0
+      },
+      "watchers": {
+        "bsonType": "int"
+      },
+      "trip_time": {
+        "bsonType": "number",
+        "minimum": 0
+      },
+      "trip_distance": {
+        "bsonType": "number",
+        "minimum": 0
+      },
+      "req_passwd": {
+        "bsonType": "bool"
+      },
+      "needs_maintenance": {
+        "bsonType": "bool"
+      },
+      "location": {
+        "bsonType": "object",
+        "required": [
+          "type",
+          "coordinates"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "Point"
+            ]
+          },
+          "coordinates": {
+            "bsonType": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": [
+              {
+                "bsonType": "number",
+                "minimum": -180,
+                "maximum": 180
+              },
+              {
+                "bsonType": "number",
+                "minimum": -90,
+                "maximum": 90
+              }
+            ]
+          }
+        }
+      },
+      "country": {
+        "bsonType": "string",
+        "pattern": "^[A-Z]{2}$"
+      },
+      "country_raw": {
+        "bsonType": "string"
+      },
+      "state": {
+        "bsonType": "string"
+      },
+      "date_hidden": {
+        "bsonType": "date"
+      },
+      "date_created": {
+        "bsonType": "date"
+      },
+      "last_modified": {
+        "bsonType": "date"
+      },
+      "last_found": {
+        "bsonType": "date"
+      },
+      "owner_id": {
+        "bsonType": "string",
+        "pattern": "^[0-9a-f]{32}$"
+      },
+      "gc_code": {
+        "bsonType": "string",
+        "pattern": "^GC[0-9A-Z]{1,8}$"
+      },
+      "attributes": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "string",
+          "pattern": "^A[0-9]+$"
+        }
+      },
+      "languages": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "string",
+          "pattern": "^[a-z]{2}$"
+        }
+      },
+      "description_length": {
+        "bsonType": "int",
+        "minimum": 0
+      },
+      "short_description": {
+        "bsonType": "string"
+      },
+      "images_count": {
+        "bsonType": "int",
+        "minimum": 1
+      },
+      "protection_areas": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "properties": {
+            "type": {
+              "bsonType": "string"
+            },
+            "name": {
+              "bsonType": "string"
+            }
+          }
+        }
+      },
+      "alt_waypoints": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "properties": {
+            "type": {
+              "bsonType": "string"
+            },
+            "location": {
+              "bsonType": "object",
+              "required": [
+                "type",
+                "coordinates"
+              ],
+              "properties": {
+                "type": {
+                  "enum": [
+                    "Point"
+                  ]
+                },
+                "coordinates": {
+                  "bsonType": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "items": [
+                    {
+                      "bsonType": "number",
+                      "minimum": -180,
+                      "maximum": 180
+                    },
+                    {
+                      "bsonType": "number",
+                      "minimum": -90,
+                      "maximum": 90
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "geokrety": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "gk_code",
+            "gk_id"
+          ],
+          "properties": {
+            "gk_code": {
+              "bsonType": "string",
+              "pattern": "^GK[0-9A-F]+$"
+            },
+            "gk_id": {
+              "bsonType": "int",
+              "minimum": 1
+            }
+          }
+        }
+      },
+      "url": {
+        "bsonType": "string",
+        "pattern": "^https?://"
+      },
+      "quality_flags": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "string",
+          "pattern": "^[a-z0-9_]+$"
+        }
+      },
+      "recent_logs": {
+        "bsonType": "array",
+        "maxItems": 20,
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "log_id",
+            "user_id",
+            "type",
+            "date",
+            "recommended"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "log_id": {
+              "bsonType": "string",
+              "pattern": "^[0-9a-f]{32}$"
+            },
+            "user_id": {
+              "bsonType": "string",
+              "pattern": "^[0-9a-f]{32}$"
+            },
+            "type": {
+              "enum": [
+                "Found it",
+                "Didn't find it",
+                "Comment",
+                "Archived",
+                "Temporarily unavailable",
+                "Maintenance performed",
+                "Ready to search",
+                "Attended",
+                "Needs maintenance",
+                "Will attend",
+                "OC Team comment",
+                "Moved",
+                "Locked"
+              ]
+            },
+            "date": {
+              "bsonType": "date"
+            },
+            "recommended": {
+              "bsonType": "bool"
+            }
+          }
+        }
+      }
+    }
+  }
+}

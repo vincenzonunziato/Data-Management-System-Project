@@ -1,0 +1,696 @@
+{
+ "script": "query.js v1.0",
+ "eseguito_il": {
+  "$date": "2026-11-21T16:00:31.167Z"
+ },
+ "server": "9.0.4",
+ "database": "opencaching",
+ "query": [
+  {
+   "id": "Q1",
+   "titolo": "Cache mai trovate: occasioni per il primo ritrovamento",
+   "operatori": [
+    "$eq",
+    "$nin",
+    "proiezione",
+    "sort",
+    "limit"
+   ],
+   "collezione": "caches",
+   "filtro": {
+    "status": "Available",
+    "founds": {
+     "$eq": 0
+    },
+    "type": {
+     "$nin": [
+      "Event",
+      "Webcam",
+      "Virtual"
+     ]
+    }
+   },
+   "proiezione": {
+    "name": 1,
+    "type": 1,
+    "country": 1,
+    "difficulty": 1,
+    "terrain": 1,
+    "date_hidden": 1
+   },
+   "ordinamento": {
+    "date_hidden": -1
+   },
+   "salta": 0,
+   "limite": 10,
+   "documenti_che_soddisfano_il_filtro": 3491,
+   "millisecondi": 3618,
+   "explain": {
+    "stadi": [
+     "PROJECTION_SIMPLE",
+     "SORT",
+     "COLLSCAN"
+    ],
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 199096,
+    "nReturned": 10,
+    "executionTimeMillis": 305
+   },
+   "risultati": [
+    {
+     "_id": "OC19232",
+     "name": "Plattdüütsch ut’n Weltrum",
+     "type": "Quiz",
+     "difficulty": 4,
+     "terrain": 1,
+     "country": "DE",
+     "date_hidden": {
+      "$date": "2026-10-26T23:00:00Z"
+     }
+    },
+    {
+     "_id": "OPA8XP",
+     "name": "Mobil bez historii",
+     "type": "Moving",
+     "difficulty": 1,
+     "terrain": 1,
+     "country": "PL",
+     "date_hidden": {
+      "$date": "2026-10-26T23:00:00Z"
+     }
+    },
+    {
+     "_id": "OPA8XF",
+     "name": "Kotlin - mural [K]",
+     "type": "Traditional",
+     "difficulty": 2,
+     "terrain": 1,
+     "country": "PL",
+     "date_hidden": {
+      "$date": "2026-10-25T23:00:00Z"
+     }
+    },
+    {
+     "_id": "OPA8XB",
+     "name": "Obóz Brätz",
+     "type": "Traditional",
+     "difficulty": 1.5,
+     "terrain": 1.5,
+     "country": "PL",
+     "date_hidden": {
+      "$date": "2026-10-24T22:00:00Z"
+     }
+    },
+    {
+     "_id": "OPA8X7",
+     "name": "Muminkowy mural",
+     "type": "Traditional",
+     "difficulty": 1,
+     "terrain": 1,
+     "country": "PL",
+     "date_hidden": {
+      "$date": "2026-10-24T22:00:00Z"
+     }
+    },
+    {
+     "_id": "OC191F3",
+     "name": "Altes Sudhaus",
+     "type": "Traditional",
+     "difficulty": 1.5,
+     "terrain": 1.5,
+     "country": "DE",
+     "date_hidden": {
+      "$date": "2026-10-24T22:00:00Z"
+     }
+    },
+    {
+     "_id": "OPA8X5",
+     "name": "Mogiła",
+     "type": "Other",
+     "difficulty": 1,
+     "terrain": 1,
+     "country": "PL",
+     "date_hidden": {
+      "$date": "2026-10-23T22:00:00Z"
+     }
+    },
+    {
+     "_id": "OPA8X8",
+     "name": "Czarny Rycerz",
+     "type": "Traditional",
+     "difficulty": 3,
+     "terrain": 4,
+     "country": "PL",
+     "date_hidden": {
+      "$date": "2026-10-23T22:00:00Z"
+     }
+    },
+    {
+     "_id": "OPA8X4",
+     "name": "[SS] 3 - Charaktery",
+     "type": "Quiz",
+     "difficulty": 2,
+     "terrain": 1.5,
+     "country": "PL",
+     "date_hidden": {
+      "$date": "2026-10-23T22:00:00Z"
+     }
+    },
+    {
+     "_id": "OPA8XA",
+     "name": "Wieża widokowa na kalenicy",
+     "type": "Traditional",
+     "difficulty": 4,
+     "terrain": 3,
+     "country": "PL",
+     "date_hidden": {
+      "$date": "2026-10-23T22:00:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "titolo": "Sfide: difficolta' o terreno almeno 4,5, gia' trovate, in Polonia o Germania",
+   "operatori": [
+    "$or",
+    "$gte",
+    "$gt",
+    "$in",
+    "proiezione",
+    "sort",
+    "limit"
+   ],
+   "collezione": "caches",
+   "filtro": {
+    "status": "Available",
+    "country": {
+     "$in": [
+      "PL",
+      "DE"
+     ]
+    },
+    "founds": {
+     "$gt": 0
+    },
+    "$or": [
+     {
+      "difficulty": {
+       "$gte": 4.5
+      }
+     },
+     {
+      "terrain": {
+       "$gte": 4.5
+      }
+     }
+    ]
+   },
+   "proiezione": {
+    "name": 1,
+    "type": 1,
+    "country": 1,
+    "difficulty": 1,
+    "terrain": 1,
+    "founds": 1,
+    "recommendations": 1
+   },
+   "ordinamento": {
+    "recommendations": -1,
+    "founds": -1,
+    "_id": 1
+   },
+   "salta": 0,
+   "limite": 10,
+   "documenti_che_soddisfano_il_filtro": 1782,
+   "millisecondi": 446,
+   "explain": {
+    "stadi": [
+     "PROJECTION_SIMPLE",
+     "SORT",
+     "FETCH",
+     "OR",
+     "IXSCAN",
+     "IXSCAN"
+    ],
+    "totalKeysExamined": 31922,
+    "totalDocsExamined": 1782,
+    "nReturned": 10,
+    "executionTimeMillis": 282
+   },
+   "risultati": [
+    {
+     "_id": "OC1762E",
+     "name": "Montecristo",
+     "type": "Multi",
+     "difficulty": 4.5,
+     "terrain": 4.5,
+     "recommendations": 110,
+     "founds": 300,
+     "country": "DE"
+    },
+    {
+     "_id": "OP776E",
+     "name": "Adwentowy Kalendarz Quizowy 2013",
+     "type": "Quiz",
+     "difficulty": 5,
+     "terrain": 2,
+     "recommendations": 108,
+     "founds": 297,
+     "country": "PL"
+    },
+    {
+     "_id": "OP5DEE",
+     "name": "Adwentowy Kalendarz Quizowy 2012",
+     "type": "Quiz",
+     "difficulty": 5,
+     "terrain": 2,
+     "recommendations": 105,
+     "founds": 228,
+     "country": "PL"
+    },
+    {
+     "_id": "OP866H",
+     "name": "Adwentowy Kalendarz Quizowy 2014",
+     "type": "Quiz",
+     "difficulty": 5,
+     "terrain": 2,
+     "recommendations": 103,
+     "founds": 285,
+     "country": "PL"
+    },
+    {
+     "_id": "OP452A",
+     "name": "Adwentowy Kalendarz Quizowy 2011",
+     "type": "Quiz",
+     "difficulty": 5,
+     "terrain": 2,
+     "recommendations": 97,
+     "founds": 192,
+     "country": "PL"
+    },
+    {
+     "_id": "OP13F3",
+     "name": "mushin30 - Sopocki spacer trzynastozgłoskowcem",
+     "type": "Quiz",
+     "difficulty": 4.5,
+     "terrain": 2.5,
+     "recommendations": 89,
+     "founds": 166,
+     "country": "PL"
+    },
+    {
+     "_id": "OP88GL",
+     "name": "/WBT/ Der Große Friedhof",
+     "type": "Quiz",
+     "difficulty": 4.5,
+     "terrain": 1,
+     "recommendations": 81,
+     "founds": 116,
+     "country": "PL"
+    },
+    {
+     "_id": "OP29EA",
+     "name": "Kopalnia uranu",
+     "type": "Traditional",
+     "difficulty": 5,
+     "terrain": 1.5,
+     "recommendations": 75,
+     "founds": 144,
+     "country": "PL"
+    },
+    {
+     "_id": "OP3A03",
+     "name": "Ernest Malinowski [I♥PL]",
+     "type": "Traditional",
+     "difficulty": 4.5,
+     "terrain": 2.5,
+     "recommendations": 75,
+     "founds": 98,
+     "country": "PL"
+    },
+    {
+     "_id": "OP4925",
+     "name": "WENTYLATOREK",
+     "type": "Traditional",
+     "difficulty": 4.5,
+     "terrain": 3,
+     "recommendations": 73,
+     "founds": 122,
+     "country": "PL"
+    }
+   ]
+  },
+  {
+   "id": "Q3",
+   "titolo": "Cache con almeno 3 GeoKrety e un parcheggio indicato (seconda pagina)",
+   "operatori": [
+    "$exists su elemento di array",
+    "$elemMatch",
+    "$slice in proiezione",
+    "sort",
+    "skip",
+    "limit"
+   ],
+   "collezione": "caches",
+   "filtro": {
+    "status": "Available",
+    "geokrety.2": {
+     "$exists": true
+    },
+    "alt_waypoints": {
+     "$elemMatch": {
+      "type": "parking",
+      "location": {
+       "$exists": true
+      }
+     }
+    }
+   },
+   "proiezione": {
+    "name": 1,
+    "country": 1,
+    "geokrety": {
+     "$slice": 3
+    },
+    "alt_waypoints.type": 1
+   },
+   "ordinamento": {
+    "_id": 1
+   },
+   "salta": 10,
+   "limite": 10,
+   "documenti_che_soddisfano_il_filtro": 49,
+   "millisecondi": 505,
+   "explain": {
+    "stadi": [
+     "LIMIT",
+     "PROJECTION_DEFAULT",
+     "SKIP",
+     "FETCH",
+     "IXSCAN"
+    ],
+    "totalKeysExamined": 123379,
+    "totalDocsExamined": 123379,
+    "nReturned": 10,
+    "executionTimeMillis": 437
+   },
+   "risultati": [
+    {
+     "_id": "OP5646",
+     "name": "Witajcie na Stecówce",
+     "country": "PL",
+     "alt_waypoints": [
+      {
+       "type": "parking"
+      }
+     ],
+     "geokrety": [
+      {
+       "gk_code": "GK5A5B",
+       "gk_id": 23131
+      },
+      {
+       "gk_code": "GK83D6",
+       "gk_id": 33750
+      },
+      {
+       "gk_code": "GK13C68",
+       "gk_id": 81000
+      }
+     ]
+    },
+    {
+     "_id": "OP5834",
+     "name": "Grodzisko - Stary Olkusz",
+     "country": "PL",
+     "alt_waypoints": [
+      {
+       "type": "parking"
+      },
+      {
+       "type": "poi"
+      }
+     ],
+     "geokrety": [
+      {
+       "gk_code": "GK4FF8",
+       "gk_id": 20472
+      },
+      {
+       "gk_code": "GK6A80",
+       "gk_id": 27264
+      },
+      {
+       "gk_code": "GKB07D",
+       "gk_id": 45181
+      }
+     ]
+    },
+    {
+     "_id": "OP5837",
+     "name": "Langenstücken – zabójstwo pomszczone nalotem",
+     "country": "PL",
+     "alt_waypoints": [
+      {
+       "type": "parking"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      }
+     ],
+     "geokrety": [
+      {
+       "gk_code": "GKA92D",
+       "gk_id": 43309
+      },
+      {
+       "gk_code": "GKD100",
+       "gk_id": 53504
+      },
+      {
+       "gk_code": "GKFFEF",
+       "gk_id": 65519
+      }
+     ]
+    },
+    {
+     "_id": "OP5C5D",
+     "name": "miastowe ćwiergolenie",
+     "country": "PL",
+     "alt_waypoints": [
+      {
+       "type": "parking"
+      }
+     ],
+     "geokrety": [
+      {
+       "gk_code": "GK6EC7",
+       "gk_id": 28359
+      },
+      {
+       "gk_code": "GK6EC8",
+       "gk_id": 28360
+      },
+      {
+       "gk_code": "GK6ECA",
+       "gk_id": 28362
+      }
+     ]
+    },
+    {
+     "_id": "OP6704",
+     "name": "Bunkier - Punkt oporu \"Krasiczyn\"",
+     "country": "PL",
+     "alt_waypoints": [
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "parking"
+      }
+     ],
+     "geokrety": [
+      {
+       "gk_code": "GK1684F",
+       "gk_id": 92239
+      },
+      {
+       "gk_code": "GK19688",
+       "gk_id": 104072
+      },
+      {
+       "gk_code": "GK1A420",
+       "gk_id": 107552
+      }
+     ]
+    },
+    {
+     "_id": "OP67E0",
+     "name": "Dominikanie w Rzeszowie",
+     "country": "PL",
+     "alt_waypoints": [
+      {
+       "type": "parking"
+      }
+     ],
+     "geokrety": [
+      {
+       "gk_code": "GK1096",
+       "gk_id": 4246
+      },
+      {
+       "gk_code": "GK40ED",
+       "gk_id": 16621
+      },
+      {
+       "gk_code": "GK53C0",
+       "gk_id": 21440
+      }
+     ]
+    },
+    {
+     "_id": "OP6F36",
+     "name": "Punkt Widokowy",
+     "country": "PL",
+     "alt_waypoints": [
+      {
+       "type": "poi"
+      },
+      {
+       "type": "parking"
+      },
+      {
+       "type": "final"
+      }
+     ],
+     "geokrety": [
+      {
+       "gk_code": "GK0AF2",
+       "gk_id": 2802
+      },
+      {
+       "gk_code": "GK2493",
+       "gk_id": 9363
+      },
+      {
+       "gk_code": "GKEE77",
+       "gk_id": 61047
+      }
+     ]
+    },
+    {
+     "_id": "OP72BB",
+     "name": "Mgła wojny",
+     "country": "PL",
+     "alt_waypoints": [
+      {
+       "type": "parking"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      },
+      {
+       "type": "poi"
+      }
+     ],
+     "geokrety": [
+      {
+       "gk_code": "GK8F94",
+       "gk_id": 36756
+      },
+      {
+       "gk_code": "GKA238",
+       "gk_id": 41528
+      },
+      {
+       "gk_code": "GK100AA",
+       "gk_id": 65706
+      }
+     ]
+    },
+    {
+     "_id": "OP80UY",
+     "name": "Most na Rurzycy",
+     "country": "PL",
+     "alt_waypoints": [
+      {
+       "type": "parking"
+      }
+     ],
+     "geokrety": [
+      {
+       "gk_code": "GKE197",
+       "gk_id": 57751
+      },
+      {
+       "gk_code": "GK1451D",
+       "gk_id": 83229
+      },
+      {
+       "gk_code": "GK14CBA",
+       "gk_id": 85178
+      }
+     ]
+    },
+    {
+     "_id": "OP8526",
+     "name": "Zamek krzyżacki w Przezmarku",
+     "country": "PL",
+     "alt_waypoints": [
+      {
+       "type": "parking"
+      }
+     ],
+     "geokrety": [
+      {
+       "gk_code": "GK83A5",
+       "gk_id": 33701
+      },
+      {
+       "gk_code": "GK143ED",
+       "gk_id": 82925
+      },
+      {
+       "gk_code": "GK15F9A",
+       "gk_id": 90010
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

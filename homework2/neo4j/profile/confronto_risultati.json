@@ -1,0 +1,111 @@
+{
+ "operazioni": {
+  "A-OP1": {
+   "esito": "identici",
+   "righe_neo4j": 20,
+   "righe_mongodb": 20,
+   "file_neo4j": "neo4j/profile/risultati/A-OP1_dopo.json"
+  },
+  "A-OP2": {
+   "esito": "identici",
+   "righe_neo4j": 1,
+   "righe_mongodb": 1,
+   "file_neo4j": "neo4j/profile/risultati/A-OP2_dopo.json"
+  },
+  "A-OP4": {
+   "esito": "identici",
+   "righe_neo4j": 1,
+   "righe_mongodb": 1,
+   "file_neo4j": "neo4j/profile/risultati/A-OP4_dopo.json"
+  },
+  "A2": {
+   "esito": "identici",
+   "righe_neo4j": 10,
+   "righe_mongodb": 10,
+   "file_neo4j": "neo4j/profile/risultati/A2_dopo.json"
+  },
+  "B-OP1": {
+   "esito": "identici",
+   "righe_neo4j": 5,
+   "righe_mongodb": 5,
+   "file_neo4j": "neo4j/profile/risultati/B-OP1_dopo.json"
+  },
+  "B-OP2": {
+   "esito": "identici",
+   "righe_neo4j": 5,
+   "righe_mongodb": 5,
+   "file_neo4j": "neo4j/profile/risultati/B-OP2_dopo.json"
+  },
+  "AGG2": {
+   "esito": "identici",
+   "righe_neo4j": 5,
+   "righe_mongodb": 5,
+   "file_neo4j": "neo4j/profile/risultati/AGG2_dopo.json"
+  },
+  "G1_tipica": {
+   "esito": "identici",
+   "righe_neo4j": 10,
+   "righe_mongodb": 10,
+   "file_neo4j": "neo4j/profile/risultati/G1_tipica_dopo.json"
+  },
+  "G1_pesante": {
+   "esito": "identici",
+   "righe_neo4j": 10,
+   "righe_mongodb": 10,
+   "file_neo4j": "neo4j/profile/risultati/G1_pesante_dopo.json"
+  },
+  "G2_tipico": {
+   "esito": "identici",
+   "righe_neo4j": 60,
+   "righe_mongodb": 60,
+   "file_neo4j": "neo4j/profile/risultati/G2_tipico_dopo.json"
+  },
+  "G2_pesante": {
+   "esito": "identici",
+   "righe_neo4j": 420,
+   "righe_mongodb": 420,
+   "file_neo4j": "neo4j/profile/risultati/G2_pesante_dopo.json"
+  },
+  "G3_raggiungibili": {
+   "esito": "identici",
+   "righe_neo4j": 1,
+   "righe_mongodb": 1,
+   "file_neo4j": "neo4j/profile/risultati/G3_raggiungibili_dopo.json"
+  },
+  "G3_cammino": {
+   "passaggi_neo4j": 4,
+   "passaggi_mongodb": 4,
+   "stesso_cammino": true,
+   "stessi_estremi": true,
+   "esito": "identici",
+   "file_neo4j": "neo4j/profile/risultati/G3_cammino_dopo.json"
+  },
+  "G4_tipico": {
+   "esito": "identici",
+   "righe_neo4j": 5,
+   "righe_mongodb": 5,
+   "file_neo4j": "neo4j/profile/risultati/G4_tipico_dopo.json"
+  },
+  "G4_pesante": {
+   "esito": "identici",
+   "righe_neo4j": 20,
+   "righe_mongodb": 20,
+   "file_neo4j": "neo4j/profile/risultati/G4_pesante_dopo.json"
+  }
+ },
+ "rete_tra_cache": {
+  "neo4j": {
+   "archi": 260071,
+   "somma_geokrety": 2231044,
+   "somma_passaggi": 2236164,
+   "sha256": "28b938f69bb67fed2f1d1916025b783fd30e6f1f77ef01f7ebc2ebbb6f0d0281"
+  },
+  "mongodb": {
+   "archi": 260071,
+   "somma_geokrety": 2231044,
+   "somma_passaggi": 2236164,
+   "sha256": "28b938f69bb67fed2f1d1916025b783fd30e6f1f77ef01f7ebc2ebbb6f0d0281"
+  },
+  "esito": "identiche"
+ }
+}

@@ -1,0 +1,55 @@
+[
+  {
+    "collezione": "caches",
+    "nome": "op1_status_location",
+    "chiave": {
+      "status": 1,
+      "location": "2dsphere"
+    },
+    "operazioni": [
+      "OP1"
+    ]
+  },
+  {
+    "collezione": "logs",
+    "nome": "op2_cache_code_date_id",
+    "chiave": {
+      "cache_code": 1,
+      "date": -1,
+      "_id": -1
+    },
+    "operazioni": [
+      "OP2",
+      "OP3"
+    ]
+  },
+  {
+    "collezione": "logs",
+    "nome": "op4_user_id_date_id",
+    "chiave": {
+      "user_id": 1,
+      "date": -1,
+      "_id": -1
+    },
+    "operazioni": [
+      "OP4",
+      "OP3"
+    ]
+  },
+  {
+    "collezione": "caches",
+    "nome": "op5_country_status_type_rec_founds_diff_terr",
+    "chiave": {
+      "country": 1,
+      "status": 1,
+      "type": 1,
+      "recommendations": -1,
+      "founds": -1,
+      "difficulty": 1,
+      "terrain": 1
+    },
+    "operazioni": [
+      "OP5"
+    ]
+  }
+]

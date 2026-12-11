@@ -1,0 +1,267 @@
+{
+ "nodi": {
+  "DE": {
+   "sorgente": "estratti: estratti",
+   "limite_superiore_date": "2026-10-30T12:15:57+01:00 (da index.json + 1 giorno)",
+   "secondi": 75.9,
+   "conteggi": {
+    "cache_lette": 87430,
+    "cache_scritte": 87430,
+    "geokrety_nelle_cache": 792,
+    "log_letti": 1338685,
+    "log_scritti": 1338685,
+    "parti_lette": 4993,
+    "utenti_scritti": 87068
+   },
+   "segnalazioni_cache": {
+    "location_zero": 59,
+    "date_hidden_before_2000": 18,
+    "date_hidden_after_dump": 17,
+    "country_unmapped": 6
+   },
+   "segnalazioni_log": {
+    "date_before_2000": 1
+   },
+   "date_plausibili_min_max": {
+    "date_hidden": [
+     "2000-01-01",
+     "2026-10-30"
+    ],
+    "date_created": [
+     "2005-08-14",
+     "2026-10-27"
+    ],
+    "last_modified": [
+     "2005-08-21",
+     "2026-10-29"
+    ],
+    "last_found": [
+     "2000-01-01",
+     "2026-10-29"
+    ],
+    "date": [
+     "2000-01-01",
+     "2026-10-29"
+    ]
+   },
+   "paesi_non_mappati": {
+    "Netherlands Antilles": 6
+   },
+   "codici_cache_nei_log_assenti_tra_le_cache": 0,
+   "utenti": {
+    "nomi_distinti_dopo_la_normalizzazione": 87068,
+    "nomi_condivisi_da_piu_utenti": 0
+   },
+   "file": {
+    "geocaches": {
+     "righe": 87430,
+     "MB": 76.2
+    },
+    "logs": {
+     "righe": 1338685,
+     "MB": 335.6
+    },
+    "users": {
+     "righe": 87068,
+     "MB": 15.5
+    }
+   }
+  },
+  "PL": {
+   "sorgente": "estratti: estratti",
+   "limite_superiore_date": "2026-10-29T03:10:01+01:00 (da index.json + 1 giorno)",
+   "secondi": 251.3,
+   "conteggi": {
+    "cache_lette": 107813,
+    "cache_scritte": 107813,
+    "geokrety_nelle_cache": 19850,
+    "log_letti": 5053023,
+    "log_scritti": 5053023,
+    "parti_lette": 12414,
+    "utenti_scritti": 54672
+   },
+   "segnalazioni_cache": {
+    "name_missing": 310,
+    "country_missing": 296,
+    "location_zero": 49,
+    "date_hidden_before_2000": 33,
+    "date_hidden_after_dump": 9,
+    "country_unmapped": 3
+   },
+   "segnalazioni_log": {
+    "location_zero": 11,
+    "date_before_2000": 6
+   },
+   "date_plausibili_min_max": {
+    "date_hidden": [
+     "2000-01-01",
+     "2026-10-27"
+    ],
+    "date_created": [
+     "2006-05-25",
+     "2026-10-27"
+    ],
+    "last_modified": [
+     "2006-05-25",
+     "2026-10-27"
+    ],
+    "last_found": [
+     "2006-02-26",
+     "2026-10-27"
+    ],
+    "date": [
+     "2000-06-19",
+     "2026-10-28"
+    ]
+   },
+   "paesi_non_mappati": {
+    "Oceania amerykańska": 1,
+    "Kosowo": 1,
+    "Serbia i Czarnogóra": 1
+   },
+   "codici_cache_nei_log_assenti_tra_le_cache": 0,
+   "utenti": {
+    "nomi_distinti_dopo_la_normalizzazione": 54655,
+    "nomi_condivisi_da_piu_utenti": 10
+   },
+   "file": {
+    "geocaches": {
+     "righe": 107813,
+     "MB": 90.7
+    },
+    "logs": {
+     "righe": 5053023,
+     "MB": 1252.8
+    },
+    "users": {
+     "righe": 54672,
+     "MB": 9.9
+    }
+   }
+  },
+  "RO": {
+   "sorgente": "estratti: estratti",
+   "limite_superiore_date": "2026-11-03T15:25:02+02:00 (da index.json + 1 giorno)",
+   "secondi": 0.2,
+   "conteggi": {
+    "cache_lette": 722,
+    "cache_scritte": 722,
+    "log_letti": 2144,
+    "log_scritti": 2144,
+    "parti_lette": 20,
+    "utenti_scritti": 62
+   },
+   "segnalazioni_cache": {
+    "country_missing": 3
+   },
+   "segnalazioni_log": {},
+   "date_plausibili_min_max": {
+    "date_hidden": [
+     "2007-01-28",
+     "2026-04-04"
+    ],
+    "date_created": [
+     "2014-04-07",
+     "2026-04-05"
+    ],
+    "last_modified": [
+     "2014-04-09",
+     "2026-10-31"
+    ],
+    "last_found": [
+     "2014-02-21",
+     "2026-06-14"
+    ],
+    "date": [
+     "2013-12-21",
+     "2026-10-31"
+    ]
+   },
+   "paesi_non_mappati": {},
+   "codici_cache_nei_log_assenti_tra_le_cache": 0,
+   "utenti": {
+    "nomi_distinti_dopo_la_normalizzazione": 62,
+    "nomi_condivisi_da_piu_utenti": 0
+   },
+   "file": {
+    "geocaches": {
+     "righe": 722,
+     "MB": 0.6
+    },
+    "logs": {
+     "righe": 2144,
+     "MB": 0.5
+    },
+    "users": {
+     "righe": 62,
+     "MB": 0.0
+    }
+   }
+  },
+  "US": {
+   "sorgente": "estratti: estratti",
+   "limite_superiore_date": "2026-11-03T04:35:03-06:00 (da index.json + 1 giorno)",
+   "secondi": 0.8,
+   "conteggi": {
+    "cache_lette": 3131,
+    "cache_scritte": 3131,
+    "geokrety_nelle_cache": 22,
+    "log_letti": 9962,
+    "log_scritti": 9962,
+    "parti_lette": 88,
+    "utenti_scritti": 1328
+   },
+   "segnalazioni_cache": {
+    "country_missing": 3,
+    "location_zero": 2
+   },
+   "segnalazioni_log": {},
+   "date_plausibili_min_max": {
+    "date_hidden": [
+     "2000-06-21",
+     "2026-09-14"
+    ],
+    "date_created": [
+     "2010-08-18",
+     "2026-09-14"
+    ],
+    "last_modified": [
+     "2010-08-18",
+     "2026-09-15"
+    ],
+    "last_found": [
+     "2001-04-28",
+     "2026-10-31"
+    ],
+    "date": [
+     "2001-04-28",
+     "2026-10-31"
+    ]
+   },
+   "paesi_non_mappati": {},
+   "codici_cache_nei_log_assenti_tra_le_cache": 0,
+   "utenti": {
+    "nomi_distinti_dopo_la_normalizzazione": 1328,
+    "nomi_condivisi_da_piu_utenti": 0
+   },
+   "file": {
+    "geocaches": {
+     "righe": 3131,
+     "MB": 2.6
+    },
+    "logs": {
+     "righe": 9962,
+     "MB": 2.5
+    },
+    "users": {
+     "righe": 1328,
+     "MB": 0.2
+    }
+   }
+  }
+ },
+ "script": "pulisci_okapi.py v1.1",
+ "generato_il": "2026-11-16T12:25:31+00:00",
+ "impronta_chiave": "e7f2f41a",
+ "voci_mappa_paesi": 196
+}

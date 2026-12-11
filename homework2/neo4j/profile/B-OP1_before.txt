@@ -1,0 +1,21 @@
+// B-OP1 - fase prima - Neo4j 2026.10.2
+// parametri: {"gk_id": 33029, "da": "2012-01-01T00:00:00Z", "a": "2025-12-31T23:59:59Z", "origine": "homework 1 del Gruppo B (Q1)"}
+// righe restituite: 5 - db hits totali: 222660 - ms (mediana di 3): 42.1
+
+PROFILE
+MATCH (g:GeoKret {gk_id: $gk_id})<-[:OF]-(m:Move)
+WHERE m.date >= datetime($da) AND m.date <= datetime($a) AND m.type IN ['drop', 'grab', 'dip']
+RETURN m.seq AS seq, m.date AS date, m.type AS type, m.waypoint AS waypoint, m.distance_km AS distance_km
+ORDER BY date, seq
+SKIP 5 LIMIT 5
+
++ProduceResults                     rows=5         db hits=0          seq, date, type, waypoint, distance_km
+| +Projection                         rows=5         db hits=4          cache[m.waypoint] AS waypoint, cache[m.distance_km] AS distance_km, cache[m.type] AS type
+| | +CacheProperties                    rows=5         db hits=11         cache[m.waypoint], cache[m.distance_km]
+| | | +Skip                               rows=5         db hits=0          5
+| | | | +Top                                rows=10        db hits=0          date ASC, seq ASC LIMIT 5 + 5
+| | | | | +Projection                         rows=10        db hits=20         cache[m.date] AS date, m.seq AS seq
+| | | | | | +Filter                             rows=10        db hits=345        (cache[m.date] >= RuntimeConstant(datetime($da)) AND cache[m.date] <= RuntimeConstant(datetime($a))) AND cache[m.type] IN $autolist_0 AND m:Move
+| | | | | | | +Expand(All)                        rows=67        db hits=67         (g)<-[:OF]-(m)
+| | | | | | | | +Filter                             rows=1         db hits=111106     g.gk_id = $gk_id
+| | | | | | | | | +NodeByLabelScan                    rows=111106    db hits=111107     g:GeoKret

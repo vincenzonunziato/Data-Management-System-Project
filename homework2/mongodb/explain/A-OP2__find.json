@@ -1,0 +1,123 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "geocaching_hw2.caches",
+  "parsedQuery": {
+   "_id": {
+    "$eq": "OP18C6"
+   }
+  },
+  "indexFilterSet": false,
+  "queryHash": "1F627BC2",
+  "planCacheShapeHash": "1F627BC2",
+  "planCacheKey": "44678E4F",
+  "optimizationTimeMillis": 1,
+  "optimizationTimeMicros": 1955,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "PROJECTION_DEFAULT",
+   "transformBy": {
+    "name": 1,
+    "type": 1,
+    "status": 1,
+    "difficulty": 1,
+    "terrain": 1,
+    "founds": 1,
+    "recent_logs.log_id": 1,
+    "recent_logs.type": 1,
+    "recent_logs.date": 1,
+    "recent_logs.user_id": 1
+   },
+   "inputStage": {
+    "stage": "IDHACK"
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 1,
+  "executionTimeMillis": 10,
+  "executionTimeMicros": 10756,
+  "totalKeysExamined": 1,
+  "totalDocsExamined": 1,
+  "executionStages": {
+   "isCached": false,
+   "stage": "PROJECTION_DEFAULT",
+   "nReturned": 1,
+   "executionTimeMillisEstimate": 9,
+   "works": 2,
+   "advanced": 1,
+   "needTime": 0,
+   "needYield": 0,
+   "saveState": 0,
+   "restoreState": 0,
+   "isEOF": 1,
+   "transformBy": {
+    "name": 1,
+    "type": 1,
+    "status": 1,
+    "difficulty": 1,
+    "terrain": 1,
+    "founds": 1,
+    "recent_logs.log_id": 1,
+    "recent_logs.type": 1,
+    "recent_logs.date": 1,
+    "recent_logs.user_id": 1
+   },
+   "peakTrackedMemBytes": 0,
+   "inputStage": {
+    "stage": "IDHACK",
+    "nReturned": 1,
+    "executionTimeMillisEstimate": 9,
+    "works": 2,
+    "advanced": 1,
+    "needTime": 0,
+    "needYield": 0,
+    "saveState": 0,
+    "restoreState": 0,
+    "isEOF": 1,
+    "keysExamined": 1,
+    "docsExamined": 1
+   }
+  }
+ },
+ "command": {
+  "find": "caches",
+  "filter": {
+   "_id": "OP18C6"
+  },
+  "projection": {
+   "name": 1,
+   "type": 1,
+   "status": 1,
+   "difficulty": 1,
+   "terrain": 1,
+   "founds": 1,
+   "recent_logs.log_id": 1,
+   "recent_logs.type": 1,
+   "recent_logs.date": 1,
+   "recent_logs.user_id": 1
+  },
+  "limit": 1,
+  "$db": "geocaching_hw2"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

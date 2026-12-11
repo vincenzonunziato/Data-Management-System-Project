@@ -1,0 +1,41 @@
+// G4_tipico - fase dopo - Neo4j 2026.10.2
+// parametri: {"user_id": "9a8f3716f274ebb7ebc8e014c3761b5e"}
+// righe restituite: 5 - db hits totali: 1498 - ms (mediana di 3): 18.3
+
+PROFILE
+MATCH (:GkUser {user_id: $user_id})-[:OWNS]->(g:GeoKret)<-[:OF]-(m:Move {type: 'drop'})-[:AT]->(c:Cache)
+OPTIONAL MATCH (m)-[:NEXT*1..]->(fine:Move)
+WHERE fine.type IN ['grab', 'archive']
+   OR (coalesce(fine.type, '') <> 'comment' AND NOT EXISTS { (fine)-[:AT]->(c) })
+WITH g, m, c, min(fine.date) AS ripreso
+MATCH (c)<-[l:LOGGED {type: 'Found it'}]-(u:OcUser)
+WHERE l.date >= m.date AND (ripreso IS NULL OR l.date < ripreso)
+RETURN g.gk_id AS gk_id, c.code AS cache, m.date AS lasciato, ripreso,
+       count(DISTINCT u) AS possibili_testimoni
+ORDER BY possibili_testimoni DESC, gk_id, cache, lasciato
+LIMIT 20
+
++ProduceResults                     rows=5         db hits=0          gk_id, cache, lasciato, ripreso, possibili_testimoni
+| +Top                                rows=5         db hits=0          possibili_testimoni DESC, gk_id ASC, cache ASC, lasciato ASC LIMIT 20
+| | +EagerAggregation                   rows=5         db hits=76         g.gk_id AS gk_id, c.code AS cache, cache[m.date] AS lasciato, ripreso, count(DISTINCT u) AS possibili_testimoni
+| | | +Filter                             rows=19        db hits=670        l.type = $autostring_4 AND cache[l.date] >= cache[m.date] AND (ripreso IS NULL OR cache[l.date] < ripreso) AND u:OcUser
+| | | | +Expand(All)                        rows=346       db hits=353        (c)<-[l:LOGGED]-(u)
+| | | | | +CacheProperties                    rows=7         db hits=14         cache[m.date]
+| | | | | | +EagerAggregation                   rows=7         db hits=44         g, m, c, min(fine.date) AS ripreso
+| | | | | | | +Apply                              rows=24        db hits=0          
+| | | | | | | | +Filter                             rows=7         db hits=14         c:Cache
+| | | | | | | | | +Expand(All)                        rows=7         db hits=20         (m)-[anon_3:AT]->(c)
+| | | | | | | | | | +Filter                             rows=13        db hits=107        m.type = $autostring_0 AND m:Move
+| | | | | | | | | | | +Expand(All)                        rows=34        db hits=37         (g)<-[anon_2:OF]-(m)
+| | | | | | | | | | | | +Filter                             rows=3         db hits=6          g:GeoKret
+| | | | | | | | | | | | | +Expand(All)                        rows=3         db hits=3          (anon_0)-[anon_1:OWNS]->(g)
+| | | | | | | | | | | | | | +NodeUniqueIndexSeek                rows=1         db hits=2          UNIQUE anon_0:GkUser(user_id) WHERE user_id = $user_id
+| | | | | | | | +Optional                           rows=24        db hits=0          g, anon_0, m, anon_1, c, anon_2, anon_3
+| | | | | | | | | +SelectOrAntiSemiApply              rows=22        db hits=0          cache[fine.type] IN $autolist_1
+| | | | | | | | | | +Filter                             rows=22        db hits=88         (cache[fine.type] IN $autolist_1 OR NOT coalesce(cache[fine.type], $autostring_2) = $autostring_3) AND fine:Move
+| | | | | | | | | | | +VarLengthExpand(All)               rows=22        db hits=51         (m)-[:NEXT*]->(fine)
+| | | | | | | | | | | | +Argument                           rows=7         db hits=0          g, anon_3, anon_0, m, anon_1, anon_2, c
+| | | | | | | | | | +Anti                               rows=13        db hits=0          
+| | | | | | | | | | | +Limit                              rows=0         db hits=0          1
+| | | | | | | | | | | | +Expand(Into)                       rows=0         db hits=13         (fine)-[:AT]->(c)
+| | | | | | | | | | | | | +Argument                           rows=13        db hits=0          g, anon_3, anon_0, m, anon_1, fine, anon_2, c

@@ -1,0 +1,307 @@
+{
+  "Q1_timeline_paginata": [
+    {
+      "seq": 63,
+      "date": "2023-03-26T12:31:00.000Z",
+      "type": "dip",
+      "distance_km": 11
+    },
+    {
+      "seq": 64,
+      "date": "2023-03-26T13:54:00.000Z",
+      "type": "dip",
+      "distance_km": 0
+    },
+    {
+      "seq": 65,
+      "date": "2023-03-26T14:10:00.000Z",
+      "type": "dip",
+      "distance_km": 1
+    },
+    {
+      "seq": 66,
+      "date": "2023-03-26T17:02:00.000Z",
+      "type": "dip",
+      "distance_km": 1
+    },
+    {
+      "seq": 67,
+      "date": "2023-03-26T17:12:00.000Z",
+      "type": "drop",
+      "distance_km": 0,
+      "waypoint": "OP9D87"
+    }
+  ],
+  "Q2_geo_quota_verificata": [
+    {
+      "gk_id": 65991,
+      "date": "2021-11-16T10:55:00.000Z",
+      "location": {
+        "coordinates": [
+          14.51388,
+          53.50562
+        ]
+      },
+      "location_origin": "path",
+      "elevation_m": 103
+    },
+    {
+      "gk_id": 80130,
+      "date": "2021-11-16T10:55:00.000Z",
+      "location": {
+        "coordinates": [
+          14.51388,
+          53.50562
+        ]
+      },
+      "location_origin": "path",
+      "elevation_m": 103
+    },
+    {
+      "gk_id": 80133,
+      "date": "2021-11-16T10:55:00.000Z",
+      "location": {
+        "coordinates": [
+          14.51388,
+          53.50562
+        ]
+      },
+      "location_origin": "path",
+      "elevation_m": 103
+    },
+    {
+      "gk_id": 71995,
+      "date": "2021-11-16T10:55:00.000Z",
+      "location": {
+        "coordinates": [
+          14.51388,
+          53.50562
+        ]
+      },
+      "location_origin": "path",
+      "elevation_m": 103
+    },
+    {
+      "gk_id": 79757,
+      "date": "2021-11-16T10:55:00.000Z",
+      "location": {
+        "coordinates": [
+          14.51388,
+          53.50562
+        ]
+      },
+      "location_origin": "path",
+      "elevation_m": 103
+    }
+  ],
+  "Q3_geokrety_logica_cache": [
+    {
+      "gk_id": 97934,
+      "gk_code": "GK17E8E",
+      "type": "Traditional",
+      "state": "dip",
+      "distance_km": 72010,
+      "cache_link": "code",
+      "cache_distance_m": 0.3
+    },
+    {
+      "gk_id": 80794,
+      "gk_code": "GK13B9A",
+      "type": "Traditional",
+      "state": "met",
+      "distance_km": 1364,
+      "cache_link": "code",
+      "cache_distance_m": 0
+    },
+    {
+      "gk_id": 40952,
+      "gk_code": "GK9FF8",
+      "type": "Traditional",
+      "state": "dip",
+      "distance_km": 66479,
+      "cache_link": "proximity",
+      "cache_distance_m": 0
+    },
+    {
+      "gk_id": 28881,
+      "gk_code": "GK70D1",
+      "type": "Traditional",
+      "state": "dip",
+      "distance_km": 127214,
+      "cache_link": "proximity",
+      "cache_distance_m": 0
+    },
+    {
+      "gk_id": 29929,
+      "gk_code": "GK74E9",
+      "type": "Traditional",
+      "state": "dip",
+      "distance_km": 126478,
+      "cache_link": "proximity",
+      "cache_distance_m": 0
+    }
+  ],
+  "Q4_audit_array_osm": [
+    {
+      "waypoint": "OP115F",
+      "country": "PL",
+      "category": "trail",
+      "distance_m": 61.1,
+      "cache_distance_m": 3918,
+      "tags": {
+        "highway": "path",
+        "surface": "unpaved"
+      },
+      "quality_flags": [
+        "waypoint_far_from_cache"
+      ]
+    },
+    {
+      "waypoint": "OP1204",
+      "country": "PL",
+      "category": "trail",
+      "distance_m": 39.2,
+      "cache_distance_m": 914.9,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "segregated": "yes",
+        "surface": "paving_stones"
+      },
+      "quality_flags": [
+        "waypoint_far_from_cache"
+      ]
+    },
+    {
+      "waypoint": "OP1F73",
+      "country": "PL",
+      "category": "trail",
+      "distance_m": 25.63,
+      "cache_distance_m": 1280.1,
+      "tags": {
+        "highway": "path",
+        "surface": "unpaved"
+      },
+      "quality_flags": [
+        "waypoint_far_from_cache"
+      ]
+    },
+    {
+      "waypoint": "OP1FD2",
+      "country": "PL",
+      "category": "trail",
+      "distance_m": 24.33,
+      "cache_distance_m": 1291.8,
+      "tags": {
+        "bicycle": "yes",
+        "highway": "path",
+        "smoothness": "intermediate",
+        "surface": "gravel"
+      },
+      "quality_flags": [
+        "waypoint_far_from_cache"
+      ]
+    },
+    {
+      "waypoint": "OP140A",
+      "country": "PL",
+      "category": "trail",
+      "distance_m": 25.25,
+      "cache_distance_m": 589.5,
+      "tags": {
+        "bicycle": "designated",
+        "foot": "designated",
+        "highway": "path",
+        "segregated": "yes",
+        "smoothness": "excellent",
+        "surface": "paved"
+      },
+      "quality_flags": [
+        "waypoint_far_from_cache"
+      ]
+    }
+  ],
+  "Q5_top10_distanza_km": [
+    {
+      "gk_id": 107118,
+      "gk_code": "GK1A26E",
+      "type": "Traditional",
+      "state": "drop",
+      "distance_km": 991615,
+      "moves_count": 10
+    },
+    {
+      "gk_id": 107475,
+      "gk_code": "GK1A3D3",
+      "type": "Traditional",
+      "state": "drop",
+      "distance_km": 983768,
+      "moves_count": 10
+    },
+    {
+      "gk_id": 107120,
+      "gk_code": "GK1A270",
+      "type": "Traditional",
+      "state": "drop",
+      "distance_km": 940711,
+      "moves_count": 10
+    },
+    {
+      "gk_id": 69551,
+      "gk_code": "GK10FAF",
+      "type": "KretyPost",
+      "state": "dip",
+      "distance_km": 652735,
+      "moves_count": 10
+    },
+    {
+      "gk_id": 69739,
+      "gk_code": "GK1106B",
+      "type": "A human",
+      "state": "dip",
+      "distance_km": 642206,
+      "moves_count": 10
+    },
+    {
+      "gk_id": 30408,
+      "gk_code": "GK76C8",
+      "type": "Traditional",
+      "state": "dip",
+      "distance_km": 585467,
+      "moves_count": 10
+    },
+    {
+      "gk_id": 34603,
+      "gk_code": "GK872B",
+      "type": "Traditional",
+      "state": "dip",
+      "distance_km": 580814,
+      "moves_count": 10
+    },
+    {
+      "gk_id": 39560,
+      "gk_code": "GK9A88",
+      "type": "Traditional",
+      "state": "dip",
+      "distance_km": 573181,
+      "moves_count": 10
+    },
+    {
+      "gk_id": 70024,
+      "gk_code": "GK11188",
+      "type": "Traditional",
+      "state": "dip",
+      "distance_km": 555085,
+      "moves_count": 10
+    },
+    {
+      "gk_id": 69738,
+      "gk_code": "GK1106A",
+      "type": "Traditional",
+      "state": "dip",
+      "distance_km": 537311,
+      "moves_count": 10
+    }
+  ]
+}

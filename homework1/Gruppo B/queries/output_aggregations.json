@@ -1,0 +1,188 @@
+{
+  "AGG1_affidabilita_osm_cache": [
+    {
+      "totale_link": 603,
+      "country": "DE",
+      "category": "attraction",
+      "distanza_media_m": 126.3,
+      "perc_link_code": 10.9
+    },
+    {
+      "totale_link": 4749,
+      "country": "DE",
+      "category": "forest",
+      "distanza_media_m": 55.8,
+      "perc_link_code": 10
+    },
+    {
+      "totale_link": 1417,
+      "country": "DE",
+      "category": "park",
+      "distanza_media_m": 115.4,
+      "perc_link_code": 10.1
+    },
+    {
+      "totale_link": 4688,
+      "country": "DE",
+      "category": "trail",
+      "distanza_media_m": 77,
+      "perc_link_code": 10.2
+    },
+    {
+      "totale_link": 133,
+      "country": "FR",
+      "category": "attraction",
+      "distanza_media_m": 116.7,
+      "perc_link_code": 0
+    },
+    {
+      "totale_link": 1591,
+      "country": "FR",
+      "category": "forest",
+      "distanza_media_m": 53.7,
+      "perc_link_code": 0.2
+    },
+    {
+      "totale_link": 308,
+      "country": "FR",
+      "category": "park",
+      "distanza_media_m": 101.5,
+      "perc_link_code": 0.6
+    },
+    {
+      "totale_link": 1599,
+      "country": "FR",
+      "category": "trail",
+      "distanza_media_m": 72.1,
+      "perc_link_code": 0.3
+    },
+    {
+      "totale_link": 2226,
+      "country": "PL",
+      "category": "attraction",
+      "distanza_media_m": 105.9,
+      "perc_link_code": 79.4
+    },
+    {
+      "totale_link": 9821,
+      "country": "PL",
+      "category": "forest",
+      "distanza_media_m": 47.5,
+      "perc_link_code": 80.4
+    },
+    {
+      "totale_link": 2927,
+      "country": "PL",
+      "category": "park",
+      "distanza_media_m": 90.1,
+      "perc_link_code": 78.4
+    },
+    {
+      "totale_link": 8322,
+      "country": "PL",
+      "category": "trail",
+      "distanza_media_m": 74.7,
+      "perc_link_code": 79.2
+    }
+  ],
+  "AGG2_cronologia_utente_arricchita": [
+    {
+      "gk_id": 110599,
+      "date": "2026-08-30T09:15:00.000Z",
+      "type": "drop",
+      "waypoint": "OP072C",
+      "gk_code": "GK1B007",
+      "gk_type": "Traditional",
+      "stato_attuale": "drop"
+    },
+    {
+      "gk_id": 99849,
+      "date": "2026-08-30T09:15:00.000Z",
+      "type": "drop",
+      "waypoint": "OP072C",
+      "gk_code": "GK18609",
+      "gk_type": "Traditional",
+      "stato_attuale": "drop"
+    },
+    {
+      "gk_id": 110599,
+      "date": "2026-08-25T14:07:00.000Z",
+      "type": "grab",
+      "gk_code": "GK1B007",
+      "gk_type": "Traditional",
+      "stato_attuale": "drop"
+    },
+    {
+      "gk_id": 99849,
+      "date": "2026-08-16T11:09:00.000Z",
+      "type": "grab",
+      "gk_code": "GK18609",
+      "gk_type": "Traditional",
+      "stato_attuale": "drop"
+    },
+    {
+      "gk_id": 33011,
+      "date": "2022-03-31T07:00:00.000Z",
+      "type": "archive",
+      "gk_code": "GK80F3",
+      "gk_type": "Traditional",
+      "stato_attuale": "archive"
+    }
+  ],
+  "AGG3_audit_quality_flags_moves": [
+    {
+      "occorrenze": 105,
+      "flag": "user_missing",
+      "move_type": "archive",
+      "distanza_media_cache_m": null
+    },
+    {
+      "occorrenze": 1143,
+      "flag": "user_missing",
+      "move_type": "comment",
+      "distanza_media_cache_m": null
+    },
+    {
+      "occorrenze": 7924,
+      "flag": "user_missing",
+      "move_type": "dip",
+      "distanza_media_cache_m": 7
+    },
+    {
+      "occorrenze": 41143,
+      "flag": "user_missing",
+      "move_type": "drop",
+      "distanza_media_cache_m": 4891.8
+    },
+    {
+      "occorrenze": 61346,
+      "flag": "user_missing",
+      "move_type": "grab",
+      "distanza_media_cache_m": 6
+    },
+    {
+      "occorrenze": 7367,
+      "flag": "user_missing",
+      "move_type": "met",
+      "distanza_media_cache_m": 274.3
+    },
+    {
+      "occorrenze": 43,
+      "flag": "waypoint_far_from_cache",
+      "move_type": "dip",
+      "distanza_media_cache_m": 240062.2
+    },
+    {
+      "occorrenze": 662,
+      "flag": "waypoint_far_from_cache",
+      "move_type": "drop",
+      "distanza_media_cache_m": 484202.1
+    },
+    {
+      "occorrenze": 59,
+      "flag": "waypoint_far_from_cache",
+      "move_type": "met",
+      "distanza_media_cache_m": 111682
+    }
+  ]
+}

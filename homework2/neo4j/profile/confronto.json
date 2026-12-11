@@ -1,0 +1,116 @@
+{
+ "A-OP1": {
+  "accesso": "NodeByLabelScan, Projection -> NodeIndexSeekByRange, Projection",
+  "db_hits": "493677 -> 6266",
+  "ms": "335.7 -> 16.7",
+  "righe": "20 -> 20"
+ },
+ "A-OP2": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "403999 -> 5721",
+  "ms": "159.7 -> 17.5",
+  "righe": "1 -> 1"
+ },
+ "A-OP4": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "494426 -> 209327",
+  "ms": "462.3 -> 95.2",
+  "righe": "1 -> 1"
+ },
+ "A2": {
+  "accesso": "NodeByLabelScan -> DirectedRelationshipIndexSeek",
+  "db_hits": "18932943 -> 1496626",
+  "ms": "3351.2 -> 10588.0",
+  "righe": "10 -> 10"
+ },
+ "B-OP1": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "222660 -> 449",
+  "ms": "42.1 -> 8.9",
+  "righe": "5 -> 5"
+ },
+ "B-OP2": {
+  "accesso": "NodeByLabelScan, Projection -> NodeIndexSeekByRange, Projection",
+  "db_hits": "5967851 -> 52614",
+  "ms": "1266.3 -> 26.9",
+  "righe": "5 -> 5"
+ },
+ "AGG2": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "60670 -> 3901",
+  "ms": "33.5 -> 8.1",
+  "righe": "5 -> 5"
+ },
+ "G1_tipica": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "8199565 -> 1962697",
+  "ms": "1385.3 -> 365.4",
+  "righe": "10 -> 10"
+ },
+ "G1_pesante": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "8226752 -> 11048065",
+  "ms": "1555.9 -> 2398.3",
+  "righe": "10 -> 10"
+ },
+ "G2_tipico": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "223410 -> 1199",
+  "ms": "48.2 -> 17.9",
+  "righe": "60 -> 60"
+ },
+ "G2_pesante": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "256866 -> 34667",
+  "ms": "94.1 -> 69.7",
+  "righe": "420 -> 420"
+ },
+ "G3_raggiungibili": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "398772 -> 581",
+  "ms": "105.5 -> 5.6",
+  "righe": "1 -> 1"
+ },
+ "G3_cammino": {
+  "accesso": "NodeByLabelScan -> MultiNodeIndexSeek",
+  "db_hits": "796457 -> 71",
+  "ms": "185.2 -> 6.3",
+  "righe": "1 -> 1"
+ },
+ "G4_tipico": {
+  "accesso": "Argument, NodeByLabelScan -> Argument, NodeUniqueIndexSeek",
+  "db_hits": "58267 -> 1498",
+  "ms": "35.3 -> 18.3",
+  "righe": "5 -> 5"
+ },
+ "G4_pesante": {
+  "accesso": "Argument, NodeByLabelScan -> Argument, NodeUniqueIndexSeek",
+  "db_hits": "1599954 -> 1543211",
+  "ms": "323.9 -> 319.0",
+  "righe": "20 -> 20"
+ },
+ "chiave_gk_code": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "222216 -> 5",
+  "ms": "42.7 -> 7.6",
+  "righe": "1 -> 1"
+ },
+ "chiave_log_id": {
+  "accesso": "NodeByLabelScan -> DirectedRelationshipUniqueIndexSeek",
+  "db_hits": "13093895 -> 12",
+  "ms": "4584.8 -> 10.5",
+  "righe": "1 -> 1"
+ },
+ "chiave_move_id": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "12349707 -> 10",
+  "ms": "837.4 -> 8.9",
+  "righe": "1 -> 1"
+ },
+ "chiave_osm_ref": {
+  "accesso": "NodeByLabelScan -> NodeUniqueIndexSeek",
+  "db_hits": "41744 -> 11",
+  "ms": "19.7 -> 8.0",
+  "righe": "1 -> 1"
+ }
+}

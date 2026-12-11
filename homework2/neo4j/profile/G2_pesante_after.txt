@@ -1,0 +1,22 @@
+// G2_pesante - fase dopo - Neo4j 2026.10.2
+// parametri: {"gk_id": 60492}
+// righe restituite: 420 - db hits totali: 34667 - ms (mediana di 3): 69.7
+
+PROFILE
+MATCH (g:GeoKret {gk_id: $gk_id})<-[:OF]-(primo:Move {seq: 1})
+MATCH (primo)-[:NEXT*0..]->(m:Move)-[:AT]->(c:Cache)
+RETURN m.seq AS seq, m.date AS date, m.type AS type, c.code AS cache, c.name AS name
+ORDER BY seq
+
++ProduceResults                     rows=420       db hits=0          seq, date, type, cache, name
+| +Projection                         rows=420       db hits=418        cache[c.code] AS cache, cache[m.date] AS date, cache[c.name] AS name, cache[m.type] AS type
+| | +CacheProperties                    rows=420       db hits=2102       cache[m.date], cache[m.type], cache[c.code], cache[c.name]
+| | | +Sort                               rows=420       db hits=0          seq ASC
+| | | | +Projection                         rows=420       db hits=840        m.seq AS seq
+| | | | | +Filter                             rows=420       db hits=840        c:Cache
+| | | | | | +Expand(All)                        rows=420       db hits=4174       (m)-[:AT]->(c)
+| | | | | | | +Filter                             rows=3754      db hits=7508       m:Move
+| | | | | | | | +VarLengthExpand(All)               rows=3754      db hits=7507       (primo)-[:NEXT*0..]->(m)
+| | | | | | | | | +Filter                             rows=1         db hits=7522       primo.seq = $autoint_0 AND primo:Move
+| | | | | | | | | | +Expand(All)                        rows=3754      db hits=3754       (g)<-[:OF]-(primo)
+| | | | | | | | | | | +NodeUniqueIndexSeek                rows=1         db hits=2          UNIQUE g:GeoKret(gk_id) WHERE gk_id = $gk_id

@@ -1,0 +1,452 @@
+{
+ "script": "test_rifiuti.js v1.0",
+ "eseguito_il": "2026-11-21T15:29:19.335Z",
+ "server": "9.0.4",
+ "database": "opencaching",
+ "documenti_di_partenza": {
+  "cache": "OC0001",
+  "log": "48909f2c1d0244ce8aec45a71502a0dc",
+  "utente": "23d8fac29340a0de512ebb2afd19ac99"
+ },
+ "recent_logs_dopo_il_caso_F": {
+  "elementi": 20,
+  "primo_e_il_nuovo_log": true
+ },
+ "tutti_come_atteso": true,
+ "casi": [
+  {
+   "caso": "A",
+   "descrizione": "Cache valida, copia di una cache reale con un codice di prova (controllo)",
+   "operazione": "db.caches.insertOne({...cache reale, _id: 'OPTEST'})",
+   "atteso": "accettato",
+   "esito": "accettato",
+   "come_atteso": true
+  },
+  {
+   "caso": "B",
+   "descrizione": "Log con tipo scritto in modo diverso dall'elenco ammesso",
+   "operazione": "db.logs.insertOne({...log reale, _id: <prova>, type: 'Found It'})",
+   "atteso": "rifiutato",
+   "esito": "rifiutato",
+   "codice": 121,
+   "messaggio": "Document failed validation",
+   "dettagli": {
+    "failingDocumentId": "0000000000000000000000000000abcd",
+    "details": {
+     "operatorName": "$jsonSchema",
+     "title": "logs",
+     "schemaRulesNotSatisfied": [
+      {
+       "operatorName": "properties",
+       "propertiesNotSatisfied": [
+        {
+         "propertyName": "type",
+         "details": [
+          {
+           "operatorName": "enum",
+           "specifiedAs": {
+            "enum": [
+             "Found it",
+             "Didn't find it",
+             "Comment",
+             "Archived",
+             "Temporarily unavailable",
+             "Maintenance performed",
+             "Ready to search",
+             "Attended",
+             "Needs maintenance",
+             "Will attend",
+             "OC Team comment",
+             "Moved",
+             "Locked"
+            ]
+           },
+           "reason": "value was not found in enum",
+           "consideredValue": "Found It"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "come_atteso": true
+  },
+  {
+   "caso": "C",
+   "descrizione": "Log con la data come testo invece che come data (import senza conversione)",
+   "operazione": "db.logs.insertOne({...log reale, _id: <prova>, date: '2026-11-21T10:00:00+01:00'})",
+   "atteso": "rifiutato",
+   "esito": "rifiutato",
+   "codice": 121,
+   "messaggio": "Document failed validation",
+   "dettagli": {
+    "failingDocumentId": "0000000000000000000000000000abcd",
+    "details": {
+     "operatorName": "$jsonSchema",
+     "title": "logs",
+     "schemaRulesNotSatisfied": [
+      {
+       "operatorName": "properties",
+       "propertiesNotSatisfied": [
+        {
+         "propertyName": "date",
+         "details": [
+          {
+           "operatorName": "bsonType",
+           "specifiedAs": {
+            "bsonType": "date"
+           },
+           "reason": "type did not match",
+           "consideredValue": "2026-11-21T10:00:00+01:00",
+           "consideredType": "string"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "come_atteso": true
+  },
+  {
+   "caso": "D",
+   "descrizione": "Cache con coordinate invertite [lat, lon] in un punto degli Stati Uniti",
+   "operazione": "db.caches.insertOne({...cache reale, _id: 'OUTEST', node: 'US', location: {type: 'Point', coordinates: [32.819917, -97.1956]}})",
+   "atteso": "rifiutato",
+   "esito": "rifiutato",
+   "codice": 121,
+   "messaggio": "Document failed validation",
+   "dettagli": {
+    "failingDocumentId": "OUTEST",
+    "details": {
+     "operatorName": "$jsonSchema",
+     "title": "caches",
+     "schemaRulesNotSatisfied": [
+      {
+       "operatorName": "properties",
+       "propertiesNotSatisfied": [
+        {
+         "propertyName": "location",
+         "details": [
+          {
+           "operatorName": "properties",
+           "propertiesNotSatisfied": [
+            {
+             "propertyName": "coordinates",
+             "details": [
+              {
+               "operatorName": "items",
+               "details": [
+                {
+                 "itemIndex": 1,
+                 "details": [
+                  {
+                   "operatorName": "minimum",
+                   "specifiedAs": {
+                    "minimum": -90
+                   },
+                   "reason": "comparison failed",
+                   "consideredValue": -97.1956
+                  }
+                 ]
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "come_atteso": true
+  },
+  {
+   "caso": "E",
+   "descrizione": "21esimo elemento in recent_logs con $push senza $slice",
+   "operazione": "db.caches.updateOne({_id: 'OPTEST'}, {$push: {recent_logs: <nuovo log>}})",
+   "atteso": "rifiutato",
+   "esito": "rifiutato",
+   "codice": 121,
+   "messaggio": "Plan executor error during update :: caused by :: Document failed validation",
+   "dettagli": {
+    "failingDocumentId": "OPTEST",
+    "details": {
+     "operatorName": "$jsonSchema",
+     "title": "caches",
+     "schemaRulesNotSatisfied": [
+      {
+       "operatorName": "properties",
+       "propertiesNotSatisfied": [
+        {
+         "propertyName": "recent_logs",
+         "details": [
+          {
+           "operatorName": "maxItems",
+           "specifiedAs": {
+            "maxItems": 20
+           },
+           "reason": "array did not match specified length",
+           "consideredValue": [
+            {
+             "log_id": "7586dcf5d9b4ccdd1569bafc28563e2b",
+             "user_id": "26c6b1141e51c0142226f0641a737d4b",
+             "type": "Archived",
+             "date": {
+              "$date": "2022-09-05T22:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "06de5303efe42a47a540b5e4c6b201fb",
+             "user_id": "23d8fac29340a0de512ebb2afd19ac99",
+             "type": "Temporarily unavailable",
+             "date": {
+              "$date": "2021-09-03T22:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "adfdbeb7b6c4138df817a7768488e362",
+             "user_id": "fa25092df595d036557149f67dc57118",
+             "type": "Didn't find it",
+             "date": {
+              "$date": "2021-06-11T18:30:44Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "e91611656ad716049c3bdbad1503e6a6",
+             "user_id": "45ce54e25fa0df9d6f6e4201a008e9ef",
+             "type": "Comment",
+             "date": {
+              "$date": "2020-06-29T22:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "0102d9ff90ed445d717999d279d9d1d2",
+             "user_id": "1488f13aa78eb2f6523267b65eb04720",
+             "type": "Found it",
+             "date": {
+              "$date": "2016-05-07T06:28:08Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "ea74aa56e82a8d4a6694cb6c68e6d4f6",
+             "user_id": "9dddba2ec693768b51d6a29728bb437b",
+             "type": "Found it",
+             "date": {
+              "$date": "2016-05-06T22:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "666c12950b01b51d73fdbe1bd4fa2180",
+             "user_id": "7aa3b25c31e923b3c36e34a162e707ac",
+             "type": "Found it",
+             "date": {
+              "$date": "2016-05-05T13:19:17Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "931ebb059c645540fc387272defcddd1",
+             "user_id": "f5fd0a490da1b048f1aaa6c28af91597",
+             "type": "Found it",
+             "date": {
+              "$date": "2016-01-02T23:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "3ed9706b9a591ee607f06540d4ab356c",
+             "user_id": "f121d77e631493d5687bf2400a5499ff",
+             "type": "Found it",
+             "date": {
+              "$date": "2015-08-28T22:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "fac6ae8261d12abc1ba87c25e620c27f",
+             "user_id": "a5dcd81ea44b0ef5c41672a0fa470d5c",
+             "type": "Found it",
+             "date": {
+              "$date": "2015-07-09T22:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "3219ab6d2369d4d04cc7ae3d5b7420ef",
+             "user_id": "23d8fac29340a0de512ebb2afd19ac99",
+             "type": "Ready to search",
+             "date": {
+              "$date": "2015-06-01T14:52:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "44fb33c9bdf2227d10e39da663860994",
+             "user_id": "23d8fac29340a0de512ebb2afd19ac99",
+             "type": "Comment",
+             "date": {
+              "$date": "2015-05-17T21:16:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "231104825953b5668f07bdacf88eb46b",
+             "user_id": "c177fae21bbb4c063971697c3a75992d",
+             "type": "Comment",
+             "date": {
+              "$date": "2015-05-17T07:35:41Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "5fb5e866c31bf1be79352d1b552225e9",
+             "user_id": "23d8fac29340a0de512ebb2afd19ac99",
+             "type": "Temporarily unavailable",
+             "date": {
+              "$date": "2014-07-19T22:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "cee02a6c7ab9f07a0261d872d32bef2a",
+             "user_id": "8b3caf7dde925870c6e767a43304f8cf",
+             "type": "Found it",
+             "date": {
+              "$date": "2014-07-19T16:37:26Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "864dc60b11a2b11ec0d8ca6ef855f72c",
+             "user_id": "abbb6e2b1b22a940b9398419287d1001",
+             "type": "Found it",
+             "date": {
+              "$date": "2014-07-19T12:50:19Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "b29e3188a85c2fd43c3227370a5959d8",
+             "user_id": "72fce8afef538163b0b6531711ba4dd3",
+             "type": "Found it",
+             "date": {
+              "$date": "2014-07-19T09:20:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "9aca0c45fba1da2ff4dfc37214782337",
+             "user_id": "2a94843ca7900c59963de771eeb6511b",
+             "type": "Found it",
+             "date": {
+              "$date": "2014-07-18T22:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "0edc64272de8c772585204a0d8a0e05f",
+             "user_id": "264337b37c51d60ff3b27416c7820290",
+             "type": "Found it",
+             "date": {
+              "$date": "2014-07-18T22:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "0e7ea68850812813ee5e588c170de6b7",
+             "user_id": "3ff9e944f78d2761b31db372f251d6d9",
+             "type": "Found it",
+             "date": {
+              "$date": "2014-07-18T22:00:00Z"
+             },
+             "recommended": false
+            },
+            {
+             "log_id": "0000000000000000000000000000abcd",
+             "user_id": "2a915ab1c3dc727d65a2544cfac0fc75",
+             "type": "Found it",
+             "date": {
+              "$date": "2026-11-21T15:29:19.148Z"
+             },
+             "recommended": false
+            }
+           ],
+           "numberOfItems": 21
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "come_atteso": true
+  },
+  {
+   "caso": "F",
+   "descrizione": "Stesso elemento con $push, $sort e $slice, come in OP3 (controllo)",
+   "operazione": "db.caches.updateOne({_id: 'OPTEST'}, {$push: {recent_logs: {$each: [<nuovo log>], $sort: {date: -1}, $slice: 20}}})",
+   "atteso": "accettato",
+   "esito": "accettato",
+   "come_atteso": true
+  },
+  {
+   "caso": "G",
+   "descrizione": "Utente con piu' ritrovamenti che log",
+   "operazione": "db.users.insertOne({...utente reale, _id: <prova>, logs_total: 3, founds: 10})",
+   "atteso": "rifiutato",
+   "esito": "rifiutato",
+   "codice": 121,
+   "messaggio": "Document failed validation",
+   "dettagli": {
+    "failingDocumentId": "ffffffffffffffffffffffffffff0000",
+    "details": {
+     "operatorName": "$and",
+     "clausesNotSatisfied": [
+      {
+       "index": 1,
+       "details": {
+        "operatorName": "$expr",
+        "specifiedAs": {
+         "$expr": {
+          "$and": [
+           {
+            "$lte": [
+             "$founds",
+             "$logs_total"
+            ]
+           },
+           {
+            "$lte": [
+             "$first_log",
+             "$last_log"
+            ]
+           }
+          ]
+         }
+        },
+        "reason": "expression did not match",
+        "expressionResult": false
+       }
+      }
+     ]
+    }
+   },
+   "come_atteso": true
+  }
+ ]
+}

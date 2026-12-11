@@ -1,0 +1,23 @@
+// A-OP1 - fase prima - Neo4j 2026.10.2
+// parametri: {"lon": 14.535974, "lat": 53.441064, "raggio_m": 5000, "origine": "homework 1 del Gruppo A (cella con più cache disponibili)"}
+// righe restituite: 20 - db hits totali: 493677 - ms (mediana di 3): 335.7
+
+PROFILE
+WITH point({longitude: $lon, latitude: $lat}) AS centro
+MATCH (c:Cache)
+WHERE c.status = 'Available' AND point.distance(c.location, centro) <= $raggio_m
+WITH c, point.distance(c.location, centro) AS distanza
+RETURN c.code AS code, c.name AS name, c.type AS type, round(distanza) AS distanza_m
+ORDER BY distanza, code
+LIMIT 20
+
++ProduceResults                     rows=20        db hits=0          code, name, type, distanza_m
+| +Projection                         rows=20        db hits=0          cache[c.code] AS code, cache[c.name] AS name, cache[c.type] AS type, round(distanza) AS distanza_m
+| | +CacheProperties                    rows=20        db hits=60         cache[c.name], cache[c.type]
+| | | +Top                                rows=20        db hits=0          distanza ASC, `c.code` ASC LIMIT 20
+| | | | +Projection                         rows=877       db hits=877        cache[c.code] AS `c.code`
+| | | | | +Projection                         rows=877       db hits=0          point.distance(cache[c.location], centro) AS distanza
+| | | | | | +Filter                             rows=877       db hits=293643     c.status = $autostring_0 AND point.distance(cache[c.location], centro) <= $raggio_m
+| | | | | | | +Apply                              rows=199096    db hits=0          
+| | | | | | | | +Projection                         rows=1         db hits=0          point({longitude: $lon, latitude: $lat}) AS centro
+| | | | | | | | +NodeByLabelScan                    rows=199096    db hits=199097     c:Cache

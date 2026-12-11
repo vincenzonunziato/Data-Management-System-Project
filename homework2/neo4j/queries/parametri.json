@@ -1,0 +1,89 @@
+{
+ "A-OP1": {
+  "lon": 14.535974,
+  "lat": 53.441064,
+  "raggio_m": 5000,
+  "origine": "homework 1 del Gruppo A (cella con più cache disponibili)"
+ },
+ "A-OP2": {
+  "code": "OP18C6",
+  "origine": "homework 1 del Gruppo A (cache con più log)"
+ },
+ "A-OP4": {
+  "user_id": "780ffc86c6fe1bfa0566457093eebd93",
+  "origine": "homework 1 del Gruppo A (utente con più log)"
+ },
+ "A2": {
+  "da": "2025-01-01T00:00:00Z",
+  "a": "2026-01-01T00:00:00Z",
+  "origine": "homework 1 del Gruppo A"
+ },
+ "B-OP1": {
+  "gk_id": 33029,
+  "da": "2012-01-01T00:00:00Z",
+  "a": "2025-12-31T23:59:59Z",
+  "origine": "homework 1 del Gruppo B (Q1)"
+ },
+ "B-OP2": {
+  "lon": 14.51192,
+  "lat": 53.545,
+  "raggio_m": 5000,
+  "origine": "homework 1 del Gruppo B (Q2)"
+ },
+ "B-OP3": {
+  "user_id": "a0bdd8417144d5031dd7e7ec93207071",
+  "origine": "homework 1 del Gruppo B (AGG2)"
+ },
+ "chiavi": {
+  "gk_code": "GK8105",
+  "log_id": "48909f2c1d0244ce8aec45a71502a0dc",
+  "move_id": 697908,
+  "osm_ref": "way:358309206",
+  "origine": "gk_code e move_id del GeoKret 33029 di B-OP1; log_id di un log della cache OC1203; osm_ref di un elemento vicino alla cache OP4A21 (tutti presenti negli export)"
+ },
+ "G1": {
+  "tipica": {
+   "code": "OP9XRP",
+   "found_it": 33
+  },
+  "pesante": {
+   "code": "OP18C6",
+   "found_it": 1108
+  },
+  "origine": "cache disponibili: mediana tra quelle con almeno 10 Found it, e la più trovata"
+ },
+ "G2": {
+  "tipico": {
+   "gk_id": 33029
+  },
+  "pesante": {
+   "gk_id": 60492,
+   "movimenti": 3754
+  },
+  "origine": "GeoKret dell'homework 1 del Gruppo B, e quello con più movimenti"
+ },
+ "G3": {
+  "partenza": "OP9C1S",
+  "passaggi_uscenti": 4,
+  "raggiungibili_in_3_passaggi": 175,
+  "arrivo": "OC18203",
+  "distanza_minima": 4,
+  "grado_uscente_mediano": 2.0,
+  "grado_uscente_massimo": [
+   "OP24BB",
+   393
+  ],
+  "origine": "cache con grado uscente mediano (almeno 3); arrivo a 4 passaggi, il primo in ordine alfabetico"
+ },
+ "G4": {
+  "tipico": {
+   "user_id": "9a8f3716f274ebb7ebc8e014c3761b5e",
+   "drop_in_cache": 7
+  },
+  "pesante": {
+   "user_id": "0938cedc7a2ac822dd2c046c0b81b4b7",
+   "drop_in_cache": 2724
+  },
+  "origine": "proprietari con almeno 3 drop in cache dei loro GeoKrety: mediana e massimo"
+ }
+}

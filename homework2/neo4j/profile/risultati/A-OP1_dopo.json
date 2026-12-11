@@ -1,0 +1,122 @@
+[
+ {
+  "code": "OP9F0Q",
+  "name": "[KN] C.H.A.P.S",
+  "type": "Other",
+  "distanza_m": 67.0
+ },
+ {
+  "code": "OP44B6",
+  "name": "HA-02 Szczecińskie Tramwaje",
+  "type": "Traditional",
+  "distanza_m": 142.0
+ },
+ {
+  "code": "OP3126",
+  "name": "A306- Kościół parafialny.",
+  "type": "Quiz",
+  "distanza_m": 185.0
+ },
+ {
+  "code": "OP9798",
+  "name": "#1 Śladami Quistorpów - Jasne Błonia",
+  "type": "Other",
+  "distanza_m": 194.0
+ },
+ {
+  "code": "OP9BDE",
+  "name": "Zabytkowe Wille Szczecina - al. Wojska Polskiego 97 (offset)",
+  "type": "Other",
+  "distanza_m": 223.0
+ },
+ {
+  "code": "OP9B0Z",
+  "name": "Pom - Czynu Polaków",
+  "type": "Traditional",
+  "distanza_m": 254.0
+ },
+ {
+  "code": "OP98UN",
+  "name": "Dziwna budowla w centrum miasta",
+  "type": "Traditional",
+  "distanza_m": 255.0
+ },
+ {
+  "code": "OP9B4K",
+  "name": "Pom - NSZZ",
+  "type": "Other",
+  "distanza_m": 258.0
+ },
+ {
+  "code": "OP9BHN",
+  "name": "Zabytkowe Wille Szczecinie al. Wojska Polskiego 111",
+  "type": "Other",
+  "distanza_m": 266.0
+ },
+ {
+  "code": "OP9F0U",
+  "name": "[KN] A JA ŻEM JEJ POWIEDZIAŁA",
+  "type": "Quiz",
+  "distanza_m": 275.0
+ },
+ {
+  "code": "OP9B4L",
+  "name": "Pom - Węgierski chłopiec",
+  "type": "Other",
+  "distanza_m": 276.0
+ },
+ {
+  "code": "OP9F0S",
+  "name": "[KN] MUZYKA",
+  "type": "Quiz",
+  "distanza_m": 279.0
+ },
+ {
+  "code": "OP9BHM",
+  "name": "Zabytkowe Wille Szczecina al. Wojska Polskiego 95",
+  "type": "Other",
+  "distanza_m": 285.0
+ },
+ {
+  "code": "OP9B92",
+  "name": "Pom - Rzeźba Dorożka",
+  "type": "Traditional",
+  "distanza_m": 298.0
+ },
+ {
+  "code": "OP83TP",
+  "name": "SZKOŁA MUZYCZNA",
+  "type": "Traditional",
+  "distanza_m": 312.0
+ },
+ {
+  "code": "OP7400",
+  "name": "Quiz nie Quiz",
+  "type": "Quiz",
+  "distanza_m": 328.0
+ },
+ {
+  "code": "OP9B93",
+  "name": "Mozaiki Szpital Wojskowy",
+  "type": "Traditional",
+  "distanza_m": 368.0
+ },
+ {
+  "code": "OP9B66",
+  "name": "Pom - Czesław Niemen",
+  "type": "Other",
+  "distanza_m": 410.0
+ },
+ {
+  "code": "OP9161",
+  "name": "Szczecińska Aleja Gwiazd",
+  "type": "Quiz",
+  "distanza_m": 437.0
+ },
+ {
+  "code": "OP979A",
+  "name": "#3 Śladami Quistorpów - Bethanien",
+  "type": "Other",
+  "distanza_m": 441.0
+ }
+]

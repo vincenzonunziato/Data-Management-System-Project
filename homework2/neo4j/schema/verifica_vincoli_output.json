@@ -1,0 +1,125 @@
+{
+ "eseguito_il": "2026-12-10 10:57:35",
+ "controlli": [
+  {
+   "controllo": "Cache.status fuori dai valori ammessi",
+   "violazioni": 0,
+   "secondi": 0.5
+  },
+  {
+   "controllo": "difficulty o terrain fuori da 1-5",
+   "violazioni": 0,
+   "secondi": 0.4
+  },
+  {
+   "controllo": "OcUser: founds > logs_total o first_log > last_log",
+   "violazioni": 0,
+   "secondi": 0.4
+  },
+  {
+   "controllo": "Relazioni con label sbagliate agli estremi (tutti i tipi)",
+   "violazioni": 0,
+   "secondi": 32.9
+  },
+  {
+   "controllo": "Cache senza proprietario o con più proprietari",
+   "violazioni": 0,
+   "secondi": 3.6
+  },
+  {
+   "controllo": "Move con OF diverso da 1 o più NEXT",
+   "violazioni": 0,
+   "secondi": 2.5
+  },
+  {
+   "controllo": "NEXT tra GeoKrety diversi o con seq non consecutivi",
+   "violazioni": 0,
+   "secondi": 7.4
+  },
+  {
+   "controllo": "Coppie (GeoKret, seq) ripetute",
+   "violazioni": 0,
+   "secondi": 2.2
+  },
+  {
+   "controllo": "GeoKrety con catena senza un unico inizio a seq 1",
+   "violazioni": 0,
+   "secondi": 2.0
+  },
+  {
+   "controllo": "Cache.founds diverso dai log Found it + Attended",
+   "violazioni": 63,
+   "secondi": 24.8
+  }
+ ],
+ "scritture": {
+  "A-OP3": {
+   "parametri": {
+    "user_id": "780ffc86c6fe1bfa0566457093eebd93",
+    "code": "OP18C6",
+    "log_id": "prova-hw2-0001",
+    "type": "Found it",
+    "date": "2026-12-09T12:00:00Z",
+    "recommended": true
+   },
+   "prima": {
+    "founds": 1108,
+    "rec": 1,
+    "logs": 41589,
+    "log_della_cache": 1117
+   },
+   "risultato": [
+    {
+     "log_id": "prova-hw2-0001",
+     "founds": 1109,
+     "logs_total": 41590
+    }
+   ],
+   "dopo": {
+    "founds": 1109,
+    "rec": 2,
+    "logs": 41590,
+    "log_della_cache": 1118
+   },
+   "esito": "ok, annullata con rollback"
+  },
+  "B-OP4": {
+   "parametri": {
+    "gk_code": "GK7F58",
+    "user_id": "9a8f3716f274ebb7ebc8e014c3761b5e",
+    "code": "OP18C6",
+    "move_id": 999999999,
+    "date": "2026-12-09T12:00:00Z"
+   },
+   "prima": {
+    "movimenti": 2,
+    "in_cache": [
+     "OP9299"
+    ],
+    "ultimi_movimenti": 1
+   },
+   "risultato": [
+    {
+     "gk_code": "GK7F58",
+     "seq": 3,
+     "cache": "OP18C6"
+    }
+   ],
+   "dopo": {
+    "movimenti": 3,
+    "in_cache": [
+     "OP18C6"
+    ],
+    "ultimi_movimenti": 1
+   },
+   "esito": "ok, annullata con rollback"
+  }
+ },
+ "gk_hop_impronta": {
+  "archi": 260071,
+  "somma_geokrety": 2231044,
+  "somma_passaggi": 2236164,
+  "sha256": "28b938f69bb67fed2f1d1916025b783fd30e6f1f77ef01f7ebc2ebbb6f0d0281",
+  "secondi": 16.5
+ }
+}

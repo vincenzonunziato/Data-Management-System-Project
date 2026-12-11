@@ -1,0 +1,5 @@
+{
+ "errore": "error enumerating plans for query: ns=opencaching.caches limit=20Tree: $and\n    status $eq \"Available\"\n    GEONEAR  field=location maxdist=5000 isNearSphere=0\nSort: {}\nProj: {}\n planner returned error :: caused by :: unable to find index for $geoNear query",
+ "codice": 291,
+ "codeName": "NoQueryExecutionPlans"
+}

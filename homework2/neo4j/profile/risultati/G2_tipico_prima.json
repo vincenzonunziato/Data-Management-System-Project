@@ -1,0 +1,422 @@
+[
+ {
+  "seq": 4,
+  "date": "2017-10-18T14:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP8CQJ",
+  "name": "Żnin-powrót do przeszłości."
+ },
+ {
+  "seq": 5,
+  "date": "2019-08-05T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP8M4P",
+  "name": "121 SGZ Aniela"
+ },
+ {
+  "seq": 6,
+  "date": "2019-08-05T10:01:00.000000000+00:00",
+  "type": null,
+  "cache": "OP8M4P",
+  "name": "121 SGZ Aniela"
+ },
+ {
+  "seq": 7,
+  "date": "2019-08-17T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP921A",
+  "name": "Twierdza Poznań - Schron piechoty J2 IIa"
+ },
+ {
+  "seq": 8,
+  "date": "2019-09-15T15:17:00.000000000+00:00",
+  "type": null,
+  "cache": "OP92H7",
+  "name": "Biały jednorożec"
+ },
+ {
+  "seq": 9,
+  "date": "2019-10-05T14:32:00.000000000+00:00",
+  "type": null,
+  "cache": "OP92W1",
+  "name": "Jaz taktyczny na Noteci 7"
+ },
+ {
+  "seq": 10,
+  "date": "2019-10-26T09:03:00.000000000+00:00",
+  "type": null,
+  "cache": "OP8WJR",
+  "name": "Klęka - cmentarz ewangelicki"
+ },
+ {
+  "seq": 11,
+  "date": "2019-10-26T09:40:00.000000000+00:00",
+  "type": null,
+  "cache": "OP8YF6",
+  "name": "[FJ] - 1983 - Bakshish"
+ },
+ {
+  "seq": 12,
+  "date": "2019-10-26T10:33:00.000000000+00:00",
+  "type": null,
+  "cache": "OP8YFB",
+  "name": "[FJ] - 1991 - Holy Dogs"
+ },
+ {
+  "seq": 13,
+  "date": "2019-10-26T10:43:00.000000000+00:00",
+  "type": null,
+  "cache": "OP8YF8",
+  "name": "[FJ] - 1982 - Rekonstrukcja"
+ },
+ {
+  "seq": 14,
+  "date": "2020-07-18T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP8ZXG",
+  "name": "Pałace i dwory Wielkopolski #182- Miechów"
+ },
+ {
+  "seq": 15,
+  "date": "2020-08-26T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP871Q",
+  "name": "Amfiteatr w Białymstoku"
+ },
+ {
+  "seq": 16,
+  "date": "2020-09-24T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP990P",
+  "name": "Cerkiew w Pasynkach"
+ },
+ {
+  "seq": 17,
+  "date": "2020-09-29T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP96PB",
+  "name": "Weź, poczytaj!"
+ },
+ {
+  "seq": 18,
+  "date": "2021-06-14T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9CZ3",
+  "name": "Chatka Baby Jagi"
+ },
+ {
+  "seq": 19,
+  "date": "2021-07-15T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP15E8",
+  "name": "Miedzianka"
+ },
+ {
+  "seq": 20,
+  "date": "2021-08-01T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP90Z4",
+  "name": "63 dni # 11"
+ },
+ {
+  "seq": 21,
+  "date": "2021-08-27T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9DSB",
+  "name": "[NK] Kąpiel przed nocą"
+ },
+ {
+  "seq": 22,
+  "date": "2021-11-13T11:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9F96",
+  "name": "Synagoga w Aleksandrowie Łódzkim"
+ },
+ {
+  "seq": 23,
+  "date": "2022-03-28T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9GX8",
+  "name": "Kapliczka na starej Dąbrowie"
+ },
+ {
+  "seq": 24,
+  "date": "2022-04-23T10:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP96EZ",
+  "name": "Odlot"
+ },
+ {
+  "seq": 25,
+  "date": "2022-06-15T19:51:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9JED",
+  "name": "OŚZ - XI zlot"
+ },
+ {
+  "seq": 26,
+  "date": "2022-06-17T13:11:00.000000000+00:00",
+  "type": null,
+  "cache": "OP81T8",
+  "name": "Pociąg pancerny Śmiały"
+ },
+ {
+  "seq": 27,
+  "date": "2022-06-17T18:21:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9P8L",
+  "name": "@ z grilla"
+ },
+ {
+  "seq": 28,
+  "date": "2022-06-18T16:43:00.000000000+00:00",
+  "type": null,
+  "cache": "OP97CW",
+  "name": "Wieża (Nie) widokowa- BONUS"
+ },
+ {
+  "seq": 29,
+  "date": "2022-08-27T08:56:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9HKZ",
+  "name": "Pożegnanie wakacji w Sulejowie!"
+ },
+ {
+  "seq": 30,
+  "date": "2022-09-01T14:15:00.000000000+00:00",
+  "type": null,
+  "cache": "OP90WW",
+  "name": "Warszawska Ciemna Masa Kretyniczna 06.2019"
+ },
+ {
+  "seq": 31,
+  "date": "2022-09-26T04:27:00.000000000+00:00",
+  "type": null,
+  "cache": "OP0053",
+  "name": "Kampinoski Park Narodowy"
+ },
+ {
+  "seq": 32,
+  "date": "2022-09-26T04:28:00.000000000+00:00",
+  "type": null,
+  "cache": "OP90WW",
+  "name": "Warszawska Ciemna Masa Kretyniczna 06.2019"
+ },
+ {
+  "seq": 33,
+  "date": "2022-11-12T20:10:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9LYC",
+  "name": "Idą Święta"
+ },
+ {
+  "seq": 34,
+  "date": "2022-11-21T21:18:00.000000000+00:00",
+  "type": null,
+  "cache": "OP92DP",
+  "name": "Parafia św. Apostołów Szymona i Judy Tadeusza w Białce T."
+ },
+ {
+  "seq": 37,
+  "date": "2022-11-24T12:53:00.000000000+00:00",
+  "type": null,
+  "cache": "OP90WW",
+  "name": "Warszawska Ciemna Masa Kretyniczna 06.2019"
+ },
+ {
+  "seq": 39,
+  "date": "2023-01-03T19:49:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9MD4",
+  "name": "[SGK22] Pierwsza Gwiazdka"
+ },
+ {
+  "seq": 40,
+  "date": "2023-02-13T13:10:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9FKA",
+  "name": "Park Skaryszewski #2"
+ },
+ {
+  "seq": 41,
+  "date": "2023-02-13T18:31:00.000000000+00:00",
+  "type": null,
+  "cache": "OP90WW",
+  "name": "Warszawska Ciemna Masa Kretyniczna 06.2019"
+ },
+ {
+  "seq": 42,
+  "date": "2023-03-10T21:05:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9M21",
+  "name": "18 lat minęło..."
+ },
+ {
+  "seq": 43,
+  "date": "2023-03-20T17:25:00.000000000+00:00",
+  "type": null,
+  "cache": "OP8PBU",
+  "name": "Port Jachtowy w Trzebieży"
+ },
+ {
+  "seq": 44,
+  "date": "2023-03-21T14:57:00.000000000+00:00",
+  "type": null,
+  "cache": "OP888A",
+  "name": "Projekt Gryf - suplement"
+ },
+ {
+  "seq": 45,
+  "date": "2023-03-21T16:52:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9C3J",
+  "name": "Schron w Parku Chopina"
+ },
+ {
+  "seq": 46,
+  "date": "2023-03-22T10:20:00.000000000+00:00",
+  "type": null,
+  "cache": "OP1846",
+  "name": "A079- Stanowiska obrony przeciwlotniczej"
+ },
+ {
+  "seq": 47,
+  "date": "2023-03-22T11:05:00.000000000+00:00",
+  "type": null,
+  "cache": "OP4564",
+  "name": "Leśne oczko"
+ },
+ {
+  "seq": 48,
+  "date": "2023-03-22T11:23:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9LDN",
+  "name": "Kości na Padole"
+ },
+ {
+  "seq": 49,
+  "date": "2023-03-22T12:56:00.000000000+00:00",
+  "type": null,
+  "cache": "OP810G",
+  "name": "Stanowiska FLAK w Węgorniku"
+ },
+ {
+  "seq": 50,
+  "date": "2023-03-22T13:28:00.000000000+00:00",
+  "type": null,
+  "cache": "OP5532",
+  "name": "Huta Szkła Gunica"
+ },
+ {
+  "seq": 51,
+  "date": "2023-03-22T16:44:00.000000000+00:00",
+  "type": null,
+  "cache": "OP72BB",
+  "name": "Mgła wojny"
+ },
+ {
+  "seq": 52,
+  "date": "2023-03-23T12:21:00.000000000+00:00",
+  "type": null,
+  "cache": "OP3F5B",
+  "name": "Graniczny mostek"
+ },
+ {
+  "seq": 53,
+  "date": "2023-03-23T12:27:00.000000000+00:00",
+  "type": null,
+  "cache": "OP3F5B",
+  "name": "Graniczny mostek"
+ },
+ {
+  "seq": 54,
+  "date": "2023-03-23T19:23:00.000000000+00:00",
+  "type": null,
+  "cache": "OP8PBZ",
+  "name": "Kolejowa wieża ciśnień w Trzebieży"
+ },
+ {
+  "seq": 55,
+  "date": "2023-03-24T16:00:00.000000000+00:00",
+  "type": null,
+  "cache": "OP9CZG",
+  "name": "Willa Dyrektora"
+ },
+ {
+  "seq": 56,
+  "date": "2023-03-24T19:21:00.000000000+00:00",
+  "type": null,
+  "cache": "OP0977",
+  "name": "Snuffer- \"Z lenistwa\""
+ },
+ {
+  "seq": 57,
+  "date": "2023-03-24T22:08:00.000000000+00:00",
+  "type": null,
+  "cache": "OP7B07",
+  "name": "Skarb"
+ },
+ {
+  "seq": 58,
+  "date": "2023-03-25T13:15:00.000000000+00:00",
+  "type": "dip",
+  "cache": "OP9357",
+  "name": "Fabryka Benzyny Syntetycznej - SCHRON PRZECIWLOTNICZY"
+ },
+ {
+  "seq": 59,
+  "date": "2023-03-25T13:54:00.000000000+00:00",
+  "type": "dip",
+  "cache": "OP9464",
+  "name": "Fabryka Benzyny Syntetycznej - ZBIORNIK."
+ },
+ {
+  "seq": 60,
+  "date": "2023-03-25T18:01:00.000000000+00:00",
+  "type": "dip",
+  "cache": "OP9NB7",
+  "name": "Kot Gacek"
+ },
+ {
+  "seq": 61,
+  "date": "2023-03-25T20:41:00.000000000+00:00",
+  "type": "dip",
+  "cache": "OP90NL",
+  "name": "Szczecin z moich wspomnień ŚCIANA PŁACZU"
+ },
+ {
+  "seq": 63,
+  "date": "2023-03-26T12:31:00.000000000+00:00",
+  "type": "dip",
+  "cache": "OP979C",
+  "name": "#6 Śladami Quistorpów - Ogród Różanka"
+ },
+ {
+  "seq": 64,
+  "date": "2023-03-26T13:54:00.000000000+00:00",
+  "type": "dip",
+  "cache": "OP9NBB",
+  "name": "\"Wiszący przystanek\""
+ },
+ {
+  "seq": 65,
+  "date": "2023-03-26T14:10:00.000000000+00:00",
+  "type": "dip",
+  "cache": "OP9NBA",
+  "name": "\"Początek etapu nr 6\"."
+ },
+ {
+  "seq": 66,
+  "date": "2023-03-26T17:02:00.000000000+00:00",
+  "type": "dip",
+  "cache": "OP9CK0",
+  "name": "Al. Wojska Polskiego - \"Dowództwo 12Dywizji Zmechanizowanej\""
+ },
+ {
+  "seq": 67,
+  "date": "2023-03-26T17:12:00.000000000+00:00",
+  "type": "drop",
+  "cache": "OP9D87",
+  "name": "Al. Wojska Polskiego - \"Trafo\"."
+ }
+]

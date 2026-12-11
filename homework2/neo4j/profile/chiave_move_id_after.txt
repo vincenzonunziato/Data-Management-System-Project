@@ -1,0 +1,14 @@
+// chiave_move_id - fase dopo - Neo4j 2026.10.2
+// parametri: {"move_id": 697908}
+// righe restituite: 1 - db hits totali: 10 - ms (mediana di 3): 8.9
+
+PROFILE
+MATCH (m:Move {move_id: $move_id})-[:OF]->(g:GeoKret)
+RETURN m.move_id AS move_id, m.seq AS seq, m.date AS date, m.type AS type, g.gk_id AS gk_id
+
++ProduceResults                     rows=1         db hits=0          move_id, seq, date, type, gk_id
+| +Projection                         rows=1         db hits=2          g.gk_id AS gk_id, cache[m.date] AS date, cache[m.move_id] AS move_id, cache[m.type] AS type, cache[m.seq] AS seq
+| | +CacheProperties                    rows=1         db hits=3          cache[m.type], cache[m.date], cache[m.seq]
+| | | +Filter                             rows=1         db hits=2          g:GeoKret
+| | | | +Expand(All)                        rows=1         db hits=1          (m)-[:OF]->(g)
+| | | | | +NodeUniqueIndexSeek                rows=1         db hits=2          UNIQUE m:Move(move_id) WHERE move_id = $move_id, cache[m.move_id]

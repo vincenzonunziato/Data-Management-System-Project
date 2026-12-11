@@ -1,0 +1,131 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "geocaching.osm_links",
+    "parsedQuery": {
+      "$and": [
+        {
+          "category": {
+            "$eq": "forest"
+          }
+        },
+        {
+          "country": {
+            "$eq": "PL"
+          }
+        },
+        {
+          "distance_m": {
+            "$lte": 200
+          }
+        }
+      ]
+    },
+    "indexFilterSet": false,
+    "queryHash": "644C5541",
+    "planCacheShapeHash": "644C5541",
+    "planCacheKey": "02D665C0",
+    "optimizationTimeMillis": 3,
+    "optimizationTimeMicros": 3217,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "$and": [
+          {
+            "category": {
+              "$eq": "forest"
+            }
+          },
+          {
+            "country": {
+              "$eq": "PL"
+            }
+          },
+          {
+            "distance_m": {
+              "$lte": 200
+            }
+          }
+        ]
+      },
+      "nss": "geocaching.osm_links",
+      "direction": "forward"
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 9050,
+    "executionTimeMillis": 267,
+    "executionTimeMicros": 267176,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 44059,
+    "executionStages": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "$and": [
+          {
+            "category": {
+              "$eq": "forest"
+            }
+          },
+          {
+            "country": {
+              "$eq": "PL"
+            }
+          },
+          {
+            "distance_m": {
+              "$lte": 200
+            }
+          }
+        ]
+      },
+      "nReturned": 9050,
+      "executionTimeMillisEstimate": 259,
+      "works": 44060,
+      "advanced": 9050,
+      "needTime": 35009,
+      "needYield": 0,
+      "saveState": 16,
+      "restoreState": 16,
+      "isEOF": 1,
+      "nss": "geocaching.osm_links",
+      "direction": "forward",
+      "docsExamined": 44059,
+      "seeks": 0
+    }
+  },
+  "queryShapeHash": "3707C84F122CB951B011CC334422D991B4A61B0545F30A9795225C6F7A1CB89F",
+  "command": {
+    "find": "osm_links",
+    "filter": {
+      "country": "PL",
+      "category": "forest",
+      "distance_m": {
+        "$lte": 200
+      }
+    },
+    "$db": "geocaching"
+  },
+  "serverInfo": {
+    "host": "MichelePC",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

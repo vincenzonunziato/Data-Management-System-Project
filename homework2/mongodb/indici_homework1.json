@@ -1,0 +1,23 @@
+[
+  {"gruppo": "A", "collezione": "caches", "nome": "op1_status_location",
+   "chiave": {"status": 1, "location": "2dsphere"}, "opzioni": {}, "operazioni": ["A-OP1"]},
+  {"gruppo": "A", "collezione": "logs", "nome": "op2_cache_code_date_id",
+   "chiave": {"cache_code": 1, "date": -1, "_id": -1}, "opzioni": {}, "operazioni": ["A-OP2", "A-OP3"]},
+  {"gruppo": "A", "collezione": "logs", "nome": "op4_user_id_date_id",
+   "chiave": {"user_id": 1, "date": -1, "_id": -1}, "opzioni": {}, "operazioni": ["A-OP4", "A-OP3"]},
+  {"gruppo": "A", "collezione": "caches", "nome": "op5_country_status_type_rec_founds_diff_terr",
+   "chiave": {"country": 1, "status": 1, "type": 1, "recommendations": -1, "founds": -1, "difficulty": 1, "terrain": 1},
+   "opzioni": {}, "operazioni": ["A-OP5"]},
+  {"gruppo": "B", "collezione": "gk_moves", "nome": "idx_gk_moves_gk_id_date",
+   "chiave": {"gk_id": 1, "date": 1}, "opzioni": {}, "operazioni": ["B-OP1"]},
+  {"gruppo": "B", "collezione": "gk_moves", "nome": "idx_gk_moves_user_id_date",
+   "chiave": {"user_id": 1, "date": -1}, "opzioni": {"sparse": true}, "operazioni": ["B-OP3"]},
+  {"gruppo": "B", "collezione": "gk_moves", "nome": "idx_gk_moves_location_2dsphere",
+   "chiave": {"location": "2dsphere"}, "opzioni": {}, "operazioni": ["B-OP2"]},
+  {"gruppo": "B", "collezione": "osm_links", "nome": "idx_osm_links_country_cat_dist",
+   "chiave": {"country": 1, "category": 1, "distance_m": 1}, "opzioni": {}, "operazioni": ["B-OP6"]},
+  {"gruppo": "B", "collezione": "geokrety", "nome": "idx_geokrety_gk_code_unique",
+   "chiave": {"gk_code": 1}, "opzioni": {"unique": true}, "operazioni": ["B-OP4"]},
+  {"gruppo": "B", "collezione": "gk_users", "nome": "idx_gk_users_user_id_unique",
+   "chiave": {"user_id": 1}, "opzioni": {"unique": true}, "operazioni": ["B-OP3", "B-OP4"]}
+]

@@ -1,0 +1,155 @@
+{
+ "script": "importa.py v1.0",
+ "eseguito_il": "2026-11-21T14:48:30+00:00",
+ "server": {
+  "versione": "9.0.4",
+  "replica_set": null
+ },
+ "database": "opencaching",
+ "nodi": [
+  "DE",
+  "PL",
+  "RO",
+  "US"
+ ],
+ "recent_logs_n": 20,
+ "collezioni": {
+  "caches": {
+   "per_nodo": {
+    "DE": {
+     "righe": 87430,
+     "inserite": 87430
+    },
+    "PL": {
+     "righe": 107813,
+     "inserite": 107813
+    },
+    "RO": {
+     "righe": 722,
+     "inserite": 722
+    },
+    "US": {
+     "righe": 3131,
+     "inserite": 3131
+    }
+   },
+   "problemi": {},
+   "secondi": 13.3,
+   "documenti": 199096
+  },
+  "logs": {
+   "per_nodo": {
+    "DE": {
+     "righe": 1338685,
+     "inserite": 1338685
+    },
+    "PL": {
+     "righe": 5053023,
+     "inserite": 5053023
+    },
+    "RO": {
+     "righe": 2144,
+     "inserite": 2144
+    },
+    "US": {
+     "righe": 9962,
+     "inserite": 9962
+    }
+   },
+   "problemi": {},
+   "secondi": 265.4,
+   "documenti": 6403814
+  },
+  "users": {
+   "per_nodo": {
+    "DE": {
+     "righe": 87068,
+     "inserite": 87068
+    },
+    "PL": {
+     "righe": 54672,
+     "inserite": 54672
+    },
+    "RO": {
+     "righe": 62,
+     "inserite": 62
+    },
+    "US": {
+     "righe": 1328,
+     "inserite": 1328
+    }
+   },
+   "problemi": {},
+   "secondi": 3.2,
+   "documenti": 143130
+  }
+ },
+ "stats_prima_di_recent_logs": {
+  "caches": {
+   "count": 199096,
+   "size": 164177674,
+   "avgObjSize": 824,
+   "storageSize": 48238592,
+   "nindexes": 1,
+   "totalIndexSize": 2375680
+  },
+  "logs": {
+   "count": 6403814,
+   "size": 1408861103,
+   "avgObjSize": 220,
+   "storageSize": 758898688,
+   "nindexes": 1,
+   "totalIndexSize": 580575232
+  },
+  "users": {
+   "count": 143130,
+   "size": 20300535,
+   "avgObjSize": 141,
+   "storageSize": 4096,
+   "nindexes": 1,
+   "totalIndexSize": 86016
+  }
+ },
+ "recent_logs": {
+  "secondi_costruzione": 637.6,
+  "cache_senza_log": 5583,
+  "controlli": {
+   "cache_con_log": 193513,
+   "codici_cache_dei_log_assenti_in_caches": 0,
+   "cache_con_recent_logs": 193513,
+   "elementi_attesi": 2763242,
+   "elementi_presenti": 2763242,
+   "massimo_elementi": 20,
+   "cache_con_recent_logs_non_in_ordine": 0,
+   "cache_con_primo_elemento_non_piu_recente": 0
+  },
+  "secondi_controlli": 84.8
+ },
+ "stats_dopo_recent_logs": {
+  "caches": {
+   "count": 199096,
+   "size": 574387039,
+   "avgObjSize": 2884,
+   "storageSize": 320491520,
+   "nindexes": 1,
+   "totalIndexSize": 2375680
+  },
+  "logs": {
+   "count": 6403814,
+   "size": 1408861103,
+   "avgObjSize": 220,
+   "storageSize": 761319424,
+   "nindexes": 1,
+   "totalIndexSize": 581050368
+  },
+  "users": {
+   "count": 143130,
+   "size": 20300535,
+   "avgObjSize": 141,
+   "storageSize": 9519104,
+   "nindexes": 1,
+   "totalIndexSize": 6004736
+  }
+ },
+ "secondi_totali": 1012.1
+}

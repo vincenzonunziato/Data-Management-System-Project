@@ -1,0 +1,689 @@
+{
+ "fase": "prima",
+ "database": "neo4j",
+ "eseguito_il": "2026-12-10 10:52:24",
+ "ripetizioni": 3,
+ "misure": {
+  "A-OP1": {
+   "file_query": "queries/A-OP1.cypher",
+   "parametri": {
+    "lon": 14.535974,
+    "lat": 53.441064,
+    "raggio_m": 5000,
+    "origine": "homework 1 del Gruppo A (cella con più cache disponibili)"
+   },
+   "righe_restituite": 20,
+   "operatori_di_accesso": [
+    "Projection",
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Top",
+    "Projection",
+    "Projection",
+    "Filter",
+    "Apply",
+    "Projection",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 493677,
+   "ms_mediana": 335.7,
+   "ms_esecuzioni": [
+    466.4,
+    335.7,
+    146.1
+   ],
+   "ms_con_profile": 782.2,
+   "file_profile": "profile/A-OP1_before.txt",
+   "file_risultati": "profile/risultati/A-OP1_prima.json"
+  },
+  "A-OP2": {
+   "file_query": "queries/A-OP2.cypher",
+   "parametri": {
+    "code": "OP18C6"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "EagerAggregation",
+    "CacheProperties",
+    "Top",
+    "Projection",
+    "CacheProperties",
+    "OptionalExpand(All)",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 403999,
+   "ms_mediana": 159.7,
+   "ms_esecuzioni": [
+    163.2,
+    154.6,
+    159.7
+   ],
+   "ms_con_profile": 349.8,
+   "file_profile": "profile/A-OP2_before.txt",
+   "file_risultati": "profile/risultati/A-OP2_prima.json"
+  },
+  "A-OP4": {
+   "file_query": "queries/A-OP4.cypher",
+   "parametri": {
+    "user_id": "780ffc86c6fe1bfa0566457093eebd93"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "EagerAggregation",
+    "CacheProperties",
+    "Top",
+    "Projection",
+    "CacheProperties",
+    "OptionalExpand(All)",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 494426,
+   "ms_mediana": 462.3,
+   "ms_esecuzioni": [
+    608.1,
+    462.3,
+    402.9
+   ],
+   "ms_con_profile": 678.8,
+   "file_profile": "profile/A-OP4_before.txt",
+   "file_risultati": "profile/risultati/A-OP4_prima.json"
+  },
+  "A2": {
+   "file_query": "queries/A2.cypher",
+   "parametri": {
+    "da": "2025-01-01T00:00:00Z",
+    "a": "2026-01-01T00:00:00Z",
+    "origine": "homework 1 del Gruppo A"
+   },
+   "righe_restituite": 10,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Top",
+    "EagerAggregation",
+    "Filter",
+    "Expand(All)",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 18932943,
+   "ms_mediana": 3351.2,
+   "ms_esecuzioni": [
+    3671.7,
+    3351.2,
+    2873.4
+   ],
+   "ms_con_profile": 8235.1,
+   "file_profile": "profile/A2_before.txt",
+   "file_risultati": "profile/risultati/A2_prima.json"
+  },
+  "B-OP1": {
+   "file_query": "queries/B-OP1.cypher",
+   "parametri": {
+    "gk_id": 33029,
+    "da": "2012-01-01T00:00:00Z",
+    "a": "2025-12-31T23:59:59Z",
+    "origine": "homework 1 del Gruppo B (Q1)"
+   },
+   "righe_restituite": 5,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Skip",
+    "Top",
+    "Projection",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 222660,
+   "ms_mediana": 42.1,
+   "ms_esecuzioni": [
+    48.3,
+    37.4,
+    42.1
+   ],
+   "ms_con_profile": 185.3,
+   "file_profile": "profile/B-OP1_before.txt",
+   "file_risultati": "profile/risultati/B-OP1_prima.json"
+  },
+  "B-OP2": {
+   "file_query": "queries/B-OP2.cypher",
+   "parametri": {
+    "lon": 14.51192,
+    "lat": 53.545,
+    "raggio_m": 5000,
+    "origine": "homework 1 del Gruppo B (Q2)"
+   },
+   "righe_restituite": 5,
+   "operatori_di_accesso": [
+    "Projection",
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "Top",
+    "Projection",
+    "CacheProperties",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Apply",
+    "Projection",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 5967851,
+   "ms_mediana": 1266.3,
+   "ms_esecuzioni": [
+    1310.4,
+    1266.3,
+    1052.3
+   ],
+   "ms_con_profile": 1758.8,
+   "file_profile": "profile/B-OP2_before.txt",
+   "file_risultati": "profile/risultati/B-OP2_prima.json"
+  },
+  "AGG2": {
+   "file_query": "queries/AGG2.cypher",
+   "parametri": {
+    "user_id": "a0bdd8417144d5031dd7e7ec93207071"
+   },
+   "righe_restituite": 5,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Top",
+    "Projection",
+    "CacheProperties",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 60670,
+   "ms_mediana": 33.5,
+   "ms_esecuzioni": [
+    37.1,
+    33.5,
+    25.6
+   ],
+   "ms_con_profile": 111.2,
+   "file_profile": "profile/AGG2_before.txt",
+   "file_risultati": "profile/risultati/AGG2_prima.json"
+  },
+  "G1_tipica": {
+   "file_query": "queries/G1.cypher",
+   "parametri": {
+    "code": "OP9XRP"
+   },
+   "righe_restituite": 10,
+   "operatori_di_accesso": [
+    "NodeByLabelScan",
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "Top",
+    "Projection",
+    "OrderedAggregation",
+    "Filter",
+    "NodeHashJoin",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "NodeByLabelScan",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 8199565,
+   "ms_mediana": 1385.3,
+   "ms_esecuzioni": [
+    1448.7,
+    1380.7,
+    1385.3
+   ],
+   "ms_con_profile": 2330.9,
+   "file_profile": "profile/G1_tipica_before.txt",
+   "file_risultati": "profile/risultati/G1_tipica_prima.json"
+  },
+  "G1_pesante": {
+   "file_query": "queries/G1.cypher",
+   "parametri": {
+    "code": "OP18C6"
+   },
+   "righe_restituite": 10,
+   "operatori_di_accesso": [
+    "NodeByLabelScan",
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "Top",
+    "Projection",
+    "OrderedAggregation",
+    "Filter",
+    "NodeHashJoin",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "NodeByLabelScan",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 8226752,
+   "ms_mediana": 1555.9,
+   "ms_esecuzioni": [
+    1555.9,
+    1631.1,
+    1447.1
+   ],
+   "ms_con_profile": 1754.7,
+   "file_profile": "profile/G1_pesante_before.txt",
+   "file_risultati": "profile/risultati/G1_pesante_prima.json"
+  },
+  "G2_tipico": {
+   "file_query": "queries/G2.cypher",
+   "parametri": {
+    "gk_id": 33029
+   },
+   "righe_restituite": 60,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Sort",
+    "Projection",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "VarLengthExpand(All)",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 223410,
+   "ms_mediana": 48.2,
+   "ms_esecuzioni": [
+    49.6,
+    46.8,
+    48.2
+   ],
+   "ms_con_profile": 163.3,
+   "file_profile": "profile/G2_tipico_before.txt",
+   "file_risultati": "profile/risultati/G2_tipico_prima.json"
+  },
+  "G2_pesante": {
+   "file_query": "queries/G2.cypher",
+   "parametri": {
+    "gk_id": 60492
+   },
+   "righe_restituite": 420,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Sort",
+    "Projection",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "VarLengthExpand(All)",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 256866,
+   "ms_mediana": 94.1,
+   "ms_esecuzioni": [
+    94.1,
+    135.2,
+    92.8
+   ],
+   "ms_con_profile": 118.1,
+   "file_profile": "profile/G2_pesante_before.txt",
+   "file_risultati": "profile/risultati/G2_pesante_prima.json"
+  },
+  "G3_raggiungibili": {
+   "file_query": "queries/G3_raggiungibili.cypher",
+   "parametri": {
+    "partenza": "OP9C1S"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "EagerAggregation",
+    "Filter",
+    "VarLengthExpand(Pruning,BFS,All)",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 398772,
+   "ms_mediana": 105.5,
+   "ms_esecuzioni": [
+    105.5,
+    118.2,
+    94.6
+   ],
+   "ms_con_profile": 181.9,
+   "file_profile": "profile/G3_raggiungibili_before.txt",
+   "file_risultati": "profile/risultati/G3_raggiungibili_prima.json"
+  },
+  "G3_cammino": {
+   "file_query": "queries/G3_cammino.cypher",
+   "parametri": {
+    "partenza": "OP9C1S",
+    "arrivo": "OC18203"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeByLabelScan",
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "ShortestPath",
+    "CartesianProduct",
+    "Filter",
+    "NodeByLabelScan",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 796457,
+   "ms_mediana": 185.2,
+   "ms_esecuzioni": [
+    203.9,
+    170.7,
+    185.2
+   ],
+   "ms_con_profile": 284.9,
+   "file_profile": "profile/G3_cammino_before.txt",
+   "file_risultati": "profile/risultati/G3_cammino_prima.json"
+  },
+  "G4_tipico": {
+   "file_query": "queries/G4.cypher",
+   "parametri": {
+    "user_id": "9a8f3716f274ebb7ebc8e014c3761b5e"
+   },
+   "righe_restituite": 5,
+   "operatori_di_accesso": [
+    "NodeByLabelScan",
+    "Argument",
+    "Argument"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Top",
+    "EagerAggregation",
+    "Filter",
+    "Expand(All)",
+    "CacheProperties",
+    "EagerAggregation",
+    "Apply",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "NodeByLabelScan",
+    "Optional",
+    "SelectOrAntiSemiApply",
+    "Filter",
+    "VarLengthExpand(All)",
+    "Argument",
+    "Anti",
+    "Limit",
+    "Expand(Into)",
+    "Argument"
+   ],
+   "db_hits_totali": 58267,
+   "ms_mediana": 35.3,
+   "ms_esecuzioni": [
+    44.1,
+    35.3,
+    30.9
+   ],
+   "ms_con_profile": 217.6,
+   "file_profile": "profile/G4_tipico_before.txt",
+   "file_risultati": "profile/risultati/G4_tipico_prima.json"
+  },
+  "G4_pesante": {
+   "file_query": "queries/G4.cypher",
+   "parametri": {
+    "user_id": "0938cedc7a2ac822dd2c046c0b81b4b7"
+   },
+   "righe_restituite": 20,
+   "operatori_di_accesso": [
+    "NodeByLabelScan",
+    "Argument",
+    "Argument"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Top",
+    "EagerAggregation",
+    "Filter",
+    "Expand(All)",
+    "CacheProperties",
+    "EagerAggregation",
+    "Apply",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "Expand(All)",
+    "Filter",
+    "NodeByLabelScan",
+    "Optional",
+    "SelectOrAntiSemiApply",
+    "Filter",
+    "VarLengthExpand(All)",
+    "Argument",
+    "Anti",
+    "Limit",
+    "Expand(Into)",
+    "Argument"
+   ],
+   "db_hits_totali": 1599954,
+   "ms_mediana": 323.9,
+   "ms_esecuzioni": [
+    429.8,
+    323.9,
+    257.7
+   ],
+   "ms_con_profile": 549.8,
+   "file_profile": "profile/G4_pesante_before.txt",
+   "file_risultati": "profile/risultati/G4_pesante_prima.json"
+  },
+  "chiave_gk_code": {
+   "file_query": "queries/chiave_gk_code.cypher",
+   "parametri": {
+    "gk_code": "GK8105"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 222216,
+   "ms_mediana": 42.7,
+   "ms_esecuzioni": [
+    42.5,
+    42.7,
+    43.8
+   ],
+   "ms_con_profile": 94.3,
+   "file_profile": "profile/chiave_gk_code_before.txt",
+   "file_risultati": "profile/risultati/chiave_gk_code_prima.json"
+  },
+  "chiave_log_id": {
+   "file_query": "queries/chiave_log_id.cypher",
+   "parametri": {
+    "log_id": "48909f2c1d0244ce8aec45a71502a0dc"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Filter",
+    "Expand(All)",
+    "CacheProperties",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 13093895,
+   "ms_mediana": 4584.8,
+   "ms_esecuzioni": [
+    9929.1,
+    3551.4,
+    4584.8
+   ],
+   "ms_con_profile": 19096.1,
+   "file_profile": "profile/chiave_log_id_before.txt",
+   "file_risultati": "profile/risultati/chiave_log_id_prima.json"
+  },
+  "chiave_move_id": {
+   "file_query": "queries/chiave_move_id.cypher",
+   "parametri": {
+    "move_id": 697908
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "CacheProperties",
+    "Filter",
+    "Expand(All)",
+    "CacheProperties",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 12349707,
+   "ms_mediana": 837.4,
+   "ms_esecuzioni": [
+    981.6,
+    837.4,
+    827.7
+   ],
+   "ms_con_profile": 1128.7,
+   "file_profile": "profile/chiave_move_id_before.txt",
+   "file_risultati": "profile/risultati/chiave_move_id_prima.json"
+  },
+  "chiave_osm_ref": {
+   "file_query": "queries/chiave_osm_ref.cypher",
+   "parametri": {
+    "osm_ref": "way:358309206"
+   },
+   "righe_restituite": 1,
+   "operatori_di_accesso": [
+    "NodeByLabelScan"
+   ],
+   "operatori": [
+    "ProduceResults",
+    "Projection",
+    "Sort",
+    "Projection",
+    "Filter",
+    "Expand(All)",
+    "CacheProperties",
+    "Filter",
+    "NodeByLabelScan"
+   ],
+   "db_hits_totali": 41744,
+   "ms_mediana": 19.7,
+   "ms_esecuzioni": [
+    19.7,
+    27.8,
+    15.4
+   ],
+   "ms_con_profile": 65.0,
+   "file_profile": "profile/chiave_osm_ref_before.txt",
+   "file_risultati": "profile/risultati/chiave_osm_ref_prima.json"
+  }
+ },
+ "neo4j": {
+  "versione": "2026.10.2",
+  "edizione": "enterprise"
+ },
+ "conteggi": {
+  "nodi": 3693562,
+  "relazioni": 16211335
+ },
+ "indici": [
+  {
+   "name": "index_1b9dcc97",
+   "type": "LOOKUP",
+   "entityType": "RELATIONSHIP",
+   "labelsOrTypes": null,
+   "properties": null,
+   "owningConstraint": null
+  },
+  {
+   "name": "index_460996c0",
+   "type": "LOOKUP",
+   "entityType": "NODE",
+   "labelsOrTypes": null,
+   "properties": null,
+   "owningConstraint": null
+  }
+ ],
+ "vincoli": []
+}

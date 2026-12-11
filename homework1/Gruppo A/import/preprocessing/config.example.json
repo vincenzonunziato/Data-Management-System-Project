@@ -1,0 +1,10 @@
+{
+  "contatto": "indirizzo-del-gruppo@esempio.it",
+  "chiavi": {
+    "PL": "consumer key OKAPI del nodo PL",
+    "DE": "consumer key OKAPI del nodo DE",
+    "US": "consumer key OKAPI del nodo US",
+    "RO": "consumer key OKAPI del nodo RO"
+  },
+  "chiave_hmac": "stringa casuale di almeno 32 caratteri, uguale per i due gruppi, mai sul Drive"
+}

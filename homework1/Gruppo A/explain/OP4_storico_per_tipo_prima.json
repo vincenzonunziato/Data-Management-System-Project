@@ -1,0 +1,155 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "opencaching.logs",
+  "parsedQuery": {
+   "$and": [
+    {
+     "type": {
+      "$eq": "Didn't find it"
+     }
+    },
+    {
+     "user_id": {
+      "$eq": "780ffc86c6fe1bfa0566457093eebd93"
+     }
+    }
+   ]
+  },
+  "indexFilterSet": false,
+  "queryHash": "FDDD5F62",
+  "planCacheShapeHash": "FDDD5F62",
+  "planCacheKey": "785BF84C",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 229,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "SORT",
+   "sortPattern": {
+    "date": -1,
+    "_id": -1
+   },
+   "memLimit": 104857600,
+   "limitAmount": 20,
+   "type": "simple",
+   "inputStage": {
+    "stage": "COLLSCAN",
+    "filter": {
+     "$and": [
+      {
+       "type": {
+        "$eq": "Didn't find it"
+       }
+      },
+      {
+       "user_id": {
+        "$eq": "780ffc86c6fe1bfa0566457093eebd93"
+       }
+      }
+     ]
+    },
+    "nss": "opencaching.logs",
+    "direction": "forward"
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 20,
+  "executionTimeMillis": 6118,
+  "executionTimeMicros": 6118723,
+  "totalKeysExamined": 0,
+  "totalDocsExamined": 6403814,
+  "executionStages": {
+   "isCached": false,
+   "stage": "SORT",
+   "nReturned": 20,
+   "executionTimeMillisEstimate": 5203,
+   "works": 6403836,
+   "advanced": 20,
+   "needTime": 6403815,
+   "needYield": 0,
+   "saveState": 367,
+   "restoreState": 367,
+   "isEOF": 1,
+   "sortPattern": {
+    "date": -1,
+    "_id": -1
+   },
+   "memLimit": 104857600,
+   "limitAmount": 20,
+   "type": "simple",
+   "totalDataSizeSorted": 7680,
+   "usedDisk": false,
+   "spills": 0,
+   "spilledRecords": 0,
+   "spilledBytes": 0,
+   "spilledDataStorageSize": 0,
+   "peakTrackedMemBytes": 7680,
+   "inputStage": {
+    "stage": "COLLSCAN",
+    "filter": {
+     "$and": [
+      {
+       "type": {
+        "$eq": "Didn't find it"
+       }
+      },
+      {
+       "user_id": {
+        "$eq": "780ffc86c6fe1bfa0566457093eebd93"
+       }
+      }
+     ]
+    },
+    "nReturned": 400,
+    "executionTimeMillisEstimate": 4454,
+    "works": 6403815,
+    "advanced": 400,
+    "needTime": 6403414,
+    "needYield": 0,
+    "saveState": 367,
+    "restoreState": 367,
+    "isEOF": 1,
+    "nss": "opencaching.logs",
+    "direction": "forward",
+    "docsExamined": 6403814,
+    "seeks": 0
+   }
+  }
+ },
+ "queryShapeHash": "F8FAB6A36A0E6EA538BA91B82B46D4915A2597297B22C84C7B0D4AC96D796D17",
+ "peakTrackedMemBytes": 7680,
+ "command": {
+  "find": "logs",
+  "filter": {
+   "user_id": "780ffc86c6fe1bfa0566457093eebd93",
+   "type": "Didn't find it"
+  },
+  "sort": {
+   "date": -1,
+   "_id": -1
+  },
+  "limit": 20,
+  "$db": "opencaching"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

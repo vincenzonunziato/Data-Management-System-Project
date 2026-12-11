@@ -1,0 +1,1700 @@
+{
+ "script": "profila_dump_okapi.py v1.0",
+ "generato_il": "2026-11-11T16:23:46+00:00",
+ "nodi": {
+  "DE": {
+   "sorgente": "estratti: estratti",
+   "secondi": 151.2,
+   "indice": {
+    "chiavi": [
+     "data_files",
+     "meta",
+     "revision"
+    ],
+    "revision": 5309624,
+    "meta": {
+     "site_name": "Opencaching.DE",
+     "okapi_version_number": 1926,
+     "okapi_revision": 1926,
+     "okapi_git_revision": "dbed1d0d908dcc00a4aa7387de2e08b727dccee8",
+     "generated_at": "2026-10-29T12:15:57+01:00"
+    },
+    "parti_elencate": 4993,
+    "parti_elencate_ma_non_trovate": 0,
+    "parti_trovate_ma_non_elencate": 0
+   },
+   "parti_lette": 4993,
+   "oggetti_per_tipo": {
+    "geocache / replace": 87430,
+    "log / replace": 1338685
+   },
+   "voci_senza_data": {},
+   "anomalie": {},
+   "geocache": {
+    "conteggi": {
+     "n": 87430,
+     "cache_con_trackables_count>0": 533,
+     "somma_trackables_count": 792,
+     "cache_con_lista_trackables": 533,
+     "con_gc_code": 47133
+    },
+    "codici_distinti": 87430,
+    "prefissi_codice": {
+     "OC": 87430
+    },
+    "type": {
+     "Traditional": 47943,
+     "Multi": 14837,
+     "Quiz": 11143,
+     "Virtual": 7858,
+     "Event": 2537,
+     "Webcam": 1914,
+     "Other": 904,
+     "Moving": 294
+    },
+    "status": {
+     "Archived": 61938,
+     "Available": 25231,
+     "Temporarily unavailable": 261
+    },
+    "paese": {
+     "country": {
+      "Germany": 77522,
+      "Austria": 3695,
+      "Spain": 1133,
+      "Italy": 760,
+      "Hungary": 708,
+      "Switzerland": 661,
+      "France": 576,
+      "Norway": 235,
+      "Denmark": 203,
+      "United Kingdom": 162,
+      "Croatia": 146,
+      "Poland": 138,
+      "Netherlands": 128,
+      "Greece": 126,
+      "Belgium": 116
+     }
+    },
+    "location": {
+     "valida": 87371,
+     "zero_zero": 59
+    },
+    "date": {
+     "date_created": {
+      "min": "2005-08-14",
+      "max": "2026-10-27",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 87430
+      }
+     },
+     "date_hidden": {
+      "min": "0202-04-18",
+      "max": "2048-11-02",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 87430
+      }
+     },
+     "last_modified": {
+      "min": "2005-08-21",
+      "max": "2026-10-29",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 87430
+      }
+     },
+     "last_found": {
+      "min": "2000-01-01",
+      "max": "2026-10-29",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 77408
+      }
+     }
+    },
+    "forma_owner": {
+     "dict(profile_url,username,uuid)": 87430
+    },
+    "trackables": {
+     "codici_distinti": 792,
+     "prefissi": {
+      "GK": 792
+     },
+     "esempi_codice": [
+      "GK0016",
+      "GK002D",
+      "GK0063",
+      "GK007F",
+      "GK0087"
+     ]
+    }
+   },
+   "log": {
+    "conteggi": {
+     "n": 1338685,
+     "commento_presente": 1300156,
+     "commento_caratteri_totali": 426271638,
+     "commento_vuoto": 38529,
+     "commenti_con_email": 21076
+    },
+    "type": {
+     "Found it": 1151074,
+     "Comment": 59930,
+     "Didn't find it": 39056,
+     "Archived": 38463,
+     "Temporarily unavailable": 18975,
+     "Ready to search": 13521,
+     "Attended": 12035,
+     "Will attend": 5053,
+     "Locked": 578
+    },
+    "date": {
+     "min": "1994-07-03",
+     "max": "2026-10-29",
+     "non_riconosciute": 0,
+     "formati": {
+      "dddd-dd-ddTdd:dd:dd+dd:dd": 1338685
+     }
+    },
+    "forma_user": {
+     "dict(profile_url,username,uuid)": 1338685
+    },
+    "lunghezza_media_commento": 327.9,
+    "cache_distinte_citate": 83260,
+    "cache_citate_ma_assenti_tra_le_geocache": 0,
+    "geocache_senza_alcun_log": 4170,
+    "ricerca_duplicati_eseguita": true
+   },
+   "utenti": {
+    "uuid_distinti_totali": 87068,
+    "uuid_proprietari": 18130,
+    "uuid_autori_log": 82902,
+    "uuid_da_oggetti_user": 0,
+    "username_distinti": 87068,
+    "username_distinti_dopo_strip_lower": 87068,
+    "username_distinti_dopo_nfkc_casefold": 87068
+   },
+   "campi": {
+    "geocache": {
+     "alt_wpts": "n=87430 list_vuota:82438 list:4992",
+     "alt_wpts[]": "n=4992 dict:4992",
+     "alt_wpts[].description": "n=4992 str:4026 str_vuota:1262",
+     "alt_wpts[].gc_type": "n=4992 str:4992",
+     "alt_wpts[].location": "n=4992 str:4992",
+     "alt_wpts[].name": "n=4992 str:4992",
+     "alt_wpts[].sym": "n=4992 str:4992",
+     "alt_wpts[].type": "n=4992 str:4992",
+     "alt_wpts[].type_name": "n=4992 str:4992",
+     "attr_acodes": "n=87430 list:59422 list_vuota:28008",
+     "attr_acodes[]": "n=59422 str:59422",
+     "code": "n=87430 str:87430",
+     "country": "n=87430 str:87430",
+     "date_created": "n=87430 str:87430",
+     "date_hidden": "n=87430 str:87430",
+     "descriptions": "n=87430 dict:85280 dict_vuoto:2150",
+     "descriptions.bg": "n=103 str:103",
+     "descriptions.ca": "n=6 str:6",
+     "descriptions.cs": "n=21 str:21",
+     "descriptions.da": "n=422 str:422",
+     "descriptions.de": "n=81813 str:81813",
+     "descriptions.el": "n=9 str:9",
+     "descriptions.en": "n=6158 str:6158",
+     "descriptions.eo": "n=2 str:2",
+     "descriptions.es": "n=618 str:618",
+     "descriptions.et": "n=1 str:1",
+     "descriptions.eu": "n=6 str:6",
+     "descriptions.fi": "n=2 str:2",
+     "descriptions.fr": "n=505 str:505",
+     "descriptions.hr": "n=28 str:28",
+     "descriptions.hu": "n=20 str:20",
+     "descriptions.it": "n=271 str:271",
+     "descriptions.ja": "n=7 str:7",
+     "descriptions.lb": "n=39 str:39",
+     "descriptions.lt": "n=1 str:1",
+     "descriptions.lv": "n=2 str:2",
+     "descriptions.nl": "n=203 str:203",
+     "descriptions.no": "n=21 str:21",
+     "descriptions.pl": "n=74 str:74",
+     "descriptions.pt": "n=91 str:91",
+     "descriptions.ro": "n=1 str:1",
+     "descriptions.ru": "n=6 str:6",
+     "descriptions.sl": "n=6 str:6",
+     "descriptions.sv": "n=18 str:18",
+     "descriptions.tr": "n=78 str:78",
+     "descriptions.zh": "n=24 str:24",
+     "difficulty": "n=87430 int:50218 float:37212",
+     "founds": "n=87430 int:87430",
+     "gc_code": "n=87430 str:47133 null:40297",
+     "hints": "n=87430 dict:49634 dict_vuoto:37796",
+     "hints.bg": "n=4 str:4",
+     "hints.cs": "n=12 str:12",
+     "hints.da": "n=268 str:267 str_vuota:1",
+     "hints.de": "n=47660 str:47614 str_vuota:46",
+     "hints.el": "n=2 str:2",
+     "hints.en": "n=3689 str:3684 str_vuota:5",
+     "hints.es": "n=150 str:150",
+     "hints.eu": "n=1 str:1",
+     "hints.fr": "n=237 str:237",
+     "hints.hr": "n=1 str:1",
+     "hints.hu": "n=9 str:9",
+     "hints.it": "n=110 str:110",
+     "hints.lb": "n=39 str:39",
+     "hints.lv": "n=1 str:1",
+     "hints.nl": "n=103 str:103",
+     "hints.no": "n=12 str:12",
+     "hints.pl": "n=38 str:38",
+     "hints.ro": "n=1 str:1",
+     "hints.ru": "n=4 str:4",
+     "hints.sl": "n=3 str:3",
+     "hints.sv": "n=11 str:11",
+     "hints.tr": "n=13 str:13",
+     "hints.zh": "n=16 str:16",
+     "hints2": "n=87430 dict:49634 dict_vuoto:37796",
+     "hints2.bg": "n=4 str:4",
+     "hints2.cs": "n=12 str:12",
+     "hints2.da": "n=268 str:267 str_vuota:1",
+     "hints2.de": "n=47660 str:47530 str_vuota:130",
+     "hints2.el": "n=2 str:2",
+     "hints2.en": "n=3689 str:3681 str_vuota:8",
+     "hints2.es": "n=150 str:149 str_vuota:1",
+     "hints2.eu": "n=1 str:1",
+     "hints2.fr": "n=237 str:237",
+     "hints2.hr": "n=1 str:1",
+     "hints2.hu": "n=9 str:9",
+     "hints2.it": "n=110 str:110",
+     "hints2.lb": "n=39 str:39",
+     "hints2.lv": "n=1 str:1",
+     "hints2.nl": "n=103 str:103",
+     "hints2.no": "n=12 str:12",
+     "hints2.pl": "n=38 str:38",
+     "hints2.ro": "n=1 str:1",
+     "hints2.ru": "n=4 str:4",
+     "hints2.sl": "n=3 str:3",
+     "hints2.sv": "n=11 str:11",
+     "hints2.tr": "n=13 str:13",
+     "hints2.zh": "n=16 str:16",
+     "images": "n=87430 list_vuota:63194 list:24236",
+     "images[]": "n=24236 dict:24236",
+     "images[].caption": "n=24236 str:24230 str_vuota:9",
+     "images[].is_spoiler": "n=24236 bool:24236",
+     "images[].thumb_url": "n=24236 str:24236",
+     "images[].unique_caption": "n=24236 str:24236",
+     "images[].url": "n=24236 str:24236",
+     "images[].uuid": "n=24236 str:24236",
+     "last_found": "n=87430 str:77408 null:10022",
+     "last_modified": "n=87430 str:87430",
+     "location": "n=87430 str:87430",
+     "names": "n=87430 dict:87430",
+     "names.de": "n=87430 str:87430",
+     "needs_maintenance": "n=87430 bool:87430",
+     "notfounds": "n=87430 int:87430",
+     "oc_team_annotation": "n=87430 str_vuota:87430",
+     "owner": "n=87430 dict:87430",
+     "owner.profile_url": "n=87430 str:87430",
+     "owner.username": "n=87430 str:87430",
+     "owner.uuid": "n=87430 str:87430",
+     "oxsize": "n=87430 int:50900 float:22960 null:13570",
+     "preview_image": "n=87430 null:82929 dict:4501",
+     "preview_image.caption": "n=4501 str:4499 str_vuota:2",
+     "preview_image.is_spoiler": "n=4501 bool:4501",
+     "preview_image.thumb_url": "n=4501 str:4501",
+     "preview_image.unique_caption": "n=4501 str:4501",
+     "preview_image.url": "n=4501 str:4501",
+     "preview_image.uuid": "n=4501 str:4501",
+     "protection_areas": "n=87430 list_vuota:61454 list:25976",
+     "protection_areas[]": "n=25976 dict:25976",
+     "protection_areas[].name": "n=25976 str:25881 str_vuota:207",
+     "protection_areas[].type": "n=25976 str:25976",
+     "rating": "n=87430 null:87430",
+     "rating_votes": "n=87430 int:87430",
+     "recommendations": "n=87430 int:87430",
+     "req_passwd": "n=87430 bool:87430",
+     "short_descriptions": "n=87430 dict:53199 dict_vuoto:34231",
+     "short_descriptions.bg": "n=13 str:13",
+     "short_descriptions.ca": "n=6 str:6",
+     "short_descriptions.cs": "n=15 str:15",
+     "short_descriptions.da": "n=227 str:227",
+     "short_descriptions.de": "n=51437 str:50784 str_vuota:653",
+     "short_descriptions.el": "n=3 str:3",
+     "short_descriptions.en": "n=3629 str:3629",
+     "short_descriptions.eo": "n=1 str:1",
+     "short_descriptions.es": "n=153 str:153",
+     "short_descriptions.eu": "n=5 str:5",
+     "short_descriptions.fr": "n=239 str:239",
+     "short_descriptions.hr": "n=24 str:24",
+     "short_descriptions.hu": "n=19 str:19",
+     "short_descriptions.it": "n=197 str:197",
+     "short_descriptions.ja": "n=7 str:7",
+     "short_descriptions.lt": "n=1 str:1",
+     "short_descriptions.lv": "n=1 str:1",
+     "short_descriptions.nl": "n=72 str:72",
+     "short_descriptions.no": "n=17 str:17",
+     "short_descriptions.pl": "n=39 str:39",
+     "short_descriptions.pt": "n=8 str:8",
+     "short_descriptions.ro": "n=1 str:1",
+     "short_descriptions.ru": "n=2 str:2",
+     "short_descriptions.sl": "n=5 str:5",
+     "short_descriptions.sv": "n=5 str:5",
+     "short_descriptions.tr": "n=25 str:25",
+     "short_descriptions.zh": "n=10 str:10",
+     "size": "n=87430 int:73860 null:13570",
+     "size2": "n=87430 str:87430",
+     "state": "n=87430 str:84367 str_vuota:3063",
+     "status": "n=87430 str:87430",
+     "terrain": "n=87430 int:49553 float:37877",
+     "trackables": "n=87430 list_vuota:86897 list:533",
+     "trackables[]": "n=533 dict:533",
+     "trackables[].code": "n=533 str:533",
+     "trackables[].name": "n=533 str:533",
+     "trackables[].url": "n=533 str:533",
+     "trackables_count": "n=87430 int:87430",
+     "trip_distance": "n=87430 null:56483 float:15718 int:15229",
+     "trip_time": "n=87430 null:45629 float:31319 int:10482",
+     "type": "n=87430 str:87430",
+     "url": "n=87430 str:87430",
+     "watchers": "n=87430 int:87430",
+     "willattends": "n=87430 int:87430"
+    },
+    "log": {
+     "cache_code": "n=1338685 str:1338685",
+     "comment": "n=1338685 str:1300156 str_vuota:38529",
+     "date": "n=1338685 str:1338685",
+     "date_created": "n=1338685 str:1338685",
+     "images": "n=1338685 list_vuota:1204606 list:134079",
+     "images[]": "n=134079 dict:134079",
+     "images[].caption": "n=134079 str:134075 str_vuota:5",
+     "images[].is_spoiler": "n=134079 bool:134079",
+     "images[].thumb_url": "n=134079 str:134079",
+     "images[].url": "n=134079 str:134079",
+     "images[].uuid": "n=134079 str:134079",
+     "last_modified": "n=1338685 str:1338685",
+     "listing_is_outdated": "n=1338685 str:1338685",
+     "location": "n=1338685 null:1338685",
+     "needs_maintenance2": "n=1338685 str:1338685",
+     "oc_team_entry": "n=1338685 bool:1338685",
+     "type": "n=1338685 str:1338685",
+     "user": "n=1338685 dict:1338685",
+     "user.profile_url": "n=1338685 str:1338685",
+     "user.username": "n=1338685 str:1338685",
+     "user.uuid": "n=1338685 str:1338685",
+     "uuid": "n=1338685 str:1338685",
+     "was_recommended": "n=1338685 bool:1338685"
+    }
+   },
+   "campioni_mascherati": {
+    "geocache": {
+     "object_key": {
+      "code": "OC0001"
+     },
+     "data": {
+      "code": "OC0001",
+      "names": {
+       "de": "Opencaching Deutschland #1 - Hasselbach Skyline :)"
+      },
+      "location": "50.3389|8.356317",
+      "status": "Archived",
+      "url": "https://www.opencaching.de/viewcache.php?wp=OC0001",
+      "founds": 13,
+      "notfounds": 1,
+      "size": 2,
+      "size2": "small",
+      "oxsize": 3,
+      "difficulty": 2,
+      "terrain": 2,
+      "rating": null,
+      "rating_votes": 0,
+      "recommendations": 0,
+      "req_passwd": true,
+      "last_found": "2016-05-07T00:00:00+02:00",
+      "last_modified": "2022-09-06T09:55:07+02:00",
+      "date_created": "2012-10-15T03:00:06+02:00",
+      "date_hidden": "2012-08-27T00:00:00+02:00",
+      "willattends": 0,
+      "trip_time": 0.5,
+      "trip_distance": 1,
+      "gc_code": null,
+      "needs_maintenance": false,
+      "watchers": 5,
+      "type": "Traditional",
+      "attr_acodes": [
+       "A1",
+       "A39",
+       "... (+2 elementi)"
+      ],
+      "owner": {
+       "uuid": "<uuid mascherato>",
+       "username": "<username mascherato>",
+       "profile_url": "<profile_url mascherato>"
+      },
+      "short_descriptions": {
+       "de": "Im Wald da gibts ka Sünd"
+      },
+      "descriptions": {
+       "de": "<testo di 2111 caratteri>"
+      },
+      "hints": {},
+      "hints2": {},
+      "oc_team_annotation": "",
+      "images": [
+       {
+        "uuid": "<uuid mascherato>",
+        "url": "<testo di 82 caratteri>",
+        "thumb_url": "<testo di 86 caratteri>",
+        "caption": "Hasselbacher Skyline",
+        "unique_caption": "1",
+        "is_spoiler": false
+       }
+      ],
+      "preview_image": {
+       "uuid": "<uuid mascherato>",
+       "url": "<testo di 82 caratteri>",
+       "thumb_url": "<testo di 86 caratteri>",
+       "caption": "Hasselbacher Skyline",
+       "unique_caption": "1",
+       "is_spoiler": false
+      },
+      "trackables": [
+       {
+        "code": "GKA5E4",
+        "name": "Pokerkrety Herz 8",
+        "url": "https://geokrety.org/konkret.php?id=42468"
+       }
+      ],
+      "trackables_count": 1,
+      "alt_wpts": [
+       {
+        "name": "OC0001-1",
+        "location": "50.337867|8.350733",
+        "type": "parking",
+        "type_name": "Parking",
+        "gc_type": "Parking Area",
+        "sym": "Parking Area",
+        "description": "Hier gibt es jede Menge Parkplätze :)"
+       }
+      ],
+      "country": "Germany",
+      "state": "Hessen",
+      "protection_areas": []
+     }
+    },
+    "log": {
+     "object_key": {
+      "uuid": "<uuid mascherato>"
+     },
+     "data": {
+      "uuid": "<uuid mascherato>",
+      "cache_code": "OC1203",
+      "date": "2008-02-23T00:00:00+01:00",
+      "type": "Found it",
+      "was_recommended": false,
+      "needs_maintenance2": "null",
+      "listing_is_outdated": "null",
+      "oc_team_entry": false,
+      "comment": "<comment mascherato>",
+      "location": null,
+      "images": [],
+      "date_created": "2008-03-24",
+      "last_modified": "2008-03-24",
+      "user": {
+       "uuid": "<uuid mascherato>",
+       "username": "<username mascherato>",
+       "profile_url": "<profile_url mascherato>"
+      }
+     }
+    }
+   }
+  },
+  "PL": {
+   "sorgente": "estratti: estratti",
+   "secondi": 516.2,
+   "indice": {
+    "chiavi": [
+     "data_files",
+     "meta",
+     "revision"
+    ],
+    "revision": 12088654,
+    "meta": {
+     "site_name": "Opencaching.PL",
+     "okapi_version_number": 2002,
+     "okapi_revision": 2002,
+     "okapi_git_revision": "6706c46c9c0a01f15440fa2000d058132b922ec0",
+     "generated_at": "2026-10-28T03:10:01+01:00"
+    },
+    "parti_elencate": 12414,
+    "parti_elencate_ma_non_trovate": 0,
+    "parti_trovate_ma_non_elencate": 0
+   },
+   "parti_lette": 12414,
+   "oggetti_per_tipo": {
+    "geocache / replace": 107813,
+    "log / replace": 5053023
+   },
+   "voci_senza_data": {},
+   "anomalie": {},
+   "geocache": {
+    "conteggi": {
+     "n": 107813,
+     "cache_con_trackables_count>0": 9692,
+     "somma_trackables_count": 19850,
+     "cache_con_lista_trackables": 9692,
+     "con_gc_code": 10195
+    },
+    "codici_distinti": 107813,
+    "prefissi_codice": {
+     "OP": 107813
+    },
+    "type": {
+     "Traditional": 76534,
+     "Other": 12863,
+     "Quiz": 9717,
+     "Multi": 3598,
+     "Event": 2165,
+     "Virtual": 1205,
+     "Own": 924,
+     "Moving": 748,
+     "Webcam": 59
+    },
+    "status": {
+     "Available": 67103,
+     "Archived": 40131,
+     "Temporarily unavailable": 579
+    },
+    "paese": {
+     "country": {
+      "Polska": 103884,
+      "Poland": 720,
+      "Czeska Republika": 368,
+      "Słowacja": 258,
+      "Niemcy": 249,
+      "Chorwacja": 248,
+      "Włochy": 213,
+      "Hiszpania": 125,
+      "Grecja": 98,
+      "Austria": 88,
+      "Ukraina": 80,
+      "Węgry": 74,
+      "Litwa": 55,
+      "Malta": 55,
+      "Szwecja": 53
+     }
+    },
+    "location": {
+     "valida": 107764,
+     "zero_zero": 49
+    },
+    "date": {
+     "date_created": {
+      "min": "2006-05-25",
+      "max": "2026-10-27",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 107813
+      }
+     },
+     "date_hidden": {
+      "min": "1287-08-28",
+      "max": "2027-05-01",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 107813
+      }
+     },
+     "last_modified": {
+      "min": "2006-05-25",
+      "max": "2026-10-27",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 107813
+      }
+     },
+     "last_found": {
+      "min": "2006-02-26",
+      "max": "2026-10-27",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 105076
+      }
+     }
+    },
+    "forma_owner": {
+     "dict(profile_url,username,uuid)": 107813
+    },
+    "trackables": {
+     "codici_distinti": 19850,
+     "prefissi": {
+      "GK": 19850
+     },
+     "esempi_codice": [
+      "GK0004",
+      "GK0006",
+      "GK000E",
+      "GK000F",
+      "GK0010"
+     ]
+    }
+   },
+   "log": {
+    "conteggi": {
+     "n": 5053023,
+     "commento_presente": 4941119,
+     "commento_caratteri_totali": 670179081,
+     "commento_vuoto": 111904,
+     "commenti_con_email": 2466
+    },
+    "type": {
+     "Found it": 4470418,
+     "Comment": 168492,
+     "Didn't find it": 155703,
+     "Maintenance performed": 43980,
+     "Temporarily unavailable": 43604,
+     "Archived": 36970,
+     "Needs maintenance": 29298,
+     "Ready to search": 27860,
+     "OC Team comment": 22333,
+     "Attended": 20613,
+     "Will attend": 19165,
+     "Moved": 14586,
+     "Locked": 1
+    },
+    "date": {
+     "min": "1980-01-06",
+     "max": "2026-10-28",
+     "non_riconosciute": 0,
+     "formati": {
+      "dddd-dd-ddTdd:dd:dd+dd:dd": 5053023
+     }
+    },
+    "forma_user": {
+     "dict(profile_url,username,uuid)": 5053023
+    },
+    "lunghezza_media_commento": 135.6,
+    "cache_distinte_citate": 106922,
+    "cache_citate_ma_assenti_tra_le_geocache": 0,
+    "geocache_senza_alcun_log": 891,
+    "ricerca_duplicati_eseguita": true
+   },
+   "utenti": {
+    "uuid_distinti_totali": 54672,
+    "uuid_proprietari": 5841,
+    "uuid_autori_log": 54606,
+    "uuid_da_oggetti_user": 0,
+    "username_distinti": 54661,
+    "username_distinti_dopo_strip_lower": 54655,
+    "username_distinti_dopo_nfkc_casefold": 54655
+   },
+   "campi": {
+    "geocache": {
+     "alt_wpts": "n=107813 list_vuota:100875 list:6938",
+     "alt_wpts[]": "n=6938 dict:6938",
+     "alt_wpts[].description": "n=6938 str:6938 str_vuota:1",
+     "alt_wpts[].gc_type": "n=6938 str:6938",
+     "alt_wpts[].location": "n=6938 str:6938",
+     "alt_wpts[].name": "n=6938 str:6938",
+     "alt_wpts[].sym": "n=6938 str:6938",
+     "alt_wpts[].type": "n=6938 str:6938",
+     "alt_wpts[].type_name": "n=6938 str:6938",
+     "attr_acodes": "n=107813 list:101663 list_vuota:6150",
+     "attr_acodes[]": "n=101663 str:101663",
+     "code": "n=107813 str:107813",
+     "country": "n=107813 str:107517 null:296",
+     "date_created": "n=107813 str:107813",
+     "date_hidden": "n=107813 str:107813",
+     "descriptions": "n=107813 dict:106774 dict_vuoto:1039",
+     "descriptions.": "n=1 str:1",
+     "descriptions.cs": "n=46 str:46",
+     "descriptions.de": "n=158 str:158",
+     "descriptions.dk": "n=29 str:29",
+     "descriptions.en": "n=2049 str:2049",
+     "descriptions.eo": "n=3 str:3",
+     "descriptions.es": "n=10 str:10",
+     "descriptions.eu": "n=2 str:2",
+     "descriptions.fr": "n=13 str:13",
+     "descriptions.hr": "n=2 str:2",
+     "descriptions.hu": "n=1 str:1",
+     "descriptions.it": "n=1 str:1",
+     "descriptions.nl": "n=6 str:6",
+     "descriptions.pl": "n=106273 str:106273",
+     "descriptions.pt": "n=3 str:3",
+     "descriptions.ru": "n=6 str:6",
+     "descriptions.sk": "n=8 str:8",
+     "descriptions.tr": "n=1 str:1",
+     "difficulty": "n=107813 int:68088 float:39725",
+     "founds": "n=107813 int:107813",
+     "gc_code": "n=107813 null:97618 str:10195",
+     "hints": "n=107813 dict:78644 dict_vuoto:29169",
+     "hints.cs": "n=35 str:35",
+     "hints.de": "n=113 str:113",
+     "hints.dk": "n=11 str:11",
+     "hints.en": "n=1201 str:1200 str_vuota:1",
+     "hints.eo": "n=1 str:1",
+     "hints.es": "n=1 str:1",
+     "hints.eu": "n=1 str:1",
+     "hints.fr": "n=4 str:4",
+     "hints.hr": "n=1 str:1",
+     "hints.it": "n=1 str:1",
+     "hints.nl": "n=3 str:3",
+     "hints.pl": "n=78170 str:77724 str_vuota:446",
+     "hints.ru": "n=4 str:4",
+     "hints.sk": "n=4 str:4",
+     "hints.tr": "n=1 str:1",
+     "hints2": "n=107813 dict:78644 dict_vuoto:29169",
+     "hints2.cs": "n=35 str:35",
+     "hints2.de": "n=113 str:113",
+     "hints2.dk": "n=11 str:11",
+     "hints2.en": "n=1201 str:1199 str_vuota:2",
+     "hints2.eo": "n=1 str:1",
+     "hints2.es": "n=1 str:1",
+     "hints2.eu": "n=1 str:1",
+     "hints2.fr": "n=4 str:4",
+     "hints2.hr": "n=1 str:1",
+     "hints2.it": "n=1 str:1",
+     "hints2.nl": "n=3 str:3",
+     "hints2.pl": "n=78170 str:77672 str_vuota:498",
+     "hints2.ru": "n=4 str:4",
+     "hints2.sk": "n=4 str:4",
+     "hints2.tr": "n=1 str:1",
+     "images": "n=107813 list:72733 list_vuota:35080",
+     "images[]": "n=72733 dict:72733",
+     "images[].caption": "n=72733 str:72563 str_vuota:240",
+     "images[].is_spoiler": "n=72733 bool:72733",
+     "images[].thumb_url": "n=72733 str:72733",
+     "images[].unique_caption": "n=72733 str:72733",
+     "images[].url": "n=72733 str:72733",
+     "images[].uuid": "n=72733 str:72733",
+     "last_found": "n=107813 str:105076 null:2737",
+     "last_modified": "n=107813 str:107813",
+     "location": "n=107813 str:107813",
+     "names": "n=107813 dict:107813",
+     "names.pl": "n=107813 str:107503 str_vuota:310",
+     "needs_maintenance": "n=107813 bool:107813",
+     "notfounds": "n=107813 int:107813",
+     "oc_team_annotation": "n=107813 str_vuota:107193 str:620",
+     "owner": "n=107813 dict:107813",
+     "owner.profile_url": "n=107813 str:107813",
+     "owner.username": "n=107813 str:107813",
+     "owner.uuid": "n=107813 str:107813",
+     "oxsize": "n=107813 int:89507 float:14858 null:3448",
+     "preview_image": "n=107813 null:107813",
+     "protection_areas": "n=107813 list_vuota:103885 list:3928",
+     "protection_areas[]": "n=3928 dict:3928",
+     "protection_areas[].name": "n=3928 str:3928",
+     "protection_areas[].type": "n=3928 str:3928",
+     "rating": "n=107813 int:98035 null:9778",
+     "rating_votes": "n=107813 int:107813",
+     "recommendations": "n=107813 int:107813",
+     "req_passwd": "n=107813 bool:107813",
+     "short_descriptions": "n=107813 dict:60349 dict_vuoto:47464",
+     "short_descriptions.cs": "n=10 str:10",
+     "short_descriptions.de": "n=41 str:41",
+     "short_descriptions.dk": "n=5 str:5",
+     "short_descriptions.en": "n=811 str:799 str_vuota:12",
+     "short_descriptions.eo": "n=2 str:2",
+     "short_descriptions.es": "n=1 str:1",
+     "short_descriptions.eu": "n=2 str:2",
+     "short_descriptions.fr": "n=2 str:2",
+     "short_descriptions.hu": "n=1 str:1",
+     "short_descriptions.nl": "n=2 str_vuota:2",
+     "short_descriptions.pl": "n=60202 str:59825 str_vuota:377",
+     "short_descriptions.ru": "n=5 str:5",
+     "short_descriptions.sk": "n=3 str:3",
+     "size": "n=107813 int:104365 null:3448",
+     "size2": "n=107813 str:107813",
+     "state": "n=107813 str:107054 null:759",
+     "status": "n=107813 str:107813",
+     "terrain": "n=107813 int:67548 float:40265",
+     "trackables": "n=107813 list_vuota:98121 list:9692",
+     "trackables[]": "n=9692 dict:9692",
+     "trackables[].code": "n=9692 str:9692",
+     "trackables[].name": "n=9692 str:9692",
+     "trackables[].url": "n=9692 str:9692",
+     "trackables_count": "n=107813 int:107813",
+     "trip_distance": "n=107813 null:99057 float:5456 int:3300",
+     "trip_time": "n=107813 null:96911 float:8545 int:2357",
+     "type": "n=107813 str:107813",
+     "url": "n=107813 str:107813",
+     "watchers": "n=107813 int:107813",
+     "willattends": "n=107813 int:107813"
+    },
+    "log": {
+     "cache_code": "n=5053023 str:5053023",
+     "comment": "n=5053023 str:4941119 str_vuota:111904",
+     "date": "n=5053023 str:5053023",
+     "date_created": "n=5053023 str:5053023",
+     "images": "n=5053023 list_vuota:4919654 list:133369",
+     "images[]": "n=133369 dict:133369",
+     "images[].caption": "n=133369 str:132631 str_vuota:752",
+     "images[].is_spoiler": "n=133369 bool:133369",
+     "images[].thumb_url": "n=133369 str:133369",
+     "images[].url": "n=133369 str:133369",
+     "images[].uuid": "n=133369 str:133369",
+     "last_modified": "n=5053023 str:5053023",
+     "listing_is_outdated": "n=5053023 str:5053023",
+     "location": "n=5053023 null:5039258 str:13765",
+     "needs_maintenance2": "n=5053023 str:5053023",
+     "oc_team_entry": "n=5053023 bool:5053023",
+     "type": "n=5053023 str:5053023",
+     "user": "n=5053023 dict:5053023",
+     "user.profile_url": "n=5053023 str:5053023",
+     "user.username": "n=5053023 str:5053023",
+     "user.uuid": "n=5053023 str:5053023",
+     "uuid": "n=5053023 str:5053023",
+     "was_recommended": "n=5053023 bool:5053023"
+    }
+   },
+   "campioni_mascherati": {
+    "geocache": {
+     "object_key": {
+      "code": "OP0001"
+     },
+     "data": {
+      "code": "OP0001",
+      "names": {
+       "pl": "Zyndranowa - pierwszy opencache"
+      },
+      "location": "49.43655|21.7153",
+      "status": "Available",
+      "url": "https://opencaching.pl/viewcache.php?wp=OP0001",
+      "founds": 109,
+      "notfounds": 5,
+      "size": 3,
+      "size2": "regular",
+      "oxsize": 3.8,
+      "difficulty": 1,
+      "terrain": 1.5,
+      "rating": 5,
+      "rating_votes": 67,
+      "recommendations": 19,
+      "req_passwd": false,
+      "last_found": "2026-08-28T14:06:43+02:00",
+      "last_modified": "2016-08-08T16:32:44+02:00",
+      "date_created": "2006-05-25T13:10:54+02:00",
+      "date_hidden": "2006-05-25T00:00:00+02:00",
+      "willattends": 0,
+      "trip_time": null,
+      "trip_distance": null,
+      "gc_code": null,
+      "needs_maintenance": false,
+      "watchers": 26,
+      "type": "Traditional",
+      "attr_acodes": [],
+      "owner": {
+       "uuid": "<uuid mascherato>",
+       "username": "<username mascherato>",
+       "profile_url": "<profile_url mascherato>"
+      },
+      "short_descriptions": {
+       "pl": "Skansen Kultury Łemkowskiej"
+      },
+      "descriptions": {
+       "pl": "<testo di 770 caratteri>"
+      },
+      "hints": {
+       "pl": "<testo di 112 caratteri>"
+      },
+      "hints2": {
+       "pl": "<testo di 112 caratteri>"
+      },
+      "oc_team_annotation": "<testo di 144 caratteri>",
+      "images": [],
+      "preview_image": null,
+      "trackables": [
+       {
+        "code": "GK0E30",
+        "name": "Narya II",
+        "url": "https://geokrety.org/konkret.php?id=3632"
+       },
+       {
+        "code": "GK2F1A",
+        "name": "Rocky",
+        "url": "https://geokrety.org/konkret.php?id=12058"
+       },
+       "... (+7 elementi)"
+      ],
+      "trackables_count": 9,
+      "alt_wpts": [],
+      "country": "Polska",
+      "state": "podkarpackie",
+      "protection_areas": []
+     }
+    },
+    "log": {
+     "object_key": {
+      "uuid": "<uuid mascherato>"
+     },
+     "data": {
+      "uuid": "<uuid mascherato>",
+      "cache_code": "OP896M",
+      "date": "2015-05-13T21:25:00+02:00",
+      "type": "Found it",
+      "was_recommended": false,
+      "needs_maintenance2": "null",
+      "listing_is_outdated": "null",
+      "oc_team_entry": false,
+      "comment": "<comment mascherato>",
+      "location": null,
+      "images": [],
+      "date_created": "2015-05-23",
+      "last_modified": "2015-05-23",
+      "user": {
+       "uuid": "<uuid mascherato>",
+       "username": "<username mascherato>",
+       "profile_url": "<profile_url mascherato>"
+      }
+     }
+    }
+   }
+  },
+  "RO": {
+   "sorgente": "estratti: estratti",
+   "secondi": 0.3,
+   "indice": {
+    "chiavi": [
+     "data_files",
+     "meta",
+     "revision"
+    ],
+    "revision": 10518,
+    "meta": {
+     "site_name": "Opencaching.RO",
+     "okapi_version_number": 2002,
+     "okapi_revision": 2002,
+     "okapi_git_revision": "6706c46c9c0a01f15440fa2000d058132b922ec0",
+     "generated_at": "2026-11-02T15:25:02+02:00"
+    },
+    "parti_elencate": 20,
+    "parti_elencate_ma_non_trovate": 0,
+    "parti_trovate_ma_non_elencate": 0
+   },
+   "parti_lette": 20,
+   "oggetti_per_tipo": {
+    "geocache / replace": 722,
+    "log / replace": 2144
+   },
+   "voci_senza_data": {},
+   "anomalie": {},
+   "geocache": {
+    "conteggi": {
+     "n": 722,
+     "con_gc_code": 677
+    },
+    "codici_distinti": 722,
+    "prefissi_codice": {
+     "OR": 722
+    },
+    "type": {
+     "Traditional": 557,
+     "Other": 54,
+     "Quiz": 53,
+     "Event": 34,
+     "Multi": 11,
+     "Virtual": 11,
+     "Webcam": 1,
+     "Own": 1
+    },
+    "status": {
+     "Archived": 436,
+     "Available": 284,
+     "Temporarily unavailable": 2
+    },
+    "paese": {
+     "country": {
+      "România": 644,
+      "Romania": 37,
+      "Rumunia": 34,
+      "Germany": 2,
+      "Austria": 1,
+      "Roemenië": 1
+     }
+    },
+    "location": {
+     "valida": 722
+    },
+    "date": {
+     "date_created": {
+      "min": "2014-04-07",
+      "max": "2026-04-05",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 722
+      }
+     },
+     "date_hidden": {
+      "min": "2007-01-28",
+      "max": "2026-04-04",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 722
+      }
+     },
+     "last_modified": {
+      "min": "2014-04-09",
+      "max": "2026-10-31",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 722
+      }
+     },
+     "last_found": {
+      "min": "2014-02-21",
+      "max": "2026-06-14",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd+dd:dd": 217
+      }
+     }
+    },
+    "forma_owner": {
+     "dict(profile_url,username,uuid)": 722
+    },
+    "trackables": {
+     "codici_distinti": 0,
+     "prefissi": {},
+     "esempi_codice": []
+    }
+   },
+   "log": {
+    "conteggi": {
+     "n": 2144,
+     "commento_presente": 2125,
+     "commento_caratteri_totali": 182468,
+     "commento_vuoto": 19
+    },
+    "type": {
+     "Comment": 551,
+     "Archived": 487,
+     "Temporarily unavailable": 314,
+     "Found it": 312,
+     "Maintenance performed": 212,
+     "Ready to search": 180,
+     "Attended": 42,
+     "Will attend": 20,
+     "Didn't find it": 18,
+     "Needs maintenance": 8
+    },
+    "date": {
+     "min": "2013-12-21",
+     "max": "2026-10-31",
+     "non_riconosciute": 0,
+     "formati": {
+      "dddd-dd-ddTdd:dd:dd+dd:dd": 2144
+     }
+    },
+    "forma_user": {
+     "dict(profile_url,username,uuid)": 2144
+    },
+    "lunghezza_media_commento": 85.9,
+    "cache_distinte_citate": 663,
+    "cache_citate_ma_assenti_tra_le_geocache": 0,
+    "geocache_senza_alcun_log": 59,
+    "ricerca_duplicati_eseguita": true
+   },
+   "utenti": {
+    "uuid_distinti_totali": 62,
+    "uuid_proprietari": 19,
+    "uuid_autori_log": 59,
+    "uuid_da_oggetti_user": 0,
+    "username_distinti": 62,
+    "username_distinti_dopo_strip_lower": 62,
+    "username_distinti_dopo_nfkc_casefold": 62
+   },
+   "campi": {
+    "geocache": {
+     "alt_wpts": "n=722 list_vuota:587 list:135",
+     "alt_wpts[]": "n=135 dict:135",
+     "alt_wpts[].description": "n=135 str:135",
+     "alt_wpts[].gc_type": "n=135 str:135",
+     "alt_wpts[].location": "n=135 str:135",
+     "alt_wpts[].name": "n=135 str:135",
+     "alt_wpts[].sym": "n=135 str:135",
+     "alt_wpts[].type": "n=135 str:135",
+     "alt_wpts[].type_name": "n=135 str:135",
+     "attr_acodes": "n=722 list:704 list_vuota:18",
+     "attr_acodes[]": "n=704 str:704",
+     "code": "n=722 str:722",
+     "country": "n=722 str:719 null:3",
+     "date_created": "n=722 str:722",
+     "date_hidden": "n=722 str:722",
+     "descriptions": "n=722 dict:710 dict_vuoto:12",
+     "descriptions.cs": "n=1 str:1",
+     "descriptions.de": "n=2 str:2",
+     "descriptions.en": "n=279 str:279",
+     "descriptions.hu": "n=2 str:2",
+     "descriptions.nl": "n=1 str:1",
+     "descriptions.pl": "n=6 str:6",
+     "descriptions.ro": "n=684 str:684",
+     "difficulty": "n=722 int:407 float:315",
+     "founds": "n=722 int:722",
+     "gc_code": "n=722 str:677 null:45",
+     "hints": "n=722 dict:574 dict_vuoto:148",
+     "hints.cs": "n=1 str:1",
+     "hints.de": "n=2 str:2",
+     "hints.en": "n=217 str:217",
+     "hints.hu": "n=2 str:2",
+     "hints.nl": "n=1 str:1",
+     "hints.pl": "n=5 str:5",
+     "hints.ro": "n=551 str:550 str_vuota:1",
+     "hints2": "n=722 dict:574 dict_vuoto:148",
+     "hints2.cs": "n=1 str:1",
+     "hints2.de": "n=2 str:2",
+     "hints2.en": "n=217 str:216 str_vuota:1",
+     "hints2.hu": "n=2 str:2",
+     "hints2.nl": "n=1 str:1",
+     "hints2.pl": "n=5 str:5",
+     "hints2.ro": "n=551 str:550 str_vuota:1",
+     "images": "n=722 list_vuota:605 list:117",
+     "images[]": "n=117 dict:117",
+     "images[].caption": "n=117 str:117",
+     "images[].is_spoiler": "n=117 bool:117",
+     "images[].thumb_url": "n=117 str:117",
+     "images[].unique_caption": "n=117 str:117",
+     "images[].url": "n=117 str:117",
+     "images[].uuid": "n=117 str:117",
+     "last_found": "n=722 null:505 str:217",
+     "last_modified": "n=722 str:722",
+     "location": "n=722 str:722",
+     "names": "n=722 dict:722",
+     "names.ro": "n=722 str:722",
+     "needs_maintenance": "n=722 bool:722",
+     "notfounds": "n=722 int:722",
+     "oc_team_annotation": "n=722 str_vuota:722",
+     "owner": "n=722 dict:722",
+     "owner.profile_url": "n=722 str:722",
+     "owner.username": "n=722 str:722",
+     "owner.uuid": "n=722 str:722",
+     "oxsize": "n=722 int:434 float:200 null:88",
+     "preview_image": "n=722 null:722",
+     "protection_areas": "n=722 list_vuota:722",
+     "rating": "n=722 null:719 int:3",
+     "rating_votes": "n=722 int:722",
+     "recommendations": "n=722 int:722",
+     "req_passwd": "n=722 bool:722",
+     "short_descriptions": "n=722 dict_vuoto:595 dict:127",
+     "short_descriptions.cs": "n=1 str:1",
+     "short_descriptions.de": "n=1 str:1",
+     "short_descriptions.en": "n=35 str:33 str_vuota:2",
+     "short_descriptions.nl": "n=1 str:1",
+     "short_descriptions.pl": "n=2 str:2",
+     "short_descriptions.ro": "n=116 str:116",
+     "size": "n=722 int:634 null:88",
+     "size2": "n=722 str:722",
+     "state": "n=722 str:715 null:7",
+     "status": "n=722 str:722",
+     "terrain": "n=722 float:472 int:250",
+     "trackables": "n=722 list_vuota:722",
+     "trackables_count": "n=722 int:722",
+     "trip_distance": "n=722 null:700 int:12 float:10",
+     "trip_time": "n=722 null:682 int:28 float:12",
+     "type": "n=722 str:722",
+     "url": "n=722 str:722",
+     "watchers": "n=722 int:722",
+     "willattends": "n=722 int:722"
+    },
+    "log": {
+     "cache_code": "n=2144 str:2144",
+     "comment": "n=2144 str:2125 str_vuota:19",
+     "date": "n=2144 str:2144",
+     "date_created": "n=2144 str:2144",
+     "images": "n=2144 list_vuota:2106 list:38",
+     "images[]": "n=38 dict:38",
+     "images[].caption": "n=38 str:38",
+     "images[].is_spoiler": "n=38 bool:38",
+     "images[].thumb_url": "n=38 str:38",
+     "images[].url": "n=38 str:38",
+     "images[].uuid": "n=38 str:38",
+     "last_modified": "n=2144 str:2144",
+     "listing_is_outdated": "n=2144 str:2144",
+     "location": "n=2144 null:2144",
+     "needs_maintenance2": "n=2144 str:2144",
+     "oc_team_entry": "n=2144 bool:2144",
+     "type": "n=2144 str:2144",
+     "user": "n=2144 dict:2144",
+     "user.profile_url": "n=2144 str:2144",
+     "user.username": "n=2144 str:2144",
+     "user.uuid": "n=2144 str:2144",
+     "uuid": "n=2144 str:2144",
+     "was_recommended": "n=2144 bool:2144"
+    }
+   },
+   "campioni_mascherati": {
+    "geocache": {
+     "object_key": {
+      "code": "OR0001"
+     },
+     "data": {
+      "code": "OR0001",
+      "names": {
+       "ro": "Laleaua Piteşte, cine găseşte?"
+      },
+      "location": "44.858983|24.869683",
+      "status": "Archived",
+      "url": "https://www.opencaching.ro/viewcache.php?wp=OR0001",
+      "founds": 1,
+      "notfounds": 0,
+      "size": null,
+      "size2": "none",
+      "oxsize": null,
+      "difficulty": 5,
+      "terrain": 2,
+      "rating": null,
+      "rating_votes": 1,
+      "recommendations": 0,
+      "req_passwd": false,
+      "last_found": null,
+      "last_modified": "2014-04-11T04:40:57+03:00",
+      "date_created": "2014-04-07T19:34:52+03:00",
+      "date_hidden": "2014-04-12T00:00:00+03:00",
+      "willattends": 0,
+      "trip_time": 10,
+      "trip_distance": null,
+      "gc_code": "GC4FQ25",
+      "needs_maintenance": false,
+      "watchers": 1,
+      "type": "Event",
+      "attr_acodes": [
+       "A70"
+      ],
+      "owner": {
+       "uuid": "<uuid mascherato>",
+       "username": "<username mascherato>",
+       "profile_url": "<profile_url mascherato>"
+      },
+      "short_descriptions": {},
+      "descriptions": {
+       "en": "<testo di 541 caratteri>",
+       "ro": "<testo di 848 caratteri>"
+      },
+      "hints": {
+       "en": "Unleash the power within your brain",
+       "ro": "Dezlantuie puterea creierului tau"
+      },
+      "hints2": {
+       "en": "Unleash the power within your brain",
+       "ro": "Dezlantuie puterea creierului tau"
+      },
+      "oc_team_annotation": "",
+      "images": [],
+      "preview_image": null,
+      "trackables": [],
+      "trackables_count": 0,
+      "alt_wpts": [],
+      "country": "Rumunia",
+      "state": "Sud - Muntenia",
+      "protection_areas": []
+     }
+    },
+    "log": {
+     "object_key": {
+      "uuid": "<uuid mascherato>"
+     },
+     "data": {
+      "uuid": "<uuid mascherato>",
+      "cache_code": "OR005B",
+      "date": "2015-03-22T12:06:00+02:00",
+      "type": "Comment",
+      "was_recommended": false,
+      "needs_maintenance2": "null",
+      "listing_is_outdated": "null",
+      "oc_team_entry": false,
+      "comment": "<comment mascherato>",
+      "location": null,
+      "images": [],
+      "date_created": "2015-03-22",
+      "last_modified": "2015-03-22",
+      "user": {
+       "uuid": "<uuid mascherato>",
+       "username": "<username mascherato>",
+       "profile_url": "<profile_url mascherato>"
+      }
+     }
+    }
+   }
+  },
+  "US": {
+   "sorgente": "estratti: estratti",
+   "secondi": 2.1,
+   "indice": {
+    "chiavi": [
+     "data_files",
+     "meta",
+     "revision"
+    ],
+    "revision": 52185,
+    "meta": {
+     "site_name": "Opencaching.US",
+     "okapi_version_number": 2002,
+     "okapi_revision": 2002,
+     "okapi_git_revision": "6706c46c9c0a01f15440fa2000d058132b922ec0",
+     "generated_at": "2026-11-02T04:35:03-06:00"
+    },
+    "parti_elencate": 88,
+    "parti_elencate_ma_non_trovate": 0,
+    "parti_trovate_ma_non_elencate": 0
+   },
+   "parti_lette": 88,
+   "oggetti_per_tipo": {
+    "geocache / replace": 3131,
+    "log / replace": 9962
+   },
+   "voci_senza_data": {},
+   "anomalie": {},
+   "geocache": {
+    "conteggi": {
+     "n": 3131,
+     "con_gc_code": 782,
+     "cache_con_trackables_count>0": 19,
+     "somma_trackables_count": 22,
+     "cache_con_lista_trackables": 19
+    },
+    "codici_distinti": 3131,
+    "prefissi_codice": {
+     "OU": 3131
+    },
+    "type": {
+     "Traditional": 1312,
+     "Virtual": 743,
+     "Other": 528,
+     "Event": 235,
+     "Webcam": 109,
+     "Multi": 78,
+     "Quiz": 70,
+     "Moving": 50,
+     "Own": 6
+    },
+    "status": {
+     "Available": 1931,
+     "Archived": 1200
+    },
+    "paese": {
+     "country": {
+      "United States": 2794,
+      "Canada": 328,
+      "Mexico": 3,
+      "Us Virgin Islands": 1,
+      "Cuba": 1,
+      "Puerto Rico": 1
+     }
+    },
+    "location": {
+     "valida": 3129,
+     "zero_zero": 2
+    },
+    "date": {
+     "date_created": {
+      "min": "2010-08-18",
+      "max": "2026-09-14",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd-dd:dd": 3131
+      }
+     },
+     "date_hidden": {
+      "min": "2000-06-21",
+      "max": "2026-09-14",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd-dd:dd": 3131
+      }
+     },
+     "last_modified": {
+      "min": "2010-08-18",
+      "max": "2026-09-15",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd-dd:dd": 3131
+      }
+     },
+     "last_found": {
+      "min": "2001-04-28",
+      "max": "2026-10-31",
+      "non_riconosciute": 0,
+      "formati": {
+       "dddd-dd-ddTdd:dd:dd-dd:dd": 1780
+      }
+     }
+    },
+    "forma_owner": {
+     "dict(profile_url,username,uuid)": 3131
+    },
+    "trackables": {
+     "codici_distinti": 22,
+     "prefissi": {
+      "GK": 22
+     },
+     "esempi_codice": [
+      "GK1497A",
+      "GK149D0",
+      "GK149D8",
+      "GK19655",
+      "GK27AA"
+     ]
+    }
+   },
+   "log": {
+    "conteggi": {
+     "n": 9962,
+     "commento_presente": 9852,
+     "commento_caratteri_totali": 3019198,
+     "commenti_con_email": 1,
+     "commento_vuoto": 110
+    },
+    "type": {
+     "Found it": 5229,
+     "Comment": 1239,
+     "Archived": 990,
+     "OC Team comment": 733,
+     "Attended": 464,
+     "Didn't find it": 452,
+     "Will attend": 261,
+     "Temporarily unavailable": 237,
+     "Ready to search": 162,
+     "Moved": 101,
+     "Needs maintenance": 50,
+     "Maintenance performed": 44
+    },
+    "date": {
+     "min": "2001-04-28",
+     "max": "2026-10-31",
+     "non_riconosciute": 0,
+     "formati": {
+      "dddd-dd-ddTdd:dd:dd-dd:dd": 9962
+     }
+    },
+    "forma_user": {
+     "dict(profile_url,username,uuid)": 9962
+    },
+    "lunghezza_media_commento": 306.5,
+    "cache_distinte_citate": 2668,
+    "cache_citate_ma_assenti_tra_le_geocache": 0,
+    "geocache_senza_alcun_log": 463,
+    "ricerca_duplicati_eseguita": true
+   },
+   "utenti": {
+    "uuid_distinti_totali": 1328,
+    "uuid_proprietari": 583,
+    "uuid_autori_log": 1048,
+    "uuid_da_oggetti_user": 0,
+    "username_distinti": 1328,
+    "username_distinti_dopo_strip_lower": 1328,
+    "username_distinti_dopo_nfkc_casefold": 1328
+   },
+   "campi": {
+    "geocache": {
+     "alt_wpts": "n=3131 list_vuota:2862 list:269",
+     "alt_wpts[]": "n=269 dict:269",
+     "alt_wpts[].description": "n=269 str:268 str_vuota:1",
+     "alt_wpts[].gc_type": "n=269 str:269",
+     "alt_wpts[].location": "n=269 str:269",
+     "alt_wpts[].name": "n=269 str:269",
+     "alt_wpts[].sym": "n=269 str:269",
+     "alt_wpts[].type": "n=269 str:269",
+     "alt_wpts[].type_name": "n=269 str:269",
+     "attr_acodes": "n=3131 list:2918 list_vuota:213",
+     "attr_acodes[]": "n=2918 str:2918",
+     "code": "n=3131 str:3131",
+     "country": "n=3131 str:3128 null:3",
+     "date_created": "n=3131 str:3131",
+     "date_hidden": "n=3131 str:3131",
+     "descriptions": "n=3131 dict:3113 dict_vuoto:18",
+     "descriptions.cs": "n=1 str:1",
+     "descriptions.de": "n=3 str:3",
+     "descriptions.dk": "n=2 str:2",
+     "descriptions.en": "n=3089 str:3089",
+     "descriptions.es": "n=3 str:3",
+     "descriptions.fr": "n=47 str:47",
+     "descriptions.nl": "n=2 str:2",
+     "descriptions.pl": "n=1 str:1",
+     "descriptions.ro": "n=1 str:1",
+     "difficulty": "n=3131 int:1857 float:1274",
+     "founds": "n=3131 int:3131",
+     "gc_code": "n=3131 null:2349 str:782",
+     "hints": "n=3131 dict_vuoto:1857 dict:1274",
+     "hints.de": "n=1 str:1",
+     "hints.en": "n=1263 str:1262 str_vuota:1",
+     "hints.es": "n=3 str:3",
+     "hints.fr": "n=13 str:13",
+     "hints.nl": "n=1 str:1",
+     "hints.pl": "n=1 str:1",
+     "hints.ro": "n=1 str:1",
+     "hints2": "n=3131 dict_vuoto:1857 dict:1274",
+     "hints2.de": "n=1 str:1",
+     "hints2.en": "n=1263 str:1258 str_vuota:5",
+     "hints2.es": "n=3 str:3",
+     "hints2.fr": "n=13 str:13",
+     "hints2.nl": "n=1 str:1",
+     "hints2.pl": "n=1 str:1",
+     "hints2.ro": "n=1 str:1",
+     "images": "n=3131 list_vuota:2814 list:317",
+     "images[]": "n=317 dict:317",
+     "images[].caption": "n=317 str:317",
+     "images[].is_spoiler": "n=317 bool:317",
+     "images[].thumb_url": "n=317 str:317",
+     "images[].unique_caption": "n=317 str:317",
+     "images[].url": "n=317 str:317",
+     "images[].uuid": "n=317 str:317",
+     "last_found": "n=3131 str:1780 null:1351",
+     "last_modified": "n=3131 str:3131",
+     "location": "n=3131 str:3131",
+     "names": "n=3131 dict:3131",
+     "names.en": "n=3131 str:3131",
+     "needs_maintenance": "n=3131 bool:3131",
+     "notfounds": "n=3131 int:3131",
+     "oc_team_annotation": "n=3131 str_vuota:2829 str:302",
+     "owner": "n=3131 dict:3131",
+     "owner.profile_url": "n=3131 str:3131",
+     "owner.username": "n=3131 str:3131",
+     "owner.uuid": "n=3131 str:3131",
+     "oxsize": "n=3131 null:1379 int:1115 float:637",
+     "preview_image": "n=3131 null:3131",
+     "protection_areas": "n=3131 list_vuota:3131",
+     "rating": "n=3131 null:2686 int:445",
+     "rating_votes": "n=3131 int:3131",
+     "recommendations": "n=3131 int:3131",
+     "req_passwd": "n=3131 bool:3131",
+     "short_descriptions": "n=3131 dict:2885 dict_vuoto:246",
+     "short_descriptions.cs": "n=1 str:1",
+     "short_descriptions.de": "n=2 str:2",
+     "short_descriptions.dk": "n=1 str:1",
+     "short_descriptions.en": "n=2859 str:2848 str_vuota:11",
+     "short_descriptions.es": "n=3 str:3",
+     "short_descriptions.fr": "n=37 str:37",
+     "short_descriptions.nl": "n=1 str:1",
+     "short_descriptions.pl": "n=1 str:1",
+     "short_descriptions.ro": "n=1 str:1",
+     "size": "n=3131 int:1752 null:1379",
+     "size2": "n=3131 str:3131",
+     "state": "n=3131 null:2518 str:613",
+     "status": "n=3131 str:3131",
+     "terrain": "n=3131 int:1782 float:1349",
+     "trackables": "n=3131 list_vuota:3112 list:19",
+     "trackables[]": "n=19 dict:19",
+     "trackables[].code": "n=19 str:19",
+     "trackables[].name": "n=19 str:19",
+     "trackables[].url": "n=19 str:19",
+     "trackables_count": "n=3131 int:3131",
+     "trip_distance": "n=3131 null:2792 float:248 int:91",
+     "trip_time": "n=3131 null:2671 float:341 int:119",
+     "type": "n=3131 str:3131",
+     "url": "n=3131 str:3131",
+     "watchers": "n=3131 int:3131",
+     "willattends": "n=3131 int:3131"
+    },
+    "log": {
+     "cache_code": "n=9962 str:9962",
+     "comment": "n=9962 str:9852 str_vuota:110",
+     "date": "n=9962 str:9962",
+     "date_created": "n=9962 str:9962",
+     "images": "n=9962 list_vuota:8545 list:1417",
+     "images[]": "n=1417 dict:1417",
+     "images[].caption": "n=1417 str:1417",
+     "images[].is_spoiler": "n=1417 bool:1417",
+     "images[].thumb_url": "n=1417 str:1417",
+     "images[].url": "n=1417 str:1417",
+     "images[].uuid": "n=1417 str:1417",
+     "last_modified": "n=9962 str:9962",
+     "listing_is_outdated": "n=9962 str:9962",
+     "location": "n=9962 null:9957 str:5",
+     "needs_maintenance2": "n=9962 str:9962",
+     "oc_team_entry": "n=9962 bool:9962",
+     "type": "n=9962 str:9962",
+     "user": "n=9962 dict:9962",
+     "user.profile_url": "n=9962 str:9962",
+     "user.username": "n=9962 str:9962",
+     "user.uuid": "n=9962 str:9962",
+     "uuid": "n=9962 str:9962",
+     "was_recommended": "n=9962 bool:9962"
+    }
+   },
+   "campioni_mascherati": {
+    "geocache": {
+     "object_key": {
+      "code": "OU0001"
+     },
+     "data": {
+      "code": "OU0001",
+      "names": {
+       "en": "Not Those Six Flags"
+      },
+      "location": "32.819917|-97.1956",
+      "status": "Archived",
+      "url": "https://www.opencaching.us/viewcache.php?wp=OU0001",
+      "founds": 0,
+      "notfounds": 0,
+      "size": 2,
+      "size2": "small",
+      "oxsize": 3,
+      "difficulty": 2,
+      "terrain": 3,
+      "rating": null,
+      "rating_votes": 0,
+      "recommendations": 0,
+      "req_passwd": false,
+      "last_found": null,
+      "last_modified": "2013-08-11T14:21:30-05:00",
+      "date_created": "2010-08-18T19:08:23-05:00",
+      "date_hidden": "2010-03-28T00:00:00-05:00",
+      "willattends": 0,
+      "trip_time": null,
+      "trip_distance": null,
+      "gc_code": "GC25RP3",
+      "needs_maintenance": false,
+      "watchers": 1,
+      "type": "Traditional",
+      "attr_acodes": [
+       "A28"
+      ],
+      "owner": {
+       "uuid": "<uuid mascherato>",
+       "username": "<username mascherato>",
+       "profile_url": "<profile_url mascherato>"
+      },
+      "short_descriptions": {
+       "en": "Small lock & lock style container."
+      },
+      "descriptions": {
+       "en": "<testo di 1227 caratteri>"
+      },
+      "hints": {},
+      "hints2": {},
+      "oc_team_annotation": "<testo di 255 caratteri>",
+      "images": [],
+      "preview_image": null,
+      "trackables": [],
+      "trackables_count": 0,
+      "alt_wpts": [],
+      "country": "United States",
+      "state": null,
+      "protection_areas": []
+     }
+    },
+    "log": {
+     "object_key": {
+      "uuid": "<uuid mascherato>"
+     },
+     "data": {
+      "uuid": "<uuid mascherato>",
+      "cache_code": "OU0A09",
+      "date": "2016-07-04T13:24:00-05:00",
+      "type": "OC Team comment",
+      "was_recommended": false,
+      "needs_maintenance2": "null",
+      "listing_is_outdated": "null",
+      "oc_team_entry": true,
+      "comment": "<comment mascherato>",
+      "location": null,
+      "images": [],
+      "date_created": "2016-07-04",
+      "last_modified": "2016-07-04",
+      "user": {
+       "uuid": "<uuid mascherato>",
+       "username": "<username mascherato>",
+       "profile_url": "<profile_url mascherato>"
+      }
+     }
+    }
+   }
+  }
+ }
+}

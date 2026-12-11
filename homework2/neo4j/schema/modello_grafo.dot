@@ -1,0 +1,30 @@
+// Modello a grafo Indiana Json (homework 2): label con numero di nodi, tipi di relazione con numero di relazioni.
+// Si genera con: dot -Tsvg modello_grafo.dot -o modello_grafo.svg
+digraph modello {
+  graph [rankdir=LR, fontname="Helvetica", fontsize=11, nodesep=0.6, ranksep=1.1, pad=0.3];
+  node  [shape=ellipse, style=filled, fontname="Helvetica", fontsize=11, penwidth=1.2];
+  edge  [fontname="Helvetica", fontsize=9, color="#555555", fontcolor="#333333"];
+
+  OcUser     [label="OcUser\n143.130\nuser_id, node, contatori", fillcolor="#dbe8f7", color="#3b6ea5"];
+  Cache      [label="Cache\n199.096\ncode, status, type, country,\nlocation (point), attributes[] ...", fillcolor="#dbe8f7", color="#3b6ea5"];
+  GkUser     [label="GkUser\n28.385\nuser_id, contatori", fillcolor="#f8e3c8", color="#b5762a"];
+  GeoKret    [label="GeoKret\n111.106\ngk_id, gk_code, type, state", fillcolor="#f8e3c8", color="#b5762a"];
+  Move       [label="Move\n3.190.978\nseq, date, type, location", fillcolor="#f8e3c8", color="#b5762a"];
+  OsmFeature [label="OsmFeature\n20.867\nosm_ref, name, tags", fillcolor="#f8e3c8", color="#b5762a"];
+
+  OcUser  -> Cache      [label="LOGGED  6.403.814\nlog_id, type, date, recommended"];
+  OcUser  -> Cache      [label="OWNS  199.096"];
+  GkUser  -> GeoKret    [label="OWNS  110.349"];
+  GkUser  -> GeoKret    [label="HOLDS  32.158"];
+  GkUser  -> Move       [label="MADE  517.396"];
+  Move    -> GeoKret    [label="OF  3.190.978"];
+  Move    -> Move       [label="NEXT  3.094.909"];
+  Move    -> Cache      [label="AT  2.355.267\nlink, distance_m"];
+  GeoKret -> Cache      [label="IN_CACHE  20.663"];
+  Cache   -> Cache      [label="GK_HOP  260.071\n(ricavata dai movimenti)\ngeokrety, passaggi", style=dashed];
+  Cache   -> OsmFeature [label="NEAR  26.634\ncategory, distance_m, location"];
+
+  subgraph cluster_legenda {
+    label="Gruppo A (OpenCaching) in azzurro, Gruppo B (GeoKrety, OSM) in arancione"; fontsize=9; color="#ffffff";
+  }
+}

@@ -1,0 +1,13 @@
+// G3_cammino - fase dopo - Neo4j 2026.10.2
+// parametri: {"partenza": "OP9C1S", "arrivo": "OC18203"}
+// righe restituite: 1 - db hits totali: 71 - ms (mediana di 3): 6.3
+
+PROFILE
+MATCH (a:Cache {code: $partenza}), (b:Cache {code: $arrivo})
+MATCH p = shortestPath((a)-[:GK_HOP*..10]->(b))
+RETURN [n IN nodes(p) | n.code] AS cache, length(p) AS passaggi
+
++ProduceResults                     rows=1         db hits=0          cache, passaggi
+| +Projection                         rows=1         db hits=10         [n IN nodes(p) | n.code] AS cache, length(p) AS passaggi
+| | +ShortestPath                       rows=1         db hits=61         p = (a)-[anon_0:GK_HOP*..10]->(b)
+| | | +MultiNodeIndexSeek                 rows=0         db hits=0          UNIQUE a:Cache(code) WHERE code = $partenza, UNIQUE b:Cache(code) WHERE code = $arrivo

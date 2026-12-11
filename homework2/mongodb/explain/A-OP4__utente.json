@@ -1,0 +1,92 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "geocaching_hw2.users",
+  "parsedQuery": {
+   "_id": {
+    "$eq": "780ffc86c6fe1bfa0566457093eebd93"
+   }
+  },
+  "indexFilterSet": false,
+  "queryHash": "1D9A375F",
+  "planCacheShapeHash": "1D9A375F",
+  "planCacheKey": "AE7E3ED5",
+  "optimizationTimeMillis": 3,
+  "optimizationTimeMicros": 3610,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "EXPRESS_IXSCAN",
+   "keyPattern": {
+    "_id": 1
+   },
+   "indexName": "_id_",
+   "projection": {
+    "logs_total": 1,
+    "founds": 1,
+    "first_log": 1,
+    "last_log": 1
+   },
+   "projectionCovered": false
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 1,
+  "executionTimeMillis": 13,
+  "executionTimeMicros": 13604,
+  "totalKeysExamined": 1,
+  "totalDocsExamined": 1,
+  "executionStages": {
+   "isCached": false,
+   "stage": "EXPRESS_IXSCAN",
+   "keyPattern": {
+    "_id": 1
+   },
+   "indexName": "_id_",
+   "projection": {
+    "logs_total": 1,
+    "founds": 1,
+    "first_log": 1,
+    "last_log": 1
+   },
+   "projectionCovered": false,
+   "nReturned": 1,
+   "executionTimeMillisEstimate": 4,
+   "keysExamined": 1,
+   "docsExamined": 1
+  }
+ },
+ "command": {
+  "find": "users",
+  "filter": {
+   "_id": "780ffc86c6fe1bfa0566457093eebd93"
+  },
+  "projection": {
+   "logs_total": 1,
+   "founds": 1,
+   "first_log": 1,
+   "last_log": 1
+  },
+  "limit": 1,
+  "$db": "geocaching_hw2"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

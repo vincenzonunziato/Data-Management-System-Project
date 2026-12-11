@@ -1,0 +1,222 @@
+{
+ "script": "scenario.js v1.1",
+ "eseguito_il": {
+  "$date": "2026-11-21T16:00:06.512Z"
+ },
+ "server": "9.0.4",
+ "database": "opencaching",
+ "documenti_usati": {
+  "cache": "OP0001",
+  "utente": "0f9fd58f4243b9f2f5c8a7b1d4528692",
+  "cache_con_geokrety": "OC107F5",
+  "geokret": "GKD51D"
+ },
+ "dopo_1_3": {
+  "cache_identica_alla_copia": true,
+  "utente_identico_alla_copia": true,
+  "campi_diversi_cache": [],
+  "campi_diversi_utente": []
+ },
+ "dopo_4": {
+  "cache_identica_alla_copia": true
+ },
+ "dopo_5": {
+  "cache_con_geokrety_identica": true,
+  "cache_identica": true
+ },
+ "ripristini": [],
+ "letture": {
+  "OP1": {
+   "centro": [
+    21.7153,
+    49.43655
+   ],
+   "raggio_m": 5000,
+   "cache": 20,
+   "prima": "OP0001"
+  },
+  "OP2": {
+   "recent_logs": 20,
+   "pagine_mostra_altri": 6,
+   "log_letti": 127,
+   "log_della_cache": 127,
+   "paginazione_completa_e_in_ordine": true
+  },
+  "OP2_paginazione_con_sola_data": {
+   "cache": "OP18C6",
+   "log": 1117,
+   "letti": 1116,
+   "saltati": 1
+  },
+  "OP4": {
+   "utente": {
+    "logs_total": 98,
+    "founds": 89
+   },
+   "pagina_1": 20,
+   "pagina_2": 20,
+   "pagine_senza_sovrapposizioni": true
+  },
+  "OP5": {
+   "risultati": 20,
+   "prima": {
+    "_id": "OP8D9M",
+    "recommendations": 159
+   }
+  }
+ },
+ "passi": [
+  {
+   "passo": "0 stato iniziale",
+   "cache": {
+    "founds": 109,
+    "notfounds": 5,
+    "recommendations": 19,
+    "last_found": {
+     "$date": "2026-08-28T12:06:43Z"
+    },
+    "recent_logs": 20,
+    "primo_recente": {
+     "log_id": "b2fe1c186021a7be3ce3775e1aa8e9a1",
+     "type": "Found it"
+    }
+   },
+   "utente": {
+    "logs_total": 98,
+    "founds": 89,
+    "first_log": {
+     "$date": "2010-08-23T06:32:00Z"
+    },
+    "last_log": {
+     "$date": "2026-10-01T10:15:29Z"
+    }
+   }
+  },
+  {
+   "passo": "1 OP3 registra Found it raccomandato",
+   "cache": {
+    "founds": 110,
+    "notfounds": 5,
+    "recommendations": 20,
+    "last_found": {
+     "$date": "2026-11-21T16:00:06.522Z"
+    },
+    "recent_logs": 20,
+    "primo_recente": {
+     "log_id": "000000000000000000000000000c0d01",
+     "type": "Found it"
+    }
+   },
+   "utente": {
+    "logs_total": 99,
+    "founds": 90,
+    "first_log": {
+     "$date": "2010-08-23T06:32:00Z"
+    },
+    "last_log": {
+     "$date": "2026-11-21T16:00:06.522Z"
+    }
+   }
+  },
+  {
+   "passo": "2 OP3 corregge in Didn't find it",
+   "cache": {
+    "founds": 109,
+    "notfounds": 6,
+    "recommendations": 20,
+    "last_found": {
+     "$date": "2026-08-28T12:06:43Z"
+    },
+    "recent_logs": 20,
+    "primo_recente": {
+     "log_id": "000000000000000000000000000c0d01",
+     "type": "Didn't find it"
+    }
+   },
+   "utente": {
+    "logs_total": 99,
+    "founds": 89,
+    "first_log": {
+     "$date": "2010-08-23T06:32:00Z"
+    },
+    "last_log": {
+     "$date": "2026-11-21T16:00:06.522Z"
+    }
+   }
+  },
+  {
+   "passo": "3 OP3 cancella il log",
+   "cache": {
+    "founds": 109,
+    "notfounds": 5,
+    "recommendations": 19,
+    "last_found": {
+     "$date": "2026-08-28T12:06:43Z"
+    },
+    "recent_logs": 20,
+    "primo_recente": {
+     "log_id": "b2fe1c186021a7be3ce3775e1aa8e9a1",
+     "type": "Found it"
+    }
+   },
+   "utente": {
+    "logs_total": 98,
+    "founds": 89,
+    "first_log": {
+     "$date": "2010-08-23T06:32:00Z"
+    },
+    "last_log": {
+     "$date": "2026-10-01T10:15:29Z"
+    }
+   }
+  },
+  {
+   "passo": "4 OP3 con utente nuovo",
+   "upsertedCount": 1,
+   "utente_creato": {
+    "_id": "000000000000000000000000000c0de0",
+    "caches_owned": 0,
+    "first_log": {
+     "$date": "2026-11-21T16:00:06.621Z"
+    },
+    "founds": 1,
+    "last_log": {
+     "$date": "2026-11-21T16:00:06.621Z"
+    },
+    "logs_total": 1,
+    "node": "PL"
+   }
+  },
+  {
+   "passo": "4b log cancellato",
+   "utente_dopo": {
+    "_id": "000000000000000000000000000c0de0",
+    "caches_owned": 0,
+    "founds": 0,
+    "logs_total": 0,
+    "node": "PL"
+   }
+  },
+  {
+   "passo": "5 OP6 spostato",
+   "da": [
+    "GK9FF8",
+    "GKD519",
+    "GKD51C"
+   ],
+   "a": [
+    "GK0E30",
+    "GK2F1A",
+    "GK3A2D",
+    "GK6D45",
+    "GK8E35",
+    "GK923E",
+    "GK1243C",
+    "GK14931",
+    "GK15D6A",
+    "GKD51D"
+   ]
+  }
+ ],
+ "tutto_ripristinato": true
+}

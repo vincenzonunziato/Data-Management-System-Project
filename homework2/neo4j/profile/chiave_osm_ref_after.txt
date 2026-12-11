@@ -1,0 +1,17 @@
+// chiave_osm_ref - fase dopo - Neo4j 2026.10.2
+// parametri: {"osm_ref": "way:358309206"}
+// righe restituite: 1 - db hits totali: 11 - ms (mediana di 3): 8.0
+
+PROFILE
+MATCH (o:OsmFeature {osm_ref: $osm_ref})<-[n:NEAR]-(c:Cache)
+RETURN o.osm_ref AS osm_ref, o.name AS name, c.code AS cache, n.category AS category, n.distance_m AS distance_m
+ORDER BY cache, category
+
++ProduceResults                     rows=1         db hits=0          osm_ref, name, cache, category, distance_m
+| +Projection                         rows=1         db hits=3          cache[o.name] AS name, cache[o.osm_ref] AS osm_ref, n.distance_m AS distance_m
+| | +Sort                               rows=1         db hits=0          cache ASC, category ASC
+| | | +Projection                         rows=1         db hits=3          c.code AS cache, n.category AS category
+| | | | +Filter                             rows=1         db hits=2          c:Cache
+| | | | | +Expand(All)                        rows=1         db hits=1          (o)<-[n:NEAR]-(c)
+| | | | | | +CacheProperties                    rows=1         db hits=0          cache[o.name]
+| | | | | | | +NodeUniqueIndexSeek                rows=1         db hits=2          UNIQUE o:OsmFeature(osm_ref) WHERE osm_ref = $osm_ref, cache[o.osm_ref]

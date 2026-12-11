@@ -1,0 +1,696 @@
+{
+ "explainVersion": "1",
+ "stages": [
+  {
+   "$cursor": {
+    "queryPlanner": {
+     "namespace": "geocaching_hw2.gk_moves",
+     "parsedQuery": {
+      "$and": [
+       {
+        "type": {
+         "$eq": "drop"
+        }
+       },
+       {
+        "cache_code": {
+         "$exists": true
+        }
+       },
+       {
+        "gk_id": {
+         "$in": [
+          1025,
+          1087,
+          1088
+         ]
+        }
+       }
+      ]
+     },
+     "indexFilterSet": false,
+     "queryHash": "68762723",
+     "planCacheShapeHash": "68762723",
+     "planCacheKey": "84E16ED0",
+     "optimizationTimeMillis": 0,
+     "optimizationTimeMicros": 530,
+     "cursorType": "regular",
+     "maxIndexedOrSolutionsReached": false,
+     "maxIndexedAndSolutionsReached": false,
+     "maxScansToExplodeReached": false,
+     "prunedSimilarIndexes": false,
+     "winningPlan": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "transformBy": {
+       "cache_code": 1,
+       "date": 1,
+       "gk_id": 1,
+       "seq": 1,
+       "_id": 0
+      },
+      "inputStage": {
+       "stage": "FETCH",
+       "filter": {
+        "$and": [
+         {
+          "cache_code": {
+           "$exists": true
+          }
+         },
+         {
+          "type": {
+           "$eq": "drop"
+          }
+         }
+        ]
+       },
+       "nss": "geocaching_hw2.gk_moves",
+       "inputStage": {
+        "stage": "IXSCAN",
+        "nss": "geocaching_hw2.gk_moves",
+        "keyPattern": {
+         "gk_id": 1,
+         "date": 1
+        },
+        "indexName": "idx_gk_moves_gk_id_date",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+         "gk_id": [],
+         "date": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+         "gk_id": [
+          "[1025, 1025]",
+          "[1087, 1087]",
+          "[1088, 1088]"
+         ],
+         "date": [
+          "[MinKey, MaxKey]"
+         ]
+        }
+       }
+      }
+     },
+     "rejectedPlans": []
+    },
+    "executionStats": {
+     "executionSuccess": true,
+     "nReturned": 7,
+     "executionTimeMillis": 12,
+     "executionTimeMicros": 12377,
+     "totalKeysExamined": 36,
+     "totalDocsExamined": 34,
+     "executionStages": {
+      "isCached": false,
+      "stage": "PROJECTION_SIMPLE",
+      "nReturned": 7,
+      "executionTimeMillisEstimate": 0,
+      "works": 36,
+      "advanced": 7,
+      "needTime": 28,
+      "needYield": 0,
+      "saveState": 2,
+      "restoreState": 1,
+      "isEOF": 1,
+      "transformBy": {
+       "cache_code": 1,
+       "date": 1,
+       "gk_id": 1,
+       "seq": 1,
+       "_id": 0
+      },
+      "inputStage": {
+       "stage": "FETCH",
+       "filter": {
+        "$and": [
+         {
+          "cache_code": {
+           "$exists": true
+          }
+         },
+         {
+          "type": {
+           "$eq": "drop"
+          }
+         }
+        ]
+       },
+       "nReturned": 7,
+       "executionTimeMillisEstimate": 0,
+       "works": 36,
+       "advanced": 7,
+       "needTime": 28,
+       "needYield": 0,
+       "saveState": 2,
+       "restoreState": 1,
+       "isEOF": 1,
+       "nss": "geocaching_hw2.gk_moves",
+       "docsExamined": 34,
+       "alreadyHasObj": 0,
+       "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 34,
+        "executionTimeMillisEstimate": 0,
+        "works": 36,
+        "advanced": 34,
+        "needTime": 1,
+        "needYield": 0,
+        "saveState": 2,
+        "restoreState": 1,
+        "isEOF": 1,
+        "nss": "geocaching_hw2.gk_moves",
+        "keyPattern": {
+         "gk_id": 1,
+         "date": 1
+        },
+        "indexName": "idx_gk_moves_gk_id_date",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+         "gk_id": [],
+         "date": []
+        },
+        "isUnique": false,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+         "gk_id": [
+          "[1025, 1025]",
+          "[1087, 1087]",
+          "[1088, 1088]"
+         ],
+         "date": [
+          "[MinKey, MaxKey]"
+         ]
+        },
+        "keysExamined": 36,
+        "seeks": 2,
+        "dupsTested": 0,
+        "dupsDropped": 0,
+        "peakTrackedMemBytes": 0
+       }
+      }
+     }
+    }
+   },
+   "nReturned": 7,
+   "executionTimeMillisEstimate": 1
+  },
+  {
+   "$lookup": {
+    "from": "gk_moves",
+    "as": "fine",
+    "let": {
+     "g": "$gk_id",
+     "s": "$seq",
+     "c": "$cache_code"
+    },
+    "pipeline": [
+     {
+      "$match": {
+       "$and": [
+        {
+         "$expr": {
+          "$or": [
+           {
+            "$in": [
+             "$type",
+             {
+              "$const": [
+               "grab",
+               "archive"
+              ]
+             }
+            ]
+           },
+           {
+            "$and": [
+             {
+              "$ne": [
+               "$type",
+               {
+                "$const": "comment"
+               }
+              ]
+             },
+             {
+              "$ne": [
+               "$cache_code",
+               {
+                "$const": "OP13B3"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "$expr": {
+          "$and": [
+           {
+            "$eq": [
+             "$gk_id",
+             {
+              "$const": 1087
+             }
+            ]
+           },
+           {
+            "$gt": [
+             "$seq",
+             {
+              "$const": 7
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "gk_id": {
+          "$_internalExprEq": 1087
+         }
+        },
+        {
+         "seq": {
+          "$_internalExprGt": 7
+         }
+        }
+       ]
+      }
+     },
+     {
+      "$sort": {
+       "sortKey": {
+        "seq": 1
+       },
+       "limit": 1
+      },
+      "totalDataSizeSortedBytesEstimate": 0,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledBytes": 0,
+      "spilledRecords": 0,
+      "spilledDataStorageSize": 0
+     },
+     {
+      "$project": {
+       "date": true,
+       "_id": false
+      }
+     }
+    ]
+   },
+   "nReturned": 7,
+   "executionTimeMillisEstimate": 6,
+   "totalDocsExamined": 113,
+   "totalKeysExamined": 113,
+   "collectionScans": 0,
+   "indexesUsed": [
+    "idx_gk_moves_gk_id_date"
+   ],
+   "expressionEvaluationPeakMemoryBytes": 0
+  },
+  {
+   "$set": {
+    "ripreso": {
+     "$first": [
+      "$fine.date"
+     ]
+    }
+   },
+   "nReturned": 7,
+   "executionTimeMillisEstimate": 6,
+   "expressionEvaluationPeakMemoryBytes": 0
+  },
+  {
+   "$lookup": {
+    "from": "logs",
+    "as": "testimoni",
+    "let": {
+     "c": "$cache_code",
+     "da": "$date",
+     "a": {
+      "$ifNull": [
+       "$ripreso",
+       {
+        "$const": {
+         "$date": "9999-12-31T00:00:00Z"
+        }
+       }
+      ]
+     }
+    },
+    "pipeline": [
+     {
+      "$match": {
+       "$and": [
+        {
+         "type": {
+          "$eq": "Found it"
+         }
+        },
+        {
+         "$expr": {
+          "$and": [
+           {
+            "$eq": [
+             "$cache_code",
+             {
+              "$const": "OP13B3"
+             }
+            ]
+           },
+           {
+            "$gte": [
+             "$date",
+             {
+              "$const": {
+               "$date": "2008-09-24T10:00:00Z"
+              }
+             }
+            ]
+           },
+           {
+            "$lt": [
+             "$date",
+             {
+              "$const": {
+               "$date": "9999-12-31T00:00:00Z"
+              }
+             }
+            ]
+           }
+          ]
+         }
+        },
+        {
+         "cache_code": {
+          "$_internalExprEq": "OP13B3"
+         }
+        },
+        {
+         "date": {
+          "$_internalExprGte": {
+           "$date": "2008-09-24T10:00:00Z"
+          }
+         }
+        },
+        {
+         "date": {
+          "$_internalExprLt": {
+           "$date": "9999-12-31T00:00:00Z"
+          }
+         }
+        }
+       ]
+      }
+     },
+     {
+      "$group": {
+       "_id": "$user_id",
+       "$willBeMerged": false
+      }
+     }
+    ]
+   },
+   "nReturned": 7,
+   "executionTimeMillisEstimate": 12,
+   "totalDocsExamined": 31,
+   "totalKeysExamined": 31,
+   "collectionScans": 0,
+   "indexesUsed": [
+    "op2_cache_code_date_id"
+   ],
+   "expressionEvaluationPeakMemoryBytes": 0
+  },
+  {
+   "$project": {
+    "gk_id": true,
+    "ripreso": true,
+    "cache": "$cache_code",
+    "lasciato": "$date",
+    "possibili_testimoni": {
+     "$size": [
+      "$testimoni"
+     ]
+    },
+    "_id": false
+   },
+   "nReturned": 7,
+   "executionTimeMillisEstimate": 12,
+   "expressionEvaluationPeakMemoryBytes": 0
+  },
+  {
+   "$match": {
+    "possibili_testimoni": {
+     "$gt": 0
+    }
+   },
+   "nReturned": 5,
+   "executionTimeMillisEstimate": 12,
+   "expressionEvaluationPeakMemoryBytes": 512
+  },
+  {
+   "$sort": {
+    "sortKey": {
+     "possibili_testimoni": -1,
+     "gk_id": 1,
+     "cache": 1,
+     "lasciato": 1
+    },
+    "limit": 20
+   },
+   "totalDataSizeSortedBytesEstimate": 2225,
+   "usedDisk": false,
+   "spills": 0,
+   "spilledBytes": 0,
+   "spilledRecords": 0,
+   "spilledDataStorageSize": 0,
+   "nReturned": 5,
+   "executionTimeMillisEstimate": 12,
+   "peakTrackedMemBytes": 2225
+  }
+ ],
+ "queryShapeHash": "EFA21F95E48C7159C56296480898355C4702BD874C2CEF2B026FC7F3BEB1C118",
+ "peakTrackedMemBytes": 2961,
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "command": {
+  "aggregate": "gk_moves",
+  "pipeline": [
+   {
+    "$match": {
+     "gk_id": {
+      "$in": [
+       1025,
+       1088,
+       1087
+      ]
+     },
+     "type": "drop",
+     "cache_code": {
+      "$exists": true
+     }
+    }
+   },
+   {
+    "$lookup": {
+     "from": "gk_moves",
+     "let": {
+      "g": "$gk_id",
+      "s": "$seq",
+      "c": "$cache_code"
+     },
+     "as": "fine",
+     "pipeline": [
+      {
+       "$match": {
+        "$expr": {
+         "$and": [
+          {
+           "$eq": [
+            "$gk_id",
+            "$$g"
+           ]
+          },
+          {
+           "$gt": [
+            "$seq",
+            "$$s"
+           ]
+          }
+         ]
+        }
+       }
+      },
+      {
+       "$match": {
+        "$expr": {
+         "$or": [
+          {
+           "$in": [
+            "$type",
+            [
+             "grab",
+             "archive"
+            ]
+           ]
+          },
+          {
+           "$and": [
+            {
+             "$ne": [
+              "$type",
+              "comment"
+             ]
+            },
+            {
+             "$ne": [
+              "$cache_code",
+              "$$c"
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       }
+      },
+      {
+       "$sort": {
+        "seq": 1
+       }
+      },
+      {
+       "$limit": 1
+      },
+      {
+       "$project": {
+        "_id": 0,
+        "date": 1
+       }
+      }
+     ]
+    }
+   },
+   {
+    "$set": {
+     "ripreso": {
+      "$first": "$fine.date"
+     }
+    }
+   },
+   {
+    "$lookup": {
+     "from": "logs",
+     "let": {
+      "c": "$cache_code",
+      "da": "$date",
+      "a": {
+       "$ifNull": [
+        "$ripreso",
+        {
+         "$date": "9999-12-31T00:00:00Z"
+        }
+       ]
+      }
+     },
+     "as": "testimoni",
+     "pipeline": [
+      {
+       "$match": {
+        "$expr": {
+         "$and": [
+          {
+           "$eq": [
+            "$cache_code",
+            "$$c"
+           ]
+          },
+          {
+           "$gte": [
+            "$date",
+            "$$da"
+           ]
+          },
+          {
+           "$lt": [
+            "$date",
+            "$$a"
+           ]
+          }
+         ]
+        }
+       }
+      },
+      {
+       "$match": {
+        "type": "Found it"
+       }
+      },
+      {
+       "$group": {
+        "_id": "$user_id"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "$project": {
+     "_id": 0,
+     "gk_id": 1,
+     "cache": "$cache_code",
+     "lasciato": "$date",
+     "ripreso": 1,
+     "possibili_testimoni": {
+      "$size": "$testimoni"
+     }
+    }
+   },
+   {
+    "$match": {
+     "possibili_testimoni": {
+      "$gt": 0
+     }
+    }
+   },
+   {
+    "$sort": {
+     "possibili_testimoni": -1,
+     "gk_id": 1,
+     "cache": 1,
+     "lasciato": 1
+    }
+   },
+   {
+    "$limit": 20
+   }
+  ],
+  "allowDiskUse": true,
+  "cursor": {},
+  "$db": "geocaching_hw2"
+ },
+ "ok": 1
+}

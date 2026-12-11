@@ -1,0 +1,116 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "logs",
+    "required": [
+      "_id",
+      "node",
+      "cache_code",
+      "user_id",
+      "type",
+      "date",
+      "recommended",
+      "comment_length"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "string",
+        "pattern": "^[0-9a-f]{32}$"
+      },
+      "node": {
+        "enum": [
+          "PL",
+          "DE",
+          "US",
+          "RO"
+        ]
+      },
+      "cache_code": {
+        "bsonType": "string",
+        "pattern": "^O[CPRU][0-9A-Z]{4,5}$"
+      },
+      "user_id": {
+        "bsonType": "string",
+        "pattern": "^[0-9a-f]{32}$"
+      },
+      "type": {
+        "enum": [
+          "Found it",
+          "Didn't find it",
+          "Comment",
+          "Archived",
+          "Temporarily unavailable",
+          "Maintenance performed",
+          "Ready to search",
+          "Attended",
+          "Needs maintenance",
+          "Will attend",
+          "OC Team comment",
+          "Moved",
+          "Locked"
+        ]
+      },
+      "date": {
+        "bsonType": "date"
+      },
+      "date_created": {
+        "bsonType": "date"
+      },
+      "recommended": {
+        "bsonType": "bool"
+      },
+      "comment_length": {
+        "bsonType": "int",
+        "minimum": 0
+      },
+      "images_count": {
+        "bsonType": "int",
+        "minimum": 1
+      },
+      "needs_maintenance": {
+        "bsonType": "bool"
+      },
+      "oc_team_entry": {
+        "bsonType": "bool"
+      },
+      "location": {
+        "bsonType": "object",
+        "required": [
+          "type",
+          "coordinates"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "Point"
+            ]
+          },
+          "coordinates": {
+            "bsonType": "array",
+            "minItems": 2,
+            "maxItems": 2,
+            "items": [
+              {
+                "bsonType": "number",
+                "minimum": -180,
+                "maximum": 180
+              },
+              {
+                "bsonType": "number",
+                "minimum": -90,
+                "maximum": 90
+              }
+            ]
+          }
+        }
+      },
+      "quality_flags": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "string",
+          "pattern": "^[a-z0-9_]+$"
+        }
+      }
+    }
+  }
+}

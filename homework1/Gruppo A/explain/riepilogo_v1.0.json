@@ -1,0 +1,393 @@
+{
+ "script": "misura_explain.js v1.0",
+ "eseguito_il": {
+  "$date": "2026-11-21T15:39:04.971Z"
+ },
+ "server": "9.0.4",
+ "database": "opencaching",
+ "ripetizioni_per_misura": 3,
+ "parametri": {
+  "OP1": {
+   "punto": {
+    "type": "Point",
+    "coordinates": [
+     14.535974,
+     53.441064
+    ]
+   },
+   "raggio_m": 5000,
+   "origine": "centro della cella di 0,1° x 0,1° con piu' cache disponibili",
+   "cache_disponibili_nella_cella": 836
+  },
+  "OP2": {
+   "cache_code": "OP18C6",
+   "log_della_cache": 1117,
+   "prima_di": {
+    "$date": "2024-11-30T09:10:00Z"
+   },
+   "origine": "cache con piu' log; 'mostra altri' parte dalla data del 20esimo elemento di recent_logs"
+  },
+  "OP4": {
+   "user_id": "780ffc86c6fe1bfa0566457093eebd93",
+   "logs_total": 41589,
+   "tipo_filtrato": "Didn't find it",
+   "origine": "utente con piu' log"
+  },
+  "OP5": {
+   "country": "PL",
+   "status": "Available",
+   "type": "Traditional",
+   "difficulty_max": 2,
+   "terrain_max": 2,
+   "origine": "la combinazione paese/stato/tipo piu' numerosa (47.306 cache); difficolta' e terreno fino a 2 scelti come esempio"
+  }
+ },
+ "creazione_indici": {
+  "op1_status_location": {
+   "collezione": "caches",
+   "chiave": {
+    "status": 1,
+    "location": "2dsphere"
+   },
+   "operazioni": [
+    "OP1"
+   ],
+   "secondi": 2
+  },
+  "op2_cache_code_date": {
+   "collezione": "logs",
+   "chiave": {
+    "cache_code": 1,
+    "date": -1
+   },
+   "operazioni": [
+    "OP2",
+    "OP3"
+   ],
+   "secondi": 27.5
+  },
+  "op4_user_id_date": {
+   "collezione": "logs",
+   "chiave": {
+    "user_id": 1,
+    "date": -1
+   },
+   "operazioni": [
+    "OP4",
+    "OP3"
+   ],
+   "secondi": 30.8
+  },
+  "op5_country_status_type_rec_founds_diff_terr": {
+   "collezione": "caches",
+   "chiave": {
+    "country": 1,
+    "status": 1,
+    "type": 1,
+    "recommendations": -1,
+    "founds": -1,
+    "difficulty": 1,
+    "terrain": 1
+   },
+   "operazioni": [
+    "OP5"
+   ],
+   "secondi": 2.2
+  }
+ },
+ "dimensioni_indici_byte": {
+  "caches": {
+   "_id_": 2392064,
+   "op1_status_location": 3227648,
+   "op5_country_status_type_rec_founds_diff_terr": 3174400
+  },
+  "logs": {
+   "_id_": 581050368,
+   "op2_cache_code_date": 102612992,
+   "op4_user_id_date": 90230784
+  },
+  "users": {
+   "_id_": 6004736
+  }
+ },
+ "alternative": {
+  "scartato_user_id_type_date": {
+   "collezione": "logs",
+   "chiave": {
+    "user_id": 1,
+    "type": 1,
+    "date": -1
+   },
+   "secondi_creazione": 31,
+   "byte": 93675520
+  },
+  "confronto_op5_ordine_ERS": {
+   "collezione": "caches",
+   "chiave": {
+    "country": 1,
+    "status": 1,
+    "type": 1,
+    "difficulty": 1,
+    "terrain": 1,
+    "recommendations": -1,
+    "founds": -1
+   },
+   "secondi_creazione": 1.4,
+   "byte": 2899968
+  }
+ },
+ "misure": {
+  "OP1_within_prima": {
+   "stadi": [
+    "COLLSCAN"
+   ],
+   "indice": null,
+   "nReturned": 877,
+   "totalKeysExamined": 0,
+   "totalDocsExamined": 199096,
+   "executionTimeMillis_mediana": 494,
+   "executionTimeMillis_esecuzioni": [
+    491,
+    494,
+    514
+   ],
+   "file": "explain/OP1_within_prima.json"
+  },
+  "OP1_near_prima": {
+   "errore": "error enumerating plans for query: ns=opencaching.caches limit=20Tree: $and\n    status $eq \"Available\"\n    GEONEAR  field=location maxdist=5000 isNearSphere=0\nSort: {}\nProj: {}\n planner returned error :: caused by :: unable to find index for $geoNear query",
+   "codice": 291
+  },
+  "OP2_mostra_altri_prima": {
+   "stadi": [
+    "SORT",
+    "COLLSCAN"
+   ],
+   "indice": null,
+   "nReturned": 20,
+   "totalKeysExamined": 0,
+   "totalDocsExamined": 6403814,
+   "executionTimeMillis_mediana": 6263,
+   "executionTimeMillis_esecuzioni": [
+    7744,
+    6196,
+    6263
+   ],
+   "file": "explain/OP2_mostra_altri_prima.json"
+  },
+  "OP4_storico_prima": {
+   "stadi": [
+    "SORT",
+    "COLLSCAN"
+   ],
+   "indice": null,
+   "nReturned": 20,
+   "totalKeysExamined": 0,
+   "totalDocsExamined": 6403814,
+   "executionTimeMillis_mediana": 5950,
+   "executionTimeMillis_esecuzioni": [
+    5988,
+    5950,
+    5909
+   ],
+   "file": "explain/OP4_storico_prima.json"
+  },
+  "OP4_storico_per_tipo_prima": {
+   "stadi": [
+    "SORT",
+    "COLLSCAN"
+   ],
+   "indice": null,
+   "nReturned": 20,
+   "totalKeysExamined": 0,
+   "totalDocsExamined": 6403814,
+   "executionTimeMillis_mediana": 5863,
+   "executionTimeMillis_esecuzioni": [
+    5827,
+    5863,
+    6354
+   ],
+   "file": "explain/OP4_storico_per_tipo_prima.json"
+  },
+  "OP5_ricerca_prima": {
+   "stadi": [
+    "SORT",
+    "COLLSCAN"
+   ],
+   "indice": null,
+   "nReturned": 20,
+   "totalKeysExamined": 0,
+   "totalDocsExamined": 199096,
+   "executionTimeMillis_mediana": 322,
+   "executionTimeMillis_esecuzioni": [
+    627,
+    321,
+    322
+   ],
+   "file": "explain/OP5_ricerca_prima.json"
+  },
+  "OP1_within_dopo": {
+   "stadi": [
+    "FETCH",
+    "IXSCAN"
+   ],
+   "indice": "op1_status_location",
+   "nReturned": 877,
+   "totalKeysExamined": 966,
+   "totalDocsExamined": 947,
+   "executionTimeMillis_mediana": 5,
+   "executionTimeMillis_esecuzioni": [
+    32,
+    5,
+    5
+   ],
+   "file": "explain/OP1_within_dopo.json"
+  },
+  "OP1_near_dopo": {
+   "stadi": [
+    "LIMIT",
+    "GEO_NEAR_2DSPHERE",
+    "FETCH",
+    "IXSCAN",
+    "FETCH",
+    "IXSCAN"
+   ],
+   "indice": "op1_status_location",
+   "nReturned": 20,
+   "totalKeysExamined": 276,
+   "totalDocsExamined": 221,
+   "executionTimeMillis_mediana": 4,
+   "executionTimeMillis_esecuzioni": [
+    56,
+    4,
+    4
+   ],
+   "file": "explain/OP1_near_dopo.json"
+  },
+  "OP2_mostra_altri_dopo": {
+   "stadi": [
+    "LIMIT",
+    "FETCH",
+    "IXSCAN"
+   ],
+   "indice": "op2_cache_code_date",
+   "nReturned": 20,
+   "totalKeysExamined": 20,
+   "totalDocsExamined": 20,
+   "executionTimeMillis_mediana": 1,
+   "executionTimeMillis_esecuzioni": [
+    5,
+    1,
+    0
+   ],
+   "file": "explain/OP2_mostra_altri_dopo.json"
+  },
+  "OP4_storico_dopo": {
+   "stadi": [
+    "LIMIT",
+    "FETCH",
+    "IXSCAN"
+   ],
+   "indice": "op4_user_id_date",
+   "nReturned": 20,
+   "totalKeysExamined": 20,
+   "totalDocsExamined": 20,
+   "executionTimeMillis_mediana": 0,
+   "executionTimeMillis_esecuzioni": [
+    8,
+    0,
+    0
+   ],
+   "file": "explain/OP4_storico_dopo.json"
+  },
+  "OP4_storico_per_tipo_dopo": {
+   "stadi": [
+    "LIMIT",
+    "FETCH",
+    "IXSCAN"
+   ],
+   "indice": "op4_user_id_date",
+   "nReturned": 20,
+   "totalKeysExamined": 4375,
+   "totalDocsExamined": 4375,
+   "executionTimeMillis_mediana": 28,
+   "executionTimeMillis_esecuzioni": [
+    39,
+    28,
+    25
+   ],
+   "file": "explain/OP4_storico_per_tipo_dopo.json"
+  },
+  "OP5_ricerca_dopo": {
+   "stadi": [
+    "LIMIT",
+    "FETCH",
+    "IXSCAN"
+   ],
+   "indice": "op5_country_status_type_rec_founds_diff_terr",
+   "nReturned": 20,
+   "totalKeysExamined": 30,
+   "totalDocsExamined": 20,
+   "executionTimeMillis_mediana": 0,
+   "executionTimeMillis_esecuzioni": [
+    12,
+    0,
+    0
+   ],
+   "file": "explain/OP5_ricerca_dopo.json"
+  },
+  "OP4_storico_per_tipo_indice_scartato": {
+   "stadi": [
+    "LIMIT",
+    "FETCH",
+    "IXSCAN"
+   ],
+   "indice": "scartato_user_id_type_date",
+   "nReturned": 20,
+   "totalKeysExamined": 20,
+   "totalDocsExamined": 20,
+   "executionTimeMillis_mediana": 0,
+   "executionTimeMillis_esecuzioni": [
+    5,
+    0,
+    0
+   ],
+   "file": "explain/OP4_storico_per_tipo_indice_scartato.json"
+  },
+  "OP4_storico_indice_scartato": {
+   "stadi": [
+    "FETCH",
+    "SORT",
+    "IXSCAN"
+   ],
+   "indice": "scartato_user_id_type_date",
+   "nReturned": 20,
+   "totalKeysExamined": 41589,
+   "totalDocsExamined": 20,
+   "executionTimeMillis_mediana": 85,
+   "executionTimeMillis_esecuzioni": [
+    155,
+    82,
+    85
+   ],
+   "file": "explain/OP4_storico_indice_scartato.json"
+  },
+  "OP5_ricerca_ordine_ERS": {
+   "stadi": [
+    "FETCH",
+    "SORT",
+    "IXSCAN"
+   ],
+   "indice": "confronto_op5_ordine_ERS",
+   "nReturned": 20,
+   "totalKeysExamined": 38885,
+   "totalDocsExamined": 20,
+   "executionTimeMillis_mediana": 196,
+   "executionTimeMillis_esecuzioni": [
+    248,
+    186,
+    196
+   ],
+   "file": "explain/OP5_ricerca_ordine_ERS.json"
+  }
+ }
+}

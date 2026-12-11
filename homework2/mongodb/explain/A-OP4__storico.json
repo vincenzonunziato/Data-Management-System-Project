@@ -1,0 +1,206 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "geocaching_hw2.logs",
+  "parsedQuery": {
+   "user_id": {
+    "$eq": "780ffc86c6fe1bfa0566457093eebd93"
+   }
+  },
+  "indexFilterSet": false,
+  "queryHash": "2F0315CC",
+  "planCacheShapeHash": "2F0315CC",
+  "planCacheKey": "0D7C69EA",
+  "optimizationTimeMillis": 2,
+  "optimizationTimeMicros": 2990,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "LIMIT",
+   "limitAmount": 20,
+   "inputStage": {
+    "stage": "PROJECTION_SIMPLE",
+    "transformBy": {
+     "_id": 1,
+     "date": 1,
+     "type": 1,
+     "cache_code": 1
+    },
+    "inputStage": {
+     "stage": "FETCH",
+     "nss": "geocaching_hw2.logs",
+     "inputStage": {
+      "stage": "IXSCAN",
+      "nss": "geocaching_hw2.logs",
+      "keyPattern": {
+       "user_id": 1,
+       "date": -1,
+       "_id": -1
+      },
+      "indexName": "op4_user_id_date_id",
+      "isMultiKey": false,
+      "multiKeyPaths": {
+       "user_id": [],
+       "date": [],
+       "_id": []
+      },
+      "isUnique": false,
+      "isSparse": false,
+      "isPartial": false,
+      "indexVersion": 2,
+      "direction": "forward",
+      "indexBounds": {
+       "user_id": [
+        "[\"780ffc86c6fe1bfa0566457093eebd93\", \"780ffc86c6fe1bfa0566457093eebd93\"]"
+       ],
+       "date": [
+        "[MaxKey, MinKey]"
+       ],
+       "_id": [
+        "[MaxKey, MinKey]"
+       ]
+      }
+     }
+    }
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 20,
+  "executionTimeMillis": 28,
+  "executionTimeMicros": 28441,
+  "totalKeysExamined": 20,
+  "totalDocsExamined": 20,
+  "executionStages": {
+   "isCached": false,
+   "stage": "LIMIT",
+   "nReturned": 20,
+   "executionTimeMillisEstimate": 27,
+   "works": 21,
+   "advanced": 20,
+   "needTime": 0,
+   "needYield": 0,
+   "saveState": 1,
+   "restoreState": 1,
+   "isEOF": 1,
+   "limitAmount": 20,
+   "inputStage": {
+    "stage": "PROJECTION_SIMPLE",
+    "nReturned": 20,
+    "executionTimeMillisEstimate": 27,
+    "works": 20,
+    "advanced": 20,
+    "needTime": 0,
+    "needYield": 0,
+    "saveState": 1,
+    "restoreState": 1,
+    "isEOF": 0,
+    "transformBy": {
+     "_id": 1,
+     "date": 1,
+     "type": 1,
+     "cache_code": 1
+    },
+    "inputStage": {
+     "stage": "FETCH",
+     "nReturned": 20,
+     "executionTimeMillisEstimate": 27,
+     "works": 20,
+     "advanced": 20,
+     "needTime": 0,
+     "needYield": 0,
+     "saveState": 1,
+     "restoreState": 1,
+     "isEOF": 0,
+     "nss": "geocaching_hw2.logs",
+     "docsExamined": 20,
+     "alreadyHasObj": 0,
+     "inputStage": {
+      "stage": "IXSCAN",
+      "nReturned": 20,
+      "executionTimeMillisEstimate": 8,
+      "works": 20,
+      "advanced": 20,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 1,
+      "restoreState": 1,
+      "isEOF": 0,
+      "nss": "geocaching_hw2.logs",
+      "keyPattern": {
+       "user_id": 1,
+       "date": -1,
+       "_id": -1
+      },
+      "indexName": "op4_user_id_date_id",
+      "isMultiKey": false,
+      "multiKeyPaths": {
+       "user_id": [],
+       "date": [],
+       "_id": []
+      },
+      "isUnique": false,
+      "isSparse": false,
+      "isPartial": false,
+      "indexVersion": 2,
+      "direction": "forward",
+      "indexBounds": {
+       "user_id": [
+        "[\"780ffc86c6fe1bfa0566457093eebd93\", \"780ffc86c6fe1bfa0566457093eebd93\"]"
+       ],
+       "date": [
+        "[MaxKey, MinKey]"
+       ],
+       "_id": [
+        "[MaxKey, MinKey]"
+       ]
+      },
+      "keysExamined": 20,
+      "seeks": 1,
+      "dupsTested": 0,
+      "dupsDropped": 0,
+      "peakTrackedMemBytes": 0
+     }
+    }
+   }
+  }
+ },
+ "queryShapeHash": "9C76F38DFDE330C847A2788D1429B1E86B61205E53F7178889C74478FF1887EA",
+ "command": {
+  "find": "logs",
+  "filter": {
+   "user_id": "780ffc86c6fe1bfa0566457093eebd93"
+  },
+  "sort": {
+   "date": -1,
+   "_id": -1
+  },
+  "projection": {
+   "_id": 1,
+   "date": 1,
+   "type": 1,
+   "cache_code": 1
+  },
+  "limit": 20,
+  "$db": "geocaching_hw2"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

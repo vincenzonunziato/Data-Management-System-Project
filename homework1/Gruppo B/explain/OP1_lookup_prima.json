@@ -1,0 +1,85 @@
+{
+  "explainVersion": "1",
+  "queryPlanner": {
+    "namespace": "geocaching.geokrety",
+    "parsedQuery": {
+      "gk_code": {
+        "$eq": "GK8105"
+      }
+    },
+    "indexFilterSet": false,
+    "queryHash": "9B20F004",
+    "planCacheShapeHash": "9B20F004",
+    "planCacheKey": "97ED1C27",
+    "optimizationTimeMillis": 0,
+    "optimizationTimeMicros": 144,
+    "maxIndexedOrSolutionsReached": false,
+    "maxIndexedAndSolutionsReached": false,
+    "maxScansToExplodeReached": false,
+    "prunedSimilarIndexes": false,
+    "winningPlan": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "gk_code": {
+          "$eq": "GK8105"
+        }
+      },
+      "nss": "geocaching.geokrety",
+      "direction": "forward"
+    },
+    "rejectedPlans": []
+  },
+  "executionStats": {
+    "executionSuccess": true,
+    "nReturned": 1,
+    "executionTimeMillis": 536,
+    "executionTimeMicros": 536047,
+    "totalKeysExamined": 0,
+    "totalDocsExamined": 111106,
+    "executionStages": {
+      "isCached": false,
+      "stage": "COLLSCAN",
+      "filter": {
+        "gk_code": {
+          "$eq": "GK8105"
+        }
+      },
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 469,
+      "works": 111107,
+      "advanced": 1,
+      "needTime": 111105,
+      "needYield": 0,
+      "saveState": 29,
+      "restoreState": 29,
+      "isEOF": 1,
+      "nss": "geocaching.geokrety",
+      "direction": "forward",
+      "docsExamined": 111106,
+      "seeks": 0
+    }
+  },
+  "queryShapeHash": "245024A13C61BC65113F914D9198E7BB9446B7A06E46EB8E8DC0C155732029BE",
+  "command": {
+    "find": "geokrety",
+    "filter": {
+      "gk_code": "GK8105"
+    },
+    "$db": "geocaching"
+  },
+  "serverInfo": {
+    "host": "MichelePC",
+    "port": 27017,
+    "version": "9.0.4",
+    "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+  },
+  "serverParameters": {
+    "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+    "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+    "internalQueryProhibitBlockingMergeOnMongoS": 0,
+    "internalQueryFrameworkControl": "trySbeRestricted",
+    "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1
+}

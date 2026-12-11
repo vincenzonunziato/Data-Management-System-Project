@@ -1,0 +1,173 @@
+{
+ "explainVersion": "1",
+ "stages": [
+  {
+   "$cursor": {
+    "queryPlanner": {
+     "namespace": "geocaching_hw2.caches",
+     "parsedQuery": {
+      "_id": {
+       "$eq": "OP9C1S"
+      }
+     },
+     "indexFilterSet": false,
+     "queryHash": "6E80E937",
+     "planCacheShapeHash": "6E80E937",
+     "planCacheKey": "E136A6B2",
+     "optimizationTimeMillis": 0,
+     "optimizationTimeMicros": 264,
+     "cursorType": "regular",
+     "maxIndexedOrSolutionsReached": false,
+     "maxIndexedAndSolutionsReached": false,
+     "maxScansToExplodeReached": false,
+     "prunedSimilarIndexes": false,
+     "winningPlan": {
+      "isCached": false,
+      "stage": "EXPRESS_IXSCAN",
+      "keyPattern": {
+       "_id": 1
+      },
+      "indexName": "_id_",
+      "projection": {
+       "_id": 1
+      },
+      "projectionCovered": false
+     },
+     "rejectedPlans": []
+    },
+    "executionStats": {
+     "executionSuccess": true,
+     "nReturned": 1,
+     "executionTimeMillis": 48,
+     "executionTimeMicros": 48107,
+     "totalKeysExamined": 1,
+     "totalDocsExamined": 1,
+     "executionStages": {
+      "isCached": false,
+      "stage": "EXPRESS_IXSCAN",
+      "keyPattern": {
+       "_id": 1
+      },
+      "indexName": "_id_",
+      "projection": {
+       "_id": 1
+      },
+      "projectionCovered": false,
+      "nReturned": 1,
+      "executionTimeMillisEstimate": 0,
+      "keysExamined": 1,
+      "docsExamined": 1
+     }
+    }
+   },
+   "nReturned": 1,
+   "executionTimeMillisEstimate": 6
+  },
+  {
+   "$graphLookup": {
+    "from": "gk_hops",
+    "as": "archi",
+    "connectToField": "da",
+    "connectFromField": "a",
+    "startWith": "$_id",
+    "maxDepth": 2
+   },
+   "nReturned": 1,
+   "executionTimeMillisEstimate": 39,
+   "usedDisk": false,
+   "spills": 0,
+   "spilledDataStorageSize": 0,
+   "spilledBytes": 0,
+   "spilledRecords": 0,
+   "peakTrackedMemBytes": 42076,
+   "expressionEvaluationPeakMemoryBytes": 0
+  },
+  {
+   "$project": {
+    "raggiungibili": {
+     "$size": [
+      {
+       "$setDifference": [
+        {
+         "$setUnion": [
+          "$archi.a",
+          {
+           "$const": []
+          }
+         ]
+        },
+        {
+         "$const": [
+          "OP9C1S"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "_id": false
+   },
+   "nReturned": 1,
+   "executionTimeMillisEstimate": 39,
+   "expressionEvaluationPeakMemoryBytes": 3104
+  }
+ ],
+ "queryShapeHash": "C5F2432CB161A6EFE4CBCEAE4F92557DDEE5EBD60E8072EDEE07F31B5CBCFFE8",
+ "peakTrackedMemBytes": 42092,
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "command": {
+  "aggregate": "caches",
+  "pipeline": [
+   {
+    "$match": {
+     "_id": "OP9C1S"
+    }
+   },
+   {
+    "$graphLookup": {
+     "from": "gk_hops",
+     "startWith": "$_id",
+     "connectFromField": "a",
+     "connectToField": "da",
+     "as": "archi",
+     "maxDepth": 2
+    }
+   },
+   {
+    "$project": {
+     "_id": 0,
+     "raggiungibili": {
+      "$size": {
+       "$setDifference": [
+        {
+         "$setUnion": [
+          "$archi.a",
+          []
+         ]
+        },
+        [
+         "OP9C1S"
+        ]
+       ]
+      }
+     }
+    }
+   }
+  ],
+  "cursor": {},
+  "$db": "geocaching_hw2"
+ },
+ "ok": 1
+}

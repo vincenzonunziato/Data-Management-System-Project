@@ -1,0 +1,158 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "geocaching_hw2.geokrety",
+  "parsedQuery": {
+   "owner_id": {
+    "$eq": "0938cedc7a2ac822dd2c046c0b81b4b7"
+   }
+  },
+  "indexFilterSet": false,
+  "queryHash": "07D6747C",
+  "planCacheShapeHash": "07D6747C",
+  "planCacheKey": "137966A1",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 385,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "PROJECTION_SIMPLE",
+   "transformBy": {
+    "_id": 0,
+    "gk_id": 1
+   },
+   "inputStage": {
+    "stage": "FETCH",
+    "nss": "geocaching_hw2.geokrety",
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nss": "geocaching_hw2.geokrety",
+     "keyPattern": {
+      "owner_id": 1
+     },
+     "indexName": "extra_owner_id",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "owner_id": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "owner_id": [
+       "[\"0938cedc7a2ac822dd2c046c0b81b4b7\", \"0938cedc7a2ac822dd2c046c0b81b4b7\"]"
+      ]
+     }
+    }
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 2325,
+  "executionTimeMillis": 7,
+  "executionTimeMicros": 7180,
+  "totalKeysExamined": 2325,
+  "totalDocsExamined": 2325,
+  "executionStages": {
+   "isCached": false,
+   "stage": "PROJECTION_SIMPLE",
+   "nReturned": 2325,
+   "executionTimeMillisEstimate": 6,
+   "works": 2326,
+   "advanced": 2325,
+   "needTime": 0,
+   "needYield": 0,
+   "saveState": 0,
+   "restoreState": 0,
+   "isEOF": 1,
+   "transformBy": {
+    "_id": 0,
+    "gk_id": 1
+   },
+   "inputStage": {
+    "stage": "FETCH",
+    "nReturned": 2325,
+    "executionTimeMillisEstimate": 6,
+    "works": 2326,
+    "advanced": 2325,
+    "needTime": 0,
+    "needYield": 0,
+    "saveState": 0,
+    "restoreState": 0,
+    "isEOF": 1,
+    "nss": "geocaching_hw2.geokrety",
+    "docsExamined": 2325,
+    "alreadyHasObj": 0,
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nReturned": 2325,
+     "executionTimeMillisEstimate": 6,
+     "works": 2326,
+     "advanced": 2325,
+     "needTime": 0,
+     "needYield": 0,
+     "saveState": 0,
+     "restoreState": 0,
+     "isEOF": 1,
+     "nss": "geocaching_hw2.geokrety",
+     "keyPattern": {
+      "owner_id": 1
+     },
+     "indexName": "extra_owner_id",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "owner_id": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "owner_id": [
+       "[\"0938cedc7a2ac822dd2c046c0b81b4b7\", \"0938cedc7a2ac822dd2c046c0b81b4b7\"]"
+      ]
+     },
+     "keysExamined": 2325,
+     "seeks": 1,
+     "dupsTested": 0,
+     "dupsDropped": 0,
+     "peakTrackedMemBytes": 0
+    }
+   }
+  }
+ },
+ "queryShapeHash": "8A5DF09B3F6ACFE73055196D2D14A627FAEDC187BC79EAC7A87D149DF3FA4F00",
+ "command": {
+  "find": "geokrety",
+  "filter": {
+   "owner_id": "0938cedc7a2ac822dd2c046c0b81b4b7"
+  },
+  "projection": {
+   "_id": 0,
+   "gk_id": 1
+  },
+  "$db": "geocaching_hw2"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

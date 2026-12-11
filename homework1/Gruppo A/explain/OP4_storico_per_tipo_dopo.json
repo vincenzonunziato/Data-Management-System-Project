@@ -1,0 +1,193 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "opencaching.logs",
+  "parsedQuery": {
+   "$and": [
+    {
+     "type": {
+      "$eq": "Didn't find it"
+     }
+    },
+    {
+     "user_id": {
+      "$eq": "780ffc86c6fe1bfa0566457093eebd93"
+     }
+    }
+   ]
+  },
+  "indexFilterSet": false,
+  "queryHash": "FDDD5F62",
+  "planCacheShapeHash": "FDDD5F62",
+  "planCacheKey": "B310F4C0",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 374,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "LIMIT",
+   "limitAmount": 20,
+   "inputStage": {
+    "stage": "FETCH",
+    "filter": {
+     "type": {
+      "$eq": "Didn't find it"
+     }
+    },
+    "nss": "opencaching.logs",
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nss": "opencaching.logs",
+     "keyPattern": {
+      "user_id": 1,
+      "date": -1,
+      "_id": -1
+     },
+     "indexName": "op4_user_id_date_id",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "user_id": [],
+      "date": [],
+      "_id": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "user_id": [
+       "[\"780ffc86c6fe1bfa0566457093eebd93\", \"780ffc86c6fe1bfa0566457093eebd93\"]"
+      ],
+      "date": [
+       "[MaxKey, MinKey]"
+      ],
+      "_id": [
+       "[MaxKey, MinKey]"
+      ]
+     }
+    }
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 20,
+  "executionTimeMillis": 22,
+  "executionTimeMicros": 22890,
+  "totalKeysExamined": 4375,
+  "totalDocsExamined": 4375,
+  "executionStages": {
+   "isCached": false,
+   "stage": "LIMIT",
+   "nReturned": 20,
+   "executionTimeMillisEstimate": 17,
+   "works": 4376,
+   "advanced": 20,
+   "needTime": 4355,
+   "needYield": 0,
+   "saveState": 1,
+   "restoreState": 1,
+   "isEOF": 1,
+   "limitAmount": 20,
+   "inputStage": {
+    "stage": "FETCH",
+    "filter": {
+     "type": {
+      "$eq": "Didn't find it"
+     }
+    },
+    "nReturned": 20,
+    "executionTimeMillisEstimate": 17,
+    "works": 4375,
+    "advanced": 20,
+    "needTime": 4355,
+    "needYield": 0,
+    "saveState": 1,
+    "restoreState": 1,
+    "isEOF": 0,
+    "nss": "opencaching.logs",
+    "docsExamined": 4375,
+    "alreadyHasObj": 0,
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nReturned": 4375,
+     "executionTimeMillisEstimate": 6,
+     "works": 4375,
+     "advanced": 4375,
+     "needTime": 0,
+     "needYield": 0,
+     "saveState": 1,
+     "restoreState": 1,
+     "isEOF": 0,
+     "nss": "opencaching.logs",
+     "keyPattern": {
+      "user_id": 1,
+      "date": -1,
+      "_id": -1
+     },
+     "indexName": "op4_user_id_date_id",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "user_id": [],
+      "date": [],
+      "_id": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "user_id": [
+       "[\"780ffc86c6fe1bfa0566457093eebd93\", \"780ffc86c6fe1bfa0566457093eebd93\"]"
+      ],
+      "date": [
+       "[MaxKey, MinKey]"
+      ],
+      "_id": [
+       "[MaxKey, MinKey]"
+      ]
+     },
+     "keysExamined": 4375,
+     "seeks": 1,
+     "dupsTested": 0,
+     "dupsDropped": 0,
+     "peakTrackedMemBytes": 0
+    }
+   }
+  }
+ },
+ "queryShapeHash": "F8FAB6A36A0E6EA538BA91B82B46D4915A2597297B22C84C7B0D4AC96D796D17",
+ "command": {
+  "find": "logs",
+  "filter": {
+   "user_id": "780ffc86c6fe1bfa0566457093eebd93",
+   "type": "Didn't find it"
+  },
+  "sort": {
+   "date": -1,
+   "_id": -1
+  },
+  "limit": 20,
+  "$db": "opencaching"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

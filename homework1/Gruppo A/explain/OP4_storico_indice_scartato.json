@@ -1,0 +1,204 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "opencaching.logs",
+  "parsedQuery": {
+   "user_id": {
+    "$eq": "780ffc86c6fe1bfa0566457093eebd93"
+   }
+  },
+  "indexFilterSet": false,
+  "queryHash": "44DC4022",
+  "planCacheShapeHash": "44DC4022",
+  "planCacheKey": "F0C3B387",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 271,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "FETCH",
+   "nss": "opencaching.logs",
+   "inputStage": {
+    "stage": "SORT",
+    "sortPattern": {
+     "date": -1,
+     "_id": -1
+    },
+    "memLimit": 104857600,
+    "limitAmount": 20,
+    "type": "default",
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nss": "opencaching.logs",
+     "keyPattern": {
+      "user_id": 1,
+      "type": 1,
+      "date": -1,
+      "_id": -1
+     },
+     "indexName": "scartato_user_id_type_date_id",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "user_id": [],
+      "type": [],
+      "date": [],
+      "_id": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "user_id": [
+       "[\"780ffc86c6fe1bfa0566457093eebd93\", \"780ffc86c6fe1bfa0566457093eebd93\"]"
+      ],
+      "type": [
+       "[MinKey, MaxKey]"
+      ],
+      "date": [
+       "[MaxKey, MinKey]"
+      ],
+      "_id": [
+       "[MaxKey, MinKey]"
+      ]
+     }
+    }
+   }
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 20,
+  "executionTimeMillis": 107,
+  "executionTimeMicros": 107078,
+  "totalKeysExamined": 41589,
+  "totalDocsExamined": 20,
+  "executionStages": {
+   "isCached": false,
+   "stage": "FETCH",
+   "nReturned": 20,
+   "executionTimeMillisEstimate": 84,
+   "works": 41611,
+   "advanced": 20,
+   "needTime": 41590,
+   "needYield": 0,
+   "saveState": 6,
+   "restoreState": 6,
+   "isEOF": 1,
+   "nss": "opencaching.logs",
+   "docsExamined": 20,
+   "alreadyHasObj": 0,
+   "inputStage": {
+    "stage": "SORT",
+    "nReturned": 20,
+    "executionTimeMillisEstimate": 84,
+    "works": 41610,
+    "advanced": 20,
+    "needTime": 41590,
+    "needYield": 0,
+    "saveState": 6,
+    "restoreState": 6,
+    "isEOF": 1,
+    "sortPattern": {
+     "date": -1,
+     "_id": -1
+    },
+    "memLimit": 104857600,
+    "limitAmount": 20,
+    "type": "default",
+    "totalDataSizeSorted": 5682,
+    "usedDisk": false,
+    "spills": 0,
+    "spilledRecords": 0,
+    "spilledBytes": 0,
+    "spilledDataStorageSize": 0,
+    "peakTrackedMemBytes": 5708,
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nReturned": 41589,
+     "executionTimeMillisEstimate": 21,
+     "works": 41590,
+     "advanced": 41589,
+     "needTime": 0,
+     "needYield": 0,
+     "saveState": 6,
+     "restoreState": 6,
+     "isEOF": 1,
+     "nss": "opencaching.logs",
+     "keyPattern": {
+      "user_id": 1,
+      "type": 1,
+      "date": -1,
+      "_id": -1
+     },
+     "indexName": "scartato_user_id_type_date_id",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "user_id": [],
+      "type": [],
+      "date": [],
+      "_id": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "user_id": [
+       "[\"780ffc86c6fe1bfa0566457093eebd93\", \"780ffc86c6fe1bfa0566457093eebd93\"]"
+      ],
+      "type": [
+       "[MinKey, MaxKey]"
+      ],
+      "date": [
+       "[MaxKey, MinKey]"
+      ],
+      "_id": [
+       "[MaxKey, MinKey]"
+      ]
+     },
+     "keysExamined": 41589,
+     "seeks": 1,
+     "dupsTested": 0,
+     "dupsDropped": 0,
+     "peakTrackedMemBytes": 0
+    }
+   }
+  }
+ },
+ "queryShapeHash": "A760F1C956BA822F5328F428CFC8BAFB5F6D5354E26FB9EB4DFF2CD4F0DF727A",
+ "peakTrackedMemBytes": 5708,
+ "command": {
+  "find": "logs",
+  "filter": {
+   "user_id": "780ffc86c6fe1bfa0566457093eebd93"
+  },
+  "sort": {
+   "date": -1,
+   "_id": -1
+  },
+  "hint": "scartato_user_id_type_date_id",
+  "limit": 20,
+  "$db": "opencaching"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

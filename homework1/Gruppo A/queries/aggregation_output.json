@@ -1,0 +1,1506 @@
+{
+ "script": "aggregation.js v1.2",
+ "eseguito_il": {
+  "$date": "2026-11-21T16:12:58.099Z"
+ },
+ "server": "9.0.4",
+ "database": "opencaching",
+ "A1": {
+  "titolo": "Log per anno e nodo, nell'ora locale del nodo",
+  "pipeline": [
+   {
+    "$match": {
+     "quality_flags": {
+      "$nin": [
+       "date_before_2000",
+       "date_after_dump",
+       "date_without_offset"
+      ]
+     }
+    }
+   },
+   {
+    "$project": {
+     "_id": 0,
+     "node": 1,
+     "anno": {
+      "$year": {
+       "date": "$date",
+       "timezone": {
+        "$switch": {
+         "branches": [
+          {
+           "case": {
+            "$eq": [
+             "$node",
+             "PL"
+            ]
+           },
+           "then": "Europe/Warsaw"
+          },
+          {
+           "case": {
+            "$eq": [
+             "$node",
+             "DE"
+            ]
+           },
+           "then": "Europe/Berlin"
+          },
+          {
+           "case": {
+            "$eq": [
+             "$node",
+             "RO"
+            ]
+           },
+           "then": "Europe/Bucharest"
+          },
+          {
+           "case": {
+            "$eq": [
+             "$node",
+             "US"
+            ]
+           },
+           "then": "America/Chicago"
+          }
+         ],
+         "default": "UTC"
+        }
+       }
+      }
+     }
+    }
+   },
+   {
+    "$group": {
+     "_id": {
+      "anno": "$anno",
+      "node": "$node"
+     },
+     "log": {
+      "$sum": 1
+     }
+    }
+   },
+   {
+    "$sort": {
+     "_id.anno": 1,
+     "_id.node": 1
+    }
+   }
+  ],
+  "millisecondi": 22950,
+  "risultati": [
+   {
+    "_id": {
+     "anno": 2000,
+     "node": "DE"
+    },
+    "log": 9
+   },
+   {
+    "_id": {
+     "anno": 2000,
+     "node": "PL"
+    },
+    "log": 2
+   },
+   {
+    "_id": {
+     "anno": 2001,
+     "node": "DE"
+    },
+    "log": 13
+   },
+   {
+    "_id": {
+     "anno": 2001,
+     "node": "PL"
+    },
+    "log": 1
+   },
+   {
+    "_id": {
+     "anno": 2001,
+     "node": "US"
+    },
+    "log": 1
+   },
+   {
+    "_id": {
+     "anno": 2002,
+     "node": "DE"
+    },
+    "log": 202
+   },
+   {
+    "_id": {
+     "anno": 2002,
+     "node": "PL"
+    },
+    "log": 9
+   },
+   {
+    "_id": {
+     "anno": 2002,
+     "node": "US"
+    },
+    "log": 1
+   },
+   {
+    "_id": {
+     "anno": 2003,
+     "node": "DE"
+    },
+    "log": 1470
+   },
+   {
+    "_id": {
+     "anno": 2004,
+     "node": "DE"
+    },
+    "log": 4532
+   },
+   {
+    "_id": {
+     "anno": 2004,
+     "node": "PL"
+    },
+    "log": 2
+   },
+   {
+    "_id": {
+     "anno": 2005,
+     "node": "DE"
+    },
+    "log": 21432
+   },
+   {
+    "_id": {
+     "anno": 2005,
+     "node": "PL"
+    },
+    "log": 12
+   },
+   {
+    "_id": {
+     "anno": 2006,
+     "node": "DE"
+    },
+    "log": 54971
+   },
+   {
+    "_id": {
+     "anno": 2006,
+     "node": "PL"
+    },
+    "log": 652
+   },
+   {
+    "_id": {
+     "anno": 2006,
+     "node": "US"
+    },
+    "log": 1
+   },
+   {
+    "_id": {
+     "anno": 2007,
+     "node": "DE"
+    },
+    "log": 98744
+   },
+   {
+    "_id": {
+     "anno": 2007,
+     "node": "PL"
+    },
+    "log": 11649
+   },
+   {
+    "_id": {
+     "anno": 2007,
+     "node": "US"
+    },
+    "log": 1
+   },
+   {
+    "_id": {
+     "anno": 2008,
+     "node": "DE"
+    },
+    "log": 138749
+   },
+   {
+    "_id": {
+     "anno": 2008,
+     "node": "PL"
+    },
+    "log": 44319
+   },
+   {
+    "_id": {
+     "anno": 2008,
+     "node": "US"
+    },
+    "log": 5
+   },
+   {
+    "_id": {
+     "anno": 2009,
+     "node": "DE"
+    },
+    "log": 140564
+   },
+   {
+    "_id": {
+     "anno": 2009,
+     "node": "PL"
+    },
+    "log": 88313
+   },
+   {
+    "_id": {
+     "anno": 2009,
+     "node": "US"
+    },
+    "log": 13
+   },
+   {
+    "_id": {
+     "anno": 2010,
+     "node": "DE"
+    },
+    "log": 102227
+   },
+   {
+    "_id": {
+     "anno": 2010,
+     "node": "PL"
+    },
+    "log": 115852
+   },
+   {
+    "_id": {
+     "anno": 2010,
+     "node": "US"
+    },
+    "log": 639
+   },
+   {
+    "_id": {
+     "anno": 2011,
+     "node": "DE"
+    },
+    "log": 92402
+   },
+   {
+    "_id": {
+     "anno": 2011,
+     "node": "PL"
+    },
+    "log": 210698
+   },
+   {
+    "_id": {
+     "anno": 2011,
+     "node": "US"
+    },
+    "log": 1192
+   },
+   {
+    "_id": {
+     "anno": 2012,
+     "node": "DE"
+    },
+    "log": 74333
+   },
+   {
+    "_id": {
+     "anno": 2012,
+     "node": "PL"
+    },
+    "log": 269992
+   },
+   {
+    "_id": {
+     "anno": 2012,
+     "node": "US"
+    },
+    "log": 1655
+   },
+   {
+    "_id": {
+     "anno": 2013,
+     "node": "DE"
+    },
+    "log": 67279
+   },
+   {
+    "_id": {
+     "anno": 2013,
+     "node": "PL"
+    },
+    "log": 311489
+   },
+   {
+    "_id": {
+     "anno": 2013,
+     "node": "RO"
+    },
+    "log": 1
+   },
+   {
+    "_id": {
+     "anno": 2013,
+     "node": "US"
+    },
+    "log": 668
+   },
+   {
+    "_id": {
+     "anno": 2014,
+     "node": "DE"
+    },
+    "log": 68832
+   },
+   {
+    "_id": {
+     "anno": 2014,
+     "node": "PL"
+    },
+    "log": 424439
+   },
+   {
+    "_id": {
+     "anno": 2014,
+     "node": "RO"
+    },
+    "log": 184
+   },
+   {
+    "_id": {
+     "anno": 2014,
+     "node": "US"
+    },
+    "log": 1050
+   },
+   {
+    "_id": {
+     "anno": 2015,
+     "node": "DE"
+    },
+    "log": 59787
+   },
+   {
+    "_id": {
+     "anno": 2015,
+     "node": "PL"
+    },
+    "log": 433987
+   },
+   {
+    "_id": {
+     "anno": 2015,
+     "node": "RO"
+    },
+    "log": 171
+   },
+   {
+    "_id": {
+     "anno": 2015,
+     "node": "US"
+    },
+    "log": 1257
+   },
+   {
+    "_id": {
+     "anno": 2016,
+     "node": "DE"
+    },
+    "log": 57072
+   },
+   {
+    "_id": {
+     "anno": 2016,
+     "node": "PL"
+    },
+    "log": 368888
+   },
+   {
+    "_id": {
+     "anno": 2016,
+     "node": "RO"
+    },
+    "log": 270
+   },
+   {
+    "_id": {
+     "anno": 2016,
+     "node": "US"
+    },
+    "log": 822
+   },
+   {
+    "_id": {
+     "anno": 2017,
+     "node": "DE"
+    },
+    "log": 45119
+   },
+   {
+    "_id": {
+     "anno": 2017,
+     "node": "PL"
+    },
+    "log": 283416
+   },
+   {
+    "_id": {
+     "anno": 2017,
+     "node": "RO"
+    },
+    "log": 173
+   },
+   {
+    "_id": {
+     "anno": 2017,
+     "node": "US"
+    },
+    "log": 534
+   },
+   {
+    "_id": {
+     "anno": 2018,
+     "node": "DE"
+    },
+    "log": 42903
+   },
+   {
+    "_id": {
+     "anno": 2018,
+     "node": "PL"
+    },
+    "log": 295787
+   },
+   {
+    "_id": {
+     "anno": 2018,
+     "node": "RO"
+    },
+    "log": 114
+   },
+   {
+    "_id": {
+     "anno": 2018,
+     "node": "US"
+    },
+    "log": 355
+   },
+   {
+    "_id": {
+     "anno": 2019,
+     "node": "DE"
+    },
+    "log": 37725
+   },
+   {
+    "_id": {
+     "anno": 2019,
+     "node": "PL"
+    },
+    "log": 289517
+   },
+   {
+    "_id": {
+     "anno": 2019,
+     "node": "RO"
+    },
+    "log": 98
+   },
+   {
+    "_id": {
+     "anno": 2019,
+     "node": "US"
+    },
+    "log": 276
+   },
+   {
+    "_id": {
+     "anno": 2020,
+     "node": "DE"
+    },
+    "log": 51318
+   },
+   {
+    "_id": {
+     "anno": 2020,
+     "node": "PL"
+    },
+    "log": 289810
+   },
+   {
+    "_id": {
+     "anno": 2020,
+     "node": "RO"
+    },
+    "log": 175
+   },
+   {
+    "_id": {
+     "anno": 2020,
+     "node": "US"
+    },
+    "log": 374
+   },
+   {
+    "_id": {
+     "anno": 2021,
+     "node": "DE"
+    },
+    "log": 45452
+   },
+   {
+    "_id": {
+     "anno": 2021,
+     "node": "PL"
+    },
+    "log": 279694
+   },
+   {
+    "_id": {
+     "anno": 2021,
+     "node": "RO"
+    },
+    "log": 117
+   },
+   {
+    "_id": {
+     "anno": 2021,
+     "node": "US"
+    },
+    "log": 323
+   },
+   {
+    "_id": {
+     "anno": 2022,
+     "node": "DE"
+    },
+    "log": 35548
+   },
+   {
+    "_id": {
+     "anno": 2022,
+     "node": "PL"
+    },
+    "log": 273093
+   },
+   {
+    "_id": {
+     "anno": 2022,
+     "node": "RO"
+    },
+    "log": 201
+   },
+   {
+    "_id": {
+     "anno": 2022,
+     "node": "US"
+    },
+    "log": 156
+   },
+   {
+    "_id": {
+     "anno": 2023,
+     "node": "DE"
+    },
+    "log": 30336
+   },
+   {
+    "_id": {
+     "anno": 2023,
+     "node": "PL"
+    },
+    "log": 283843
+   },
+   {
+    "_id": {
+     "anno": 2023,
+     "node": "RO"
+    },
+    "log": 220
+   },
+   {
+    "_id": {
+     "anno": 2023,
+     "node": "US"
+    },
+    "log": 169
+   },
+   {
+    "_id": {
+     "anno": 2024,
+     "node": "DE"
+    },
+    "log": 25951
+   },
+   {
+    "_id": {
+     "anno": 2024,
+     "node": "PL"
+    },
+    "log": 272806
+   },
+   {
+    "_id": {
+     "anno": 2024,
+     "node": "RO"
+    },
+    "log": 141
+   },
+   {
+    "_id": {
+     "anno": 2024,
+     "node": "US"
+    },
+    "log": 147
+   },
+   {
+    "_id": {
+     "anno": 2025,
+     "node": "DE"
+    },
+    "log": 23725
+   },
+   {
+    "_id": {
+     "anno": 2025,
+     "node": "PL"
+    },
+    "log": 305528
+   },
+   {
+    "_id": {
+     "anno": 2025,
+     "node": "RO"
+    },
+    "log": 159
+   },
+   {
+    "_id": {
+     "anno": 2025,
+     "node": "US"
+    },
+    "log": 183
+   },
+   {
+    "_id": {
+     "anno": 2026,
+     "node": "DE"
+    },
+    "log": 17989
+   },
+   {
+    "_id": {
+     "anno": 2026,
+     "node": "PL"
+    },
+    "log": 199219
+   },
+   {
+    "_id": {
+     "anno": 2026,
+     "node": "RO"
+    },
+    "log": 120
+   },
+   {
+    "_id": {
+     "anno": 2026,
+     "node": "US"
+    },
+    "log": 140
+   }
+  ],
+  "per_anno": [
+   {
+    "anno": 1999,
+    "ora_locale": 0,
+    "utc": 2,
+    "file_puliti": 0
+   },
+   {
+    "anno": 2000,
+    "ora_locale": 11,
+    "utc": 10,
+    "file_puliti": 11
+   },
+   {
+    "anno": 2001,
+    "ora_locale": 15,
+    "utc": 14,
+    "file_puliti": 15
+   },
+   {
+    "anno": 2002,
+    "ora_locale": 212,
+    "utc": 212,
+    "file_puliti": 212
+   },
+   {
+    "anno": 2003,
+    "ora_locale": 1470,
+    "utc": 1476,
+    "file_puliti": 1470
+   },
+   {
+    "anno": 2004,
+    "ora_locale": 4534,
+    "utc": 4561,
+    "file_puliti": 4534
+   },
+   {
+    "anno": 2005,
+    "ora_locale": 21444,
+    "utc": 21532,
+    "file_puliti": 21444
+   },
+   {
+    "anno": 2006,
+    "ora_locale": 55624,
+    "utc": 55666,
+    "file_puliti": 55624
+   },
+   {
+    "anno": 2007,
+    "ora_locale": 110394,
+    "utc": 110739,
+    "file_puliti": 110394
+   },
+   {
+    "anno": 2008,
+    "ora_locale": 183073,
+    "utc": 183212,
+    "file_puliti": 183073
+   },
+   {
+    "anno": 2009,
+    "ora_locale": 228890,
+    "utc": 228662,
+    "file_puliti": 228890
+   },
+   {
+    "anno": 2010,
+    "ora_locale": 218718,
+    "utc": 218459,
+    "file_puliti": 218718
+   },
+   {
+    "anno": 2011,
+    "ora_locale": 304292,
+    "utc": 304401,
+    "file_puliti": 304292
+   },
+   {
+    "anno": 2012,
+    "ora_locale": 345980,
+    "utc": 345926,
+    "file_puliti": 345980
+   },
+   {
+    "anno": 2013,
+    "ora_locale": 379437,
+    "utc": 379426,
+    "file_puliti": 379437
+   },
+   {
+    "anno": 2014,
+    "ora_locale": 494505,
+    "utc": 494452,
+    "file_puliti": 494505
+   },
+   {
+    "anno": 2015,
+    "ora_locale": 495202,
+    "utc": 495222,
+    "file_puliti": 495202
+   },
+   {
+    "anno": 2016,
+    "ora_locale": 427052,
+    "utc": 426980,
+    "file_puliti": 427052
+   },
+   {
+    "anno": 2017,
+    "ora_locale": 329242,
+    "utc": 329250,
+    "file_puliti": 329242
+   },
+   {
+    "anno": 2018,
+    "ora_locale": 339159,
+    "utc": 339133,
+    "file_puliti": 339159
+   },
+   {
+    "anno": 2019,
+    "ora_locale": 327616,
+    "utc": 327627,
+    "file_puliti": 327616
+   },
+   {
+    "anno": 2020,
+    "ora_locale": 341677,
+    "utc": 341649,
+    "file_puliti": 341677
+   },
+   {
+    "anno": 2021,
+    "ora_locale": 325586,
+    "utc": 325610,
+    "file_puliti": 325586
+   },
+   {
+    "anno": 2022,
+    "ora_locale": 308998,
+    "utc": 308953,
+    "file_puliti": 308998
+   },
+   {
+    "anno": 2023,
+    "ora_locale": 314568,
+    "utc": 314566,
+    "file_puliti": 314568
+   },
+   {
+    "anno": 2024,
+    "ora_locale": 299045,
+    "utc": 299026,
+    "file_puliti": 299045
+   },
+   {
+    "anno": 2025,
+    "ora_locale": 329595,
+    "utc": 329603,
+    "file_puliti": 329595
+   },
+   {
+    "anno": 2026,
+    "ora_locale": 217468,
+    "utc": 217438,
+    "file_puliti": 217468
+   }
+  ],
+  "log_che_cambiano_anno_in_utc": 829,
+  "uguale_ai_conteggi_sui_file": true
+ },
+ "A2": {
+  "titolo": "Paesi con piu' ritrovamenti nel 2025 (UTC)",
+  "pipeline": [
+   {
+    "$match": {
+     "type": "Found it",
+     "date": {
+      "$gte": {
+       "$date": "2025-01-01T00:00:00Z"
+      },
+      "$lt": {
+       "$date": "2026-01-01T00:00:00Z"
+      }
+     }
+    }
+   },
+   {
+    "$group": {
+     "_id": "$cache_code",
+     "trovate": {
+      "$sum": 1
+     }
+    }
+   },
+   {
+    "$lookup": {
+     "from": "caches",
+     "localField": "_id",
+     "foreignField": "_id",
+     "as": "cache",
+     "pipeline": [
+      {
+       "$project": {
+        "_id": 0,
+        "country": 1
+       }
+      }
+     ]
+    }
+   },
+   {
+    "$unwind": "$cache"
+   },
+   {
+    "$group": {
+     "_id": "$cache.country",
+     "trovate": {
+      "$sum": "$trovate"
+     },
+     "cache_trovate": {
+      "$sum": 1
+     }
+    }
+   },
+   {
+    "$sort": {
+     "trovate": -1,
+     "_id": 1
+    }
+   },
+   {
+    "$limit": 10
+   }
+  ],
+  "millisecondi_mediana": 10234,
+  "millisecondi_esecuzioni": [
+   19248,
+   10234,
+   10080
+  ],
+  "risultati": [
+   {
+    "_id": "PL",
+    "trovate": 277543,
+    "cache_trovate": 42502
+   },
+   {
+    "_id": "DE",
+    "trovate": 16689,
+    "cache_trovate": 7182
+   },
+   {
+    "_id": "CZ",
+    "trovate": 1260,
+    "cache_trovate": 227
+   },
+   {
+    "_id": "AT",
+    "trovate": 428,
+    "cache_trovate": 281
+   },
+   {
+    "_id": "ES",
+    "trovate": 419,
+    "cache_trovate": 184
+   },
+   {
+    "_id": "SK",
+    "trovate": 417,
+    "cache_trovate": 120
+   },
+   {
+    "_id": "CH",
+    "trovate": 375,
+    "cache_trovate": 142
+   },
+   {
+    "_id": "HR",
+    "trovate": 293,
+    "cache_trovate": 152
+   },
+   {
+    "_id": "IT",
+    "trovate": 288,
+    "cache_trovate": 152
+   },
+   {
+    "_id": "DK",
+    "trovate": 205,
+    "cache_trovate": 72
+   }
+  ],
+  "variante_lookup_prima_del_group": {
+   "pipeline": [
+    {
+     "$match": {
+      "type": "Found it",
+      "date": {
+       "$gte": {
+        "$date": "2025-01-01T00:00:00Z"
+       },
+       "$lt": {
+        "$date": "2026-01-01T00:00:00Z"
+       }
+      }
+     }
+    },
+    {
+     "$lookup": {
+      "from": "caches",
+      "localField": "cache_code",
+      "foreignField": "_id",
+      "as": "cache",
+      "pipeline": [
+       {
+        "$project": {
+         "_id": 0,
+         "country": 1
+        }
+       }
+      ]
+     }
+    },
+    {
+     "$unwind": "$cache"
+    },
+    {
+     "$group": {
+      "_id": {
+       "paese": "$cache.country",
+       "cache": "$cache_code"
+      },
+      "trovate": {
+       "$sum": 1
+      }
+     }
+    },
+    {
+     "$group": {
+      "_id": "$_id.paese",
+      "trovate": {
+       "$sum": "$trovate"
+      },
+      "cache_trovate": {
+       "$sum": 1
+      }
+     }
+    },
+    {
+     "$sort": {
+      "trovate": -1,
+      "_id": 1
+     }
+    },
+    {
+     "$limit": 10
+    }
+   ],
+   "millisecondi_mediana": 40167,
+   "millisecondi_esecuzioni": [
+    43316,
+    40167,
+    38971
+   ],
+   "stesso_risultato": true
+  },
+  "lookup_eseguiti": {
+   "ordine_scelto": 51737,
+   "variante": 299360
+  }
+ },
+ "A3": {
+  "titolo": "Cache disponibili con gli ultimi 3 log 'Didn't find it'",
+  "pipeline": [
+   {
+    "$match": {
+     "status": "Available",
+     "recent_logs.0.type": "Didn't find it"
+    }
+   },
+   {
+    "$unwind": {
+     "path": "$recent_logs",
+     "includeArrayIndex": "posizione"
+    }
+   },
+   {
+    "$match": {
+     "posizione": {
+      "$lt": 3
+     }
+    }
+   },
+   {
+    "$group": {
+     "_id": "$_id",
+     "paese": {
+      "$first": "$country"
+     },
+     "nome": {
+      "$first": "$name"
+     },
+     "dnf": {
+      "$sum": {
+       "$cond": [
+        {
+         "$eq": [
+          "$recent_logs.type",
+          "Didn't find it"
+         ]
+        },
+        1,
+        0
+       ]
+      }
+     },
+     "ultimo_log": {
+      "$max": "$recent_logs.date"
+     }
+    }
+   },
+   {
+    "$match": {
+     "dnf": 3
+    }
+   },
+   {
+    "$sort": {
+     "ultimo_log": -1,
+     "_id": 1
+    }
+   }
+  ],
+  "millisecondi_mediana": 1275,
+  "millisecondi_esecuzioni": [
+   5560,
+   1275,
+   1042
+  ],
+  "cache": 181,
+  "per_paese": {
+   "PL": 166,
+   "CZ": 1,
+   "DE": 7,
+   "ES": 2,
+   "IT": 1,
+   "MT": 1,
+   "AT": 2,
+   "US": 1
+  },
+  "prime_20": [
+   {
+    "_id": "OP98E3",
+    "paese": "PL",
+    "nome": "Co powie ryba?",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-26T13:18:00Z"
+    }
+   },
+   {
+    "_id": "OP90PQ",
+    "paese": "PL",
+    "nome": "Doły Opacie - kamieniołom",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-25T14:33:00Z"
+    }
+   },
+   {
+    "_id": "OPA4ZY",
+    "paese": "PL",
+    "nome": "#03 - WROCimki2",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-24T14:45:00Z"
+    }
+   },
+   {
+    "_id": "OP7265",
+    "paese": "PL",
+    "nome": "Konkatedra Matki Bożej Królowej Polski w Stalowej Woli",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-23T17:25:01Z"
+    }
+   },
+   {
+    "_id": "OP9U5Y",
+    "paese": "PL",
+    "nome": "Góra Uszeście - Legenda o zapadniętej cerkwi",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-23T09:46:00Z"
+    }
+   },
+   {
+    "_id": "OP9D77",
+    "paese": "PL",
+    "nome": "Al. Wojska Polskiego - \"Tor kolarski\"",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-21T11:31:52Z"
+    }
+   },
+   {
+    "_id": "OP9S5L",
+    "paese": "PL",
+    "nome": "[SZ](M-656) Za Kazik",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-21T11:02:09Z"
+    }
+   },
+   {
+    "_id": "OP9R9F",
+    "paese": "PL",
+    "nome": "#23 BEBOK SZWAJKA",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-21T11:01:51Z"
+    }
+   },
+   {
+    "_id": "OP8QUA",
+    "paese": "PL",
+    "nome": "MM - \"Życie jest stanem umysłu\" [A]",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-18T15:27:46Z"
+    }
+   },
+   {
+    "_id": "OP8REU",
+    "paese": "PL",
+    "nome": "Województwo Nowosądeckie (49 województw)",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-18T13:01:06Z"
+    }
+   },
+   {
+    "_id": "OPA149",
+    "paese": "PL",
+    "nome": "[SK - M] Czerwony Mostek",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-18T11:00:00Z"
+    }
+   },
+   {
+    "_id": "OPA0BY",
+    "paese": "PL",
+    "nome": "Konspirek",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-18T09:27:20Z"
+    }
+   },
+   {
+    "_id": "OP9QMQ",
+    "paese": "PL",
+    "nome": "Tarnów Bazylika Katedralna",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-17T15:20:44Z"
+    }
+   },
+   {
+    "_id": "OP8E7F",
+    "paese": "PL",
+    "nome": "Чернобыль (Czarnobyl)",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-17T13:39:04Z"
+    }
+   },
+   {
+    "_id": "OP7963",
+    "paese": "PL",
+    "nome": "Kamień Dubaniewicza",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-17T13:28:57Z"
+    }
+   },
+   {
+    "_id": "OP99Z6",
+    "paese": "PL",
+    "nome": "Gród rycerski",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-16T15:13:18Z"
+    }
+   },
+   {
+    "_id": "OP9DRW",
+    "paese": "PL",
+    "nome": "Skwer Marszałka Ferdynanda Focha",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-16T13:46:00Z"
+    }
+   },
+   {
+    "_id": "OP99YK",
+    "paese": "PL",
+    "nome": "Fosa",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-16T12:29:27Z"
+    }
+   },
+   {
+    "_id": "OP9SQQ",
+    "paese": "PL",
+    "nome": "[SZ](M-686) Robię To Lightowo",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-15T12:59:00Z"
+    }
+   },
+   {
+    "_id": "OP80LW",
+    "paese": "PL",
+    "nome": "#5(SK) KATOWICKI SPODEK",
+    "dnf": 3,
+    "ultimo_log": {
+     "$date": "2026-10-15T12:06:00Z"
+    }
+   }
+  ],
+  "variante_unwind_prima_del_match": {
+   "pipeline": [
+    {
+     "$unwind": {
+      "path": "$recent_logs",
+      "includeArrayIndex": "posizione"
+     }
+    },
+    {
+     "$match": {
+      "status": "Available",
+      "posizione": {
+       "$lt": 3
+      }
+     }
+    },
+    {
+     "$group": {
+      "_id": "$_id",
+      "paese": {
+       "$first": "$country"
+      },
+      "nome": {
+       "$first": "$name"
+      },
+      "dnf": {
+       "$sum": {
+        "$cond": [
+         {
+          "$eq": [
+           "$recent_logs.type",
+           "Didn't find it"
+          ]
+         },
+         1,
+         0
+        ]
+       }
+      },
+      "ultimo_log": {
+       "$max": "$recent_logs.date"
+      }
+     }
+    },
+    {
+     "$match": {
+      "dnf": 3
+     }
+    },
+    {
+     "$sort": {
+      "ultimo_log": -1,
+      "_id": 1
+     }
+    }
+   ],
+   "millisecondi_mediana": 2641,
+   "millisecondi_esecuzioni": [
+    2667,
+    2641,
+    2024
+   ],
+   "stesso_risultato": true
+  },
+  "documenti_dopo_il_primo_match": 6365,
+  "elementi_srotolati": {
+   "ordine_scelto": 105564,
+   "variante": 1411969
+  },
+  "explain_variante": [
+   {
+    "$cursor": {
+     "parsedQuery": {
+      "status": {
+       "$eq": "Available"
+      }
+     }
+    }
+   },
+   {
+    "$unwind": {
+     "path": "$recent_logs",
+     "includeArrayIndex": "posizione"
+    }
+   },
+   {
+    "$match": {
+     "posizione": {
+      "$lt": 3
+     }
+    }
+   },
+   {
+    "$group": {
+     "_id": "$_id",
+     "paese": {
+      "$first": "$country"
+     },
+     "nome": {
+      "$first": "$name"
+     },
+     "dnf": {
+      "$sum": {
+       "$cond": [
+        {
+         "$eq": [
+          "$recent_logs.type",
+          {
+           "$const": "Didn't find it"
+          }
+         ]
+        },
+        {
+         "$const": 1
+        },
+        {
+         "$const": 0
+        }
+       ]
+      }
+     },
+     "ultimo_log": {
+      "$max": "$recent_logs.date"
+     },
+     "$willBeMerged": false
+    }
+   },
+   {
+    "$match": {
+     "dnf": {
+      "$eq": 3
+     }
+    }
+   },
+   {
+    "$sort": {
+     "sortKey": {
+      "ultimo_log": -1,
+      "_id": 1
+     }
+    }
+   }
+  ]
+ }
+}

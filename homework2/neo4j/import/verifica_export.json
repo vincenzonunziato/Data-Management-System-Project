@@ -1,0 +1,2368 @@
+{
+ "collezioni": {
+  "users": {
+   "file": "group_A/opencaching.users.json",
+   "byte": 34323924,
+   "documenti": 143130,
+   "attesi_homework_1": 143130,
+   "uguali": true,
+   "secondi_di_lettura": 2.9,
+   "chiavi_distinte": 143130,
+   "riferimenti": {},
+   "controlli": {},
+   "campi": {
+    "_id": {
+     "tipi": {
+      "string": 143130
+     },
+     "presente_in": 143130,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    },
+    "caches_owned": {
+     "tipi": {
+      "int": 143130
+     },
+     "presente_in": 143130,
+     "assente_in": 0,
+     "min": 0,
+     "max": 5757
+    },
+    "first_log": {
+     "tipi": {
+      "date": 138615
+     },
+     "presente_in": 138615,
+     "assente_in": 4515,
+     "min": "1999-12-31T23:00:00.000Z",
+     "max": "2026-10-28T18:09:05.000Z"
+    },
+    "founds": {
+     "tipi": {
+      "int": 143130
+     },
+     "presente_in": 143130,
+     "assente_in": 0,
+     "min": 0,
+     "max": 40415
+    },
+    "last_log": {
+     "tipi": {
+      "date": 138615
+     },
+     "presente_in": 138615,
+     "assente_in": 4515,
+     "min": "2002-11-27T20:50:00.000Z",
+     "max": "2026-10-31T15:05:00.000Z"
+    },
+    "logs_total": {
+     "tipi": {
+      "int": 143130
+     },
+     "presente_in": 143130,
+     "assente_in": 0,
+     "min": 0,
+     "max": 41589
+    },
+    "node": {
+     "tipi": {
+      "string": 143130
+     },
+     "presente_in": 143130,
+     "assente_in": 0,
+     "valori": {
+      "DE": 87068,
+      "PL": 54672,
+      "US": 1328,
+      "RO": 62
+     }
+    }
+   }
+  },
+  "caches": {
+   "file": "group_A/opencaching.caches.json",
+   "byte": 894815145,
+   "documenti": 199096,
+   "attesi_homework_1": 199096,
+   "uguali": true,
+   "secondi_di_lettura": 60.5,
+   "chiavi_distinte": 199096,
+   "riferimenti": {
+    "owner_id -> users": {
+     "riferimenti": 199096,
+     "valori_distinti": 24573,
+     "senza_documento": 0,
+     "valori_senza_documento": 0,
+     "esempi_senza_documento": [],
+     "grado": {
+      "nodi": 24573,
+      "totale": 199096,
+      "p50": 2,
+      "p90": 13,
+      "p99": 111,
+      "p999": 432,
+      "max": 5757,
+      "primi_5": [
+       [
+        "a85b3c3ee878ef9127fdaad1ea729211",
+        5757
+       ],
+       [
+        "bfb45c59f9c8c4c63728660109b61458",
+        1614
+       ],
+       [
+        "f77fe27aeabfe9d9878e48b6fee5e5b4",
+        1040
+       ],
+       [
+        "dcdaa6b937818ecebf6cc5fc132af399",
+        987
+       ],
+       [
+        "a3b6c90ecdf78a25b5fed7f83b6ab488",
+        900
+       ]
+      ]
+     }
+    },
+    "geokrety[].gk_id -> geokrety": {
+     "riferimenti": 20664,
+     "valori_distinti": 20664,
+     "senza_documento": 1,
+     "valori_senza_documento": 1,
+     "esempi_senza_documento": [
+      "5295"
+     ],
+     "grado": {
+      "nodi": 20664,
+      "totale": 20664,
+      "p50": 1,
+      "p90": 1,
+      "p99": 1,
+      "p999": 1,
+      "max": 1,
+      "primi_5": [
+       [
+        42468,
+        1
+       ],
+       [
+        24206,
+        1
+       ],
+       [
+        24213,
+        1
+       ],
+       [
+        24215,
+        1
+       ],
+       [
+        60495,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "controlli": {
+    "IN_CACHE per cache": {
+     "nodi": 10244,
+     "totale": 20664,
+     "p50": 1,
+     "p90": 3,
+     "p99": 14,
+     "p999": 60,
+     "max": 377,
+     "primi_5": [
+      [
+       "OP9RXY",
+       377
+      ],
+      [
+       "OP149E",
+       239
+      ],
+      [
+       "OP91CQ",
+       153
+      ],
+      [
+       "OP9GMU",
+       122
+      ],
+      [
+       "OP9KS2",
+       112
+      ]
+     ]
+    },
+    "status": {
+     "Archived": 103705,
+     "Available": 94549,
+     "Temporarily unavailable": 842
+    }
+   },
+   "campi": {
+    "_id": {
+     "tipi": {
+      "string": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    },
+    "alt_waypoints": {
+     "tipi": {
+      "array": 12334
+     },
+     "presente_in": 12334,
+     "assente_in": 186762
+    },
+    "alt_waypoints[]": {
+     "tipi": {
+      "object": 24291
+     }
+    },
+    "alt_waypoints[].location": {
+     "tipi": {
+      "object": 23513
+     },
+     "presente_in": 23513,
+     "assente_in": null
+    },
+    "alt_waypoints[].location.coordinates": {
+     "tipi": {
+      "array": 23513
+     },
+     "presente_in": 23513,
+     "assente_in": null
+    },
+    "alt_waypoints[].location.coordinates[]": {
+     "tipi": {
+      "double": 46943,
+      "int": 83
+     },
+     "min": -157.857333,
+     "max": 150.31105
+    },
+    "alt_waypoints[].location.type": {
+     "tipi": {
+      "string": 23513
+     },
+     "presente_in": 23513,
+     "assente_in": null,
+     "valori": {
+      "Point": 23513
+     }
+    },
+    "alt_waypoints[].type": {
+     "tipi": {
+      "string": 24291
+     },
+     "presente_in": 24291,
+     "assente_in": null,
+     "valori": {
+      "parking": 8415,
+      "stage": 6126,
+      "poi": 4548,
+      "virtual-stage": 1316,
+      "physical-stage": 1302,
+      "final": 1018,
+      "path": 977,
+      "trailhead": 589
+     }
+    },
+    "attributes": {
+     "tipi": {
+      "array": 164707
+     },
+     "presente_in": 164707,
+     "assente_in": 34389
+    },
+    "attributes[]": {
+     "tipi": {
+      "string": 739180
+     },
+     "valori": "più di 40 valori distinti"
+    },
+    "country": {
+     "tipi": {
+      "string": 198785
+     },
+     "presente_in": 198785,
+     "assente_in": 311,
+     "valori": "più di 40 valori distinti"
+    },
+    "country_raw": {
+     "tipi": {
+      "string": 198794
+     },
+     "presente_in": 198794,
+     "assente_in": 302,
+     "valori": "più di 40 valori distinti"
+    },
+    "date_created": {
+     "tipi": {
+      "date": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": "2005-08-13T22:00:00.000Z",
+     "max": "2026-10-27T22:10:04.000Z"
+    },
+    "date_hidden": {
+     "tipi": {
+      "date": 199070,
+      "date (non ISO)": 26
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": "1988-12-23T23:00:00.000Z",
+     "max": "2048-11-01T23:00:00.000Z"
+    },
+    "description_length": {
+     "tipi": {
+      "int": 195877
+     },
+     "presente_in": 195877,
+     "assente_in": 3219,
+     "min": 167,
+     "max": 2762139
+    },
+    "difficulty": {
+     "tipi": {
+      "int": 120570,
+      "double": 78526
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": 1,
+     "max": 5
+    },
+    "founds": {
+     "tipi": {
+      "int": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": 0,
+     "max": 1108
+    },
+    "gc_code": {
+     "tipi": {
+      "string": 58787
+     },
+     "presente_in": 58787,
+     "assente_in": 140309,
+     "valori": "più di 40 valori distinti"
+    },
+    "geokrety": {
+     "tipi": {
+      "array": 10244
+     },
+     "presente_in": 10244,
+     "assente_in": 188852
+    },
+    "geokrety[]": {
+     "tipi": {
+      "object": 20664
+     }
+    },
+    "geokrety[].gk_code": {
+     "tipi": {
+      "string": 20664
+     },
+     "presente_in": 20664,
+     "assente_in": null,
+     "valori": "più di 40 valori distinti"
+    },
+    "geokrety[].gk_id": {
+     "tipi": {
+      "int": 20664
+     },
+     "presente_in": 20664,
+     "assente_in": null,
+     "min": 4,
+     "max": 110602
+    },
+    "images_count": {
+     "tipi": {
+      "int": 97403
+     },
+     "presente_in": 97403,
+     "assente_in": 101693,
+     "min": 1,
+     "max": 92
+    },
+    "languages": {
+     "tipi": {
+      "array": 195877
+     },
+     "presente_in": 195877,
+     "assente_in": 3219
+    },
+    "languages[]": {
+     "tipi": {
+      "string": 203291
+     },
+     "valori": {
+      "pl": 106354,
+      "de": 81976,
+      "en": 11575,
+      "ro": 686,
+      "es": 631,
+      "fr": 565,
+      "da": 422,
+      "it": 272,
+      "nl": 212,
+      "bg": 103,
+      "pt": 94,
+      "tr": 79,
+      "cs": 69,
+      "lb": 39,
+      "dk": 31,
+      "hr": 30,
+      "zh": 24,
+      "hu": 23,
+      "no": 21,
+      "sv": 18,
+      "ru": 12,
+      "el": 9,
+      "eu": 8,
+      "sk": 8,
+      "ja": 7,
+      "sl": 6,
+      "ca": 6,
+      "eo": 5,
+      "fi": 2,
+      "lv": 2,
+      "lt": 1,
+      "et": 1
+     }
+    },
+    "last_found": {
+     "tipi": {
+      "date": 184481
+     },
+     "presente_in": 184481,
+     "assente_in": 14615,
+     "min": "1999-12-31T23:00:00.000Z",
+     "max": "2026-10-31T21:21:00.000Z"
+    },
+    "last_modified": {
+     "tipi": {
+      "date": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": "2005-08-21T10:31:44.000Z",
+     "max": "2026-10-31T20:37:23.000Z"
+    },
+    "location": {
+     "tipi": {
+      "object": 198986
+     },
+     "presente_in": 198986,
+     "assente_in": 110
+    },
+    "location.coordinates": {
+     "tipi": {
+      "array": 198986
+     },
+     "presente_in": 198986,
+     "assente_in": null
+    },
+    "location.coordinates[]": {
+     "tipi": {
+      "double": 396693,
+      "int": 1279
+     },
+     "min": -170,
+     "max": 178.179917
+    },
+    "location.type": {
+     "tipi": {
+      "string": 198986
+     },
+     "presente_in": 198986,
+     "assente_in": null,
+     "valori": {
+      "Point": 198986
+     }
+    },
+    "name": {
+     "tipi": {
+      "string": 198786
+     },
+     "presente_in": 198786,
+     "assente_in": 310,
+     "valori": "più di 40 valori distinti",
+     "stringhe_che_sembrano_date": 4
+    },
+    "needs_maintenance": {
+     "tipi": {
+      "bool": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "valori": {
+      "false": 197976,
+      "true": 1120
+     }
+    },
+    "node": {
+     "tipi": {
+      "string": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "valori": {
+      "PL": 107813,
+      "DE": 87430,
+      "US": 3131,
+      "RO": 722
+     }
+    },
+    "notfounds": {
+     "tipi": {
+      "int": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": 0,
+     "max": 43
+    },
+    "owner_id": {
+     "tipi": {
+      "string": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    },
+    "protection_areas": {
+     "tipi": {
+      "array": 29904
+     },
+     "presente_in": 29904,
+     "assente_in": 169192
+    },
+    "protection_areas[]": {
+     "tipi": {
+      "object": 44522
+     }
+    },
+    "protection_areas[].name": {
+     "tipi": {
+      "string": 44315
+     },
+     "presente_in": 44315,
+     "assente_in": null,
+     "valori": "più di 40 valori distinti"
+    },
+    "protection_areas[].type": {
+     "tipi": {
+      "string": 44522
+     },
+     "presente_in": 44522,
+     "assente_in": null,
+     "valori": {
+      "Landschaftsschutzgebiet": 15977,
+      "Naturpark": 10283,
+      "FFH-Gebiet": 5945,
+      "Vogelschutzgebiet": 3474,
+      "Natura 2000": 3396,
+      "Naturschutzgebiet": 2288,
+      "Park narodowy lub krajobrazowy": 1961,
+      "Biosphärenreservat": 942,
+      "Nationalpark": 256
+     }
+    },
+    "quality_flags": {
+     "tipi": {
+      "array": 790
+     },
+     "presente_in": 790,
+     "assente_in": 198306
+    },
+    "quality_flags[]": {
+     "tipi": {
+      "string": 808
+     },
+     "valori": {
+      "name_missing": 310,
+      "country_missing": 302,
+      "location_zero": 110,
+      "date_hidden_before_2000": 51,
+      "date_hidden_after_dump": 26,
+      "country_unmapped": 9
+     }
+    },
+    "rating": {
+     "tipi": {
+      "int": 98483
+     },
+     "presente_in": 98483,
+     "assente_in": 100613,
+     "min": 1,
+     "max": 5
+    },
+    "rating_votes": {
+     "tipi": {
+      "int": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": 0,
+     "max": 643
+    },
+    "recent_logs": {
+     "tipi": {
+      "array": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0
+    },
+    "recent_logs[]": {
+     "tipi": {
+      "object": 2763242
+     }
+    },
+    "recent_logs[].date": {
+     "tipi": {
+      "date": 2763242
+     },
+     "presente_in": 2763242,
+     "assente_in": null,
+     "min": "1994-07-02T22:00:00.000Z",
+     "max": "2026-10-31T15:05:00.000Z"
+    },
+    "recent_logs[].log_id": {
+     "tipi": {
+      "string": 2763242
+     },
+     "presente_in": 2763242,
+     "assente_in": null,
+     "valori": "più di 40 valori distinti"
+    },
+    "recent_logs[].recommended": {
+     "tipi": {
+      "bool": 2763242
+     },
+     "presente_in": 2763242,
+     "assente_in": null,
+     "valori": {
+      "false": 2651573,
+      "true": 111669
+     }
+    },
+    "recent_logs[].type": {
+     "tipi": {
+      "string": 2763242
+     },
+     "presente_in": 2763242,
+     "assente_in": null,
+     "valori": {
+      "Found it": 2281690,
+      "Didn't find it": 127331,
+      "Comment": 116785,
+      "Archived": 75636,
+      "Temporarily unavailable": 46171,
+      "Attended": 26872,
+      "Maintenance performed": 24029,
+      "Ready to search": 22670,
+      "Needs maintenance": 15680,
+      "OC Team comment": 13092,
+      "Will attend": 10053,
+      "Moved": 2713,
+      "Locked": 520
+     }
+    },
+    "recent_logs[].user_id": {
+     "tipi": {
+      "string": 2763242
+     },
+     "presente_in": 2763242,
+     "assente_in": null,
+     "valori": "più di 40 valori distinti"
+    },
+    "recommendations": {
+     "tipi": {
+      "int": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": 0,
+     "max": 211
+    },
+    "req_passwd": {
+     "tipi": {
+      "bool": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "valori": {
+      "false": 188454,
+      "true": 10642
+     }
+    },
+    "short_description": {
+     "tipi": {
+      "string": 115506
+     },
+     "presente_in": 115506,
+     "assente_in": 83590,
+     "valori": "più di 40 valori distinti"
+    },
+    "size": {
+     "tipi": {
+      "string": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "valori": {
+      "micro": 85229,
+      "small": 56727,
+      "regular": 32681,
+      "none": 17249,
+      "large": 3964,
+      "other": 1236,
+      "nano": 1147,
+      "xlarge": 863
+     }
+    },
+    "state": {
+     "tipi": {
+      "string": 192749
+     },
+     "presente_in": 192749,
+     "assente_in": 6347,
+     "valori": "più di 40 valori distinti"
+    },
+    "status": {
+     "tipi": {
+      "string": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "valori": {
+      "Archived": 103705,
+      "Available": 94549,
+      "Temporarily unavailable": 842
+     }
+    },
+    "terrain": {
+     "tipi": {
+      "int": 119133,
+      "double": 79963
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": 1,
+     "max": 5
+    },
+    "trip_distance": {
+     "tipi": {
+      "int": 18631,
+      "double": 21432,
+      "$numberLong": 1
+     },
+     "presente_in": 40064,
+     "assente_in": 159032,
+     "min": 0,
+     "max": 111111
+    },
+    "trip_time": {
+     "tipi": {
+      "double": 40217,
+      "int": 12986
+     },
+     "presente_in": 53203,
+     "assente_in": 145893,
+     "min": 0.01,
+     "max": 100000
+    },
+    "type": {
+     "tipi": {
+      "string": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "valori": {
+      "Traditional": 126346,
+      "Quiz": 20983,
+      "Multi": 18524,
+      "Other": 14349,
+      "Virtual": 9817,
+      "Event": 4971,
+      "Webcam": 2083,
+      "Moving": 1092,
+      "Own": 931
+     }
+    },
+    "url": {
+     "tipi": {
+      "string": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    },
+    "watchers": {
+     "tipi": {
+      "int": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": -1,
+     "max": 248
+    },
+    "willattends": {
+     "tipi": {
+      "int": 199096
+     },
+     "presente_in": 199096,
+     "assente_in": 0,
+     "min": 0,
+     "max": 126
+    }
+   }
+  },
+  "logs": {
+   "file": "group_A/opencaching.logs.json",
+   "byte": 2144541513,
+   "documenti": 6403814,
+   "attesi_homework_1": 6403814,
+   "uguali": true,
+   "secondi_di_lettura": 175.8,
+   "chiavi_numeriche": 6403814,
+   "chiavi_duplicate": 0,
+   "riferimenti": {
+    "cache_code -> caches": {
+     "riferimenti": 6403814,
+     "valori_distinti": 193513,
+     "senza_documento": 0,
+     "valori_senza_documento": 0,
+     "esempi_senza_documento": [],
+     "grado": {
+      "nodi": 193513,
+      "totale": 6403814,
+      "p50": 19,
+      "p90": 77,
+      "p99": 208,
+      "p999": 417,
+      "max": 1117,
+      "primi_5": [
+       [
+        "OP18C6",
+        1117
+       ],
+       [
+        "OP0FC4",
+        1084
+       ],
+       [
+        "OC6E6B",
+        1053
+       ],
+       [
+        "OP1465",
+        1047
+       ],
+       [
+        "OP0C7D",
+        995
+       ]
+      ]
+     }
+    },
+    "user_id -> users": {
+     "riferimenti": 6403814,
+     "valori_distinti": 138615,
+     "senza_documento": 0,
+     "valori_senza_documento": 0,
+     "esempi_senza_documento": [],
+     "grado": {
+      "nodi": 138615,
+      "totale": 6403814,
+      "p50": 3,
+      "p90": 45,
+      "p99": 639,
+      "p999": 5627,
+      "max": 41589,
+      "primi_5": [
+       [
+        "780ffc86c6fe1bfa0566457093eebd93",
+        41589
+       ],
+       [
+        "98f7fdfe3556d473b49c2e4efc22b689",
+        39571
+       ],
+       [
+        "9c59bbf07b85747516d6818b4db5edc4",
+        34617
+       ],
+       [
+        "cfe388c2b00bd8b3e1e50c7d3d887ccb",
+        33540
+       ],
+       [
+        "109d4cc3bea696b9eee9583114a7d8ec",
+        33444
+       ]
+      ]
+     }
+    }
+   },
+   "controlli": {
+    "Found it per cache": {
+     "nodi": 180422,
+     "totale": 5627033,
+     "p50": 18,
+     "p90": 73,
+     "p99": 194,
+     "p999": 394,
+     "max": 1108,
+     "primi_5": [
+      [
+       "OP18C6",
+       1108
+      ],
+      [
+       "OP0FC4",
+       1068
+      ],
+      [
+       "OP1465",
+       1038
+      ],
+      [
+       "OP0C7D",
+       981
+      ],
+      [
+       "OP1246",
+       948
+      ]
+     ]
+    },
+    "Found it per utente": {
+     "nodi": 132201,
+     "totale": 5627033,
+     "p50": 3,
+     "p90": 43,
+     "p99": 587,
+     "p999": 5145,
+     "max": 40415,
+     "primi_5": [
+      [
+       "780ffc86c6fe1bfa0566457093eebd93",
+       40415
+      ],
+      [
+       "98f7fdfe3556d473b49c2e4efc22b689",
+       39272
+      ],
+      [
+       "cfe388c2b00bd8b3e1e50c7d3d887ccb",
+       33234
+      ],
+      [
+       "9c59bbf07b85747516d6818b4db5edc4",
+       32746
+      ],
+      [
+       "109d4cc3bea696b9eee9583114a7d8ec",
+       32127
+      ]
+     ]
+    }
+   },
+   "campi": {
+    "_id": {
+     "tipi": {
+      "string": 6403814
+     },
+     "presente_in": 6403814,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    },
+    "cache_code": {
+     "tipi": {
+      "string": 6403814
+     },
+     "presente_in": 6403814,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    },
+    "comment_length": {
+     "tipi": {
+      "int": 6403814
+     },
+     "presente_in": 6403814,
+     "assente_in": 0,
+     "min": 0,
+     "max": 406722
+    },
+    "date": {
+     "tipi": {
+      "date": 6403814
+     },
+     "presente_in": 6403814,
+     "assente_in": 0,
+     "min": "1980-01-06T00:21:00.000Z",
+     "max": "2026-10-31T15:05:00.000Z"
+    },
+    "date_created": {
+     "tipi": {
+      "date": 6403773
+     },
+     "presente_in": 6403773,
+     "assente_in": 41,
+     "min": "2005-08-14T00:00:00.000Z",
+     "max": "2026-10-31T00:00:00.000Z"
+    },
+    "images_count": {
+     "tipi": {
+      "int": 268903
+     },
+     "presente_in": 268903,
+     "assente_in": 6134911,
+     "min": 1,
+     "max": 352
+    },
+    "location": {
+     "tipi": {
+      "object": 13759
+     },
+     "presente_in": 13759,
+     "assente_in": 6390055
+    },
+    "location.coordinates": {
+     "tipi": {
+      "array": 13759
+     },
+     "presente_in": 13759,
+     "assente_in": null
+    },
+    "location.coordinates[]": {
+     "tipi": {
+      "double": 27352,
+      "int": 166
+     },
+     "min": -87.769983,
+     "max": 160
+    },
+    "location.type": {
+     "tipi": {
+      "string": 13759
+     },
+     "presente_in": 13759,
+     "assente_in": null,
+     "valori": {
+      "Point": 13759
+     }
+    },
+    "needs_maintenance": {
+     "tipi": {
+      "bool": 129165
+     },
+     "presente_in": 129165,
+     "assente_in": 6274649,
+     "valori": {
+      "false": 87923,
+      "true": 41242
+     }
+    },
+    "node": {
+     "tipi": {
+      "string": 6403814
+     },
+     "presente_in": 6403814,
+     "assente_in": 0,
+     "valori": {
+      "PL": 5053023,
+      "DE": 1338685,
+      "US": 9962,
+      "RO": 2144
+     }
+    },
+    "oc_team_entry": {
+     "tipi": {
+      "bool": 55947
+     },
+     "presente_in": 55947,
+     "assente_in": 6347867,
+     "valori": {
+      "true": 55947
+     }
+    },
+    "quality_flags": {
+     "tipi": {
+      "array": 18
+     },
+     "presente_in": 18,
+     "assente_in": 6403796
+    },
+    "quality_flags[]": {
+     "tipi": {
+      "string": 18
+     },
+     "valori": {
+      "location_zero": 11,
+      "date_before_2000": 7
+     }
+    },
+    "recommended": {
+     "tipi": {
+      "bool": 6403814
+     },
+     "presente_in": 6403814,
+     "assente_in": 0,
+     "valori": {
+      "false": 6117809,
+      "true": 286005
+     }
+    },
+    "type": {
+     "tipi": {
+      "string": 6403814
+     },
+     "presente_in": 6403814,
+     "assente_in": 0,
+     "valori": {
+      "Found it": 5627033,
+      "Comment": 230212,
+      "Didn't find it": 195229,
+      "Archived": 76910,
+      "Temporarily unavailable": 63130,
+      "Maintenance performed": 44236,
+      "Ready to search": 41723,
+      "Attended": 33154,
+      "Needs maintenance": 29356,
+      "Will attend": 24499,
+      "OC Team comment": 23066,
+      "Moved": 14687,
+      "Locked": 579
+     }
+    },
+    "user_id": {
+     "tipi": {
+      "string": 6403814
+     },
+     "presente_in": 6403814,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    }
+   }
+  },
+  "gk_users": {
+   "file": "group_B/gk_users.json",
+   "byte": 8072608,
+   "documenti": 28385,
+   "attesi_homework_1": 28385,
+   "uguali": true,
+   "secondi_di_lettura": 0.7,
+   "chiavi_distinte": 28385,
+   "riferimenti": {},
+   "controlli": {},
+   "campi": {
+    "_id": {
+     "tipi": {
+      "objectId": 28385
+     },
+     "presente_in": 28385,
+     "assente_in": 0
+    },
+    "first_move": {
+     "tipi": {
+      "date": 25236
+     },
+     "presente_in": 25236,
+     "assente_in": 3149,
+     "min": "2007-10-01T10:00:00.000Z",
+     "max": "2026-11-01T12:15:00.000Z"
+    },
+    "geokrety_held": {
+     "tipi": {
+      "int": 28385
+     },
+     "presente_in": 28385,
+     "assente_in": 0,
+     "min": 0,
+     "max": 1874
+    },
+    "geokrety_owned": {
+     "tipi": {
+      "int": 28385
+     },
+     "presente_in": 28385,
+     "assente_in": 0,
+     "min": 0,
+     "max": 12051
+    },
+    "last_move": {
+     "tipi": {
+      "date": 25236
+     },
+     "presente_in": 25236,
+     "assente_in": 3149,
+     "min": "2007-10-03T10:00:00.000Z",
+     "max": "2026-11-02T14:25:00.000Z"
+    },
+    "moves_total": {
+     "tipi": {
+      "int": 28385
+     },
+     "presente_in": 28385,
+     "assente_in": 0,
+     "min": 0,
+     "max": 18744
+    },
+    "user_id": {
+     "tipi": {
+      "string": 28385
+     },
+     "presente_in": 28385,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    }
+   }
+  },
+  "geokrety": {
+   "file": "group_B/geokrety.json",
+   "byte": 76356629,
+   "documenti": 111106,
+   "attesi_homework_1": 111106,
+   "uguali": true,
+   "secondi_di_lettura": 8.2,
+   "chiavi_distinte": 111106,
+   "riferimenti": {
+    "owner_id -> gk_users": {
+     "riferimenti": 111106,
+     "valori_distinti": 11386,
+     "senza_documento": 757,
+     "valori_senza_documento": 1,
+     "esempi_senza_documento": [
+      "None"
+     ],
+     "grado": {
+      "nodi": 11385,
+      "totale": 110349,
+      "p50": 1,
+      "p90": 11,
+      "p99": 110,
+      "p999": 953,
+      "max": 12051,
+      "primi_5": [
+       [
+        "7d9c1f7ae2c5b0b8173f7fcfc08342f6",
+        12051
+       ],
+       [
+        "d4b89a4ed8c37998c9c602af305a05e0",
+        3267
+       ],
+       [
+        "0938cedc7a2ac822dd2c046c0b81b4b7",
+        2325
+       ],
+       [
+        "8f2eaec9c6f913de87e4a362a0a6b766",
+        1839
+       ],
+       [
+        "5f57d6ffc221d6bb8bef1f0fdd919b76",
+        1659
+       ]
+      ]
+     }
+    },
+    "holder_id -> gk_users": {
+     "riferimenti": 32158,
+     "valori_distinti": 10492,
+     "senza_documento": 0,
+     "valori_senza_documento": 0,
+     "esempi_senza_documento": [],
+     "grado": {
+      "nodi": 10492,
+      "totale": 32158,
+      "p50": 1,
+      "p90": 4,
+      "p99": 29,
+      "p999": 202,
+      "max": 1874,
+      "primi_5": [
+       [
+        "d4b89a4ed8c37998c9c602af305a05e0",
+        1874
+       ],
+       [
+        "7d9c1f7ae2c5b0b8173f7fcfc08342f6",
+        1291
+       ],
+       [
+        "6dcde87397064b933924a921005e0997",
+        448
+       ],
+       [
+        "8b62fd86aeca5a78a6e3a16b3f247911",
+        387
+       ],
+       [
+        "664bfa33ac6439660d993b5486533538",
+        352
+       ]
+      ]
+     }
+    },
+    "cache_code -> caches": {
+     "riferimenti": 25006,
+     "valori_distinti": 12841,
+     "senza_documento": 0,
+     "valori_senza_documento": 0,
+     "esempi_senza_documento": [],
+     "grado": {
+      "nodi": 12841,
+      "totale": 25006,
+      "p50": 1,
+      "p90": 3,
+      "p99": 13,
+      "p999": 60,
+      "max": 377,
+      "primi_5": [
+       [
+        "OP9RXY",
+        377
+       ],
+       [
+        "OP149E",
+        239
+       ],
+       [
+        "OP91CQ",
+        153
+       ],
+       [
+        "OPA67T",
+        122
+       ],
+       [
+        "OP9U4U",
+        120
+       ]
+      ]
+     }
+    }
+   },
+   "controlli": {
+    "gk_code": {
+     "nodi": 111106,
+     "totale": 111106,
+     "p50": 1,
+     "p90": 1,
+     "p99": 1,
+     "p999": 1,
+     "max": 1,
+     "primi_5": [
+      [
+       "GK7F39",
+       1
+      ],
+      [
+       "GK7F58",
+       1
+      ],
+      [
+       "GK7F36",
+       1
+      ],
+      [
+       "GK2C60",
+       1
+      ],
+      [
+       "GK7F35",
+       1
+      ]
+     ]
+    }
+   },
+   "campi": {
+    "_id": {
+     "tipi": {
+      "objectId": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0
+    },
+    "cache_code": {
+     "tipi": {
+      "string": 25006
+     },
+     "presente_in": 25006,
+     "assente_in": 86100,
+     "valori": "più di 40 valori distinti"
+    },
+    "cache_distance_m": {
+     "tipi": {
+      "double": 22143,
+      "int": 2831
+     },
+     "presente_in": 24974,
+     "assente_in": 86132,
+     "min": 0,
+     "max": 12732419.6
+    },
+    "cache_link": {
+     "tipi": {
+      "string": 25006
+     },
+     "presente_in": 25006,
+     "assente_in": 86100,
+     "valori": {
+      "code": 21056,
+      "proximity": 3950
+     }
+    },
+    "collectible": {
+     "tipi": {
+      "bool": 61220
+     },
+     "presente_in": 61220,
+     "assente_in": 49886,
+     "valori": {
+      "true": 61109,
+      "false": 111
+     }
+    },
+    "date_created": {
+     "tipi": {
+      "date": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "min": "2007-10-26T17:49:33.000Z",
+     "max": "2026-10-30T17:08:00.000Z"
+    },
+    "date_updated": {
+     "tipi": {
+      "date": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "min": "2017-09-30T00:01:19.000Z",
+     "max": "2026-11-02T14:25:58.000Z"
+    },
+    "distance_km": {
+     "tipi": {
+      "int": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "min": 0,
+     "max": 991615
+    },
+    "gk_code": {
+     "tipi": {
+      "string": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    },
+    "gk_id": {
+     "tipi": {
+      "int": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "min": 1,
+     "max": 111152
+    },
+    "has_path": {
+     "tipi": {
+      "bool": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "valori": {
+      "false": 90064,
+      "true": 21042
+     }
+    },
+    "holder_id": {
+     "tipi": {
+      "string": 32158
+     },
+     "presente_in": 32158,
+     "assente_in": 78948,
+     "valori": "più di 40 valori distinti"
+    },
+    "last_move_id": {
+     "tipi": {
+      "int": 96072
+     },
+     "presente_in": 96072,
+     "assente_in": 15034,
+     "min": 29,
+     "max": 7403471
+    },
+    "last_position_move_id": {
+     "tipi": {
+      "int": 95968
+     },
+     "presente_in": 95968,
+     "assente_in": 15138,
+     "min": 29,
+     "max": 7403471
+    },
+    "location": {
+     "tipi": {
+      "object": 66039
+     },
+     "presente_in": 66039,
+     "assente_in": 45067
+    },
+    "location.coordinates": {
+     "tipi": {
+      "array": 66039
+     },
+     "presente_in": 66039,
+     "assente_in": null
+    },
+    "location.coordinates[]": {
+     "tipi": {
+      "double": 131892,
+      "int": 186
+     },
+     "min": -179.11952,
+     "max": 179.99985
+    },
+    "location.type": {
+     "tipi": {
+      "string": 66039
+     },
+     "presente_in": 66039,
+     "assente_in": null,
+     "valori": {
+      "Point": 66039
+     }
+    },
+    "location_source": {
+     "tipi": {
+      "string": 66039
+     },
+     "presente_in": 66039,
+     "assente_in": 45067,
+     "valori": {
+      "geokrety.xml": 57515,
+      "geokrety-details.xml": 8524
+     }
+    },
+    "missing": {
+     "tipi": {
+      "bool": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "valori": {
+      "false": 105179,
+      "true": 5927
+     }
+    },
+    "moves_count": {
+     "tipi": {
+      "int": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "min": 0,
+     "max": 10
+    },
+    "owner_id": {
+     "tipi": {
+      "string": 110349
+     },
+     "presente_in": 110349,
+     "assente_in": 757,
+     "valori": "più di 40 valori distinti"
+    },
+    "parked": {
+     "tipi": {
+      "bool": 61220
+     },
+     "presente_in": 61220,
+     "assente_in": 49886,
+     "valori": {
+      "false": 61200,
+      "true": 20
+     }
+    },
+    "path_points_count": {
+     "tipi": {
+      "int": 21042
+     },
+     "presente_in": 21042,
+     "assente_in": 90064,
+     "min": 1,
+     "max": 3754
+    },
+    "places_count": {
+     "tipi": {
+      "int": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "min": 0,
+     "max": 16147
+    },
+    "quality_flags": {
+     "tipi": {
+      "array": 1521
+     },
+     "presente_in": 1521,
+     "assente_in": 109585
+    },
+    "quality_flags[]": {
+     "tipi": {
+      "string": 1521
+     },
+     "valori": {
+      "waypoint_far_from_cache": 764,
+      "owner_missing": 757
+     }
+    },
+    "state": {
+     "tipi": {
+      "string": 95968
+     },
+     "presente_in": 95968,
+     "assente_in": 15138,
+     "valori": {
+      "drop": 54140,
+      "grab": 19416,
+      "dip": 10770,
+      "archive": 8038,
+      "met": 3604
+     }
+    },
+    "state_id": {
+     "tipi": {
+      "int": 95968
+     },
+     "presente_in": 95968,
+     "assente_in": 15138,
+     "min": 0,
+     "max": 5
+    },
+    "type": {
+     "tipi": {
+      "string": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "valori": {
+      "Traditional": 98451,
+      "A coin": 5661,
+      "A Playing Card": 3309,
+      "A human": 1503,
+      "A book/CD/DVD": 1174,
+      "KretyPost": 861,
+      "Jigsaw part": 76,
+      "A Pebble": 39,
+      "Easter Egg": 15,
+      "A car": 13,
+      "A dog": 4
+     }
+    },
+    "type_id": {
+     "tipi": {
+      "int": 111106
+     },
+     "presente_in": 111106,
+     "assente_in": 0,
+     "min": 0,
+     "max": 10
+    },
+    "waypoint": {
+     "tipi": {
+      "string": 60673
+     },
+     "presente_in": 60673,
+     "assente_in": 50433,
+     "valori": "più di 40 valori distinti"
+    },
+    "waypoint_source": {
+     "tipi": {
+      "string": 60673
+     },
+     "presente_in": 60673,
+     "assente_in": 50433,
+     "valori": {
+      "geokrety.xml": 52149,
+      "geokrety-details.xml": 8524
+     }
+    }
+   }
+  },
+  "gk_moves": {
+   "file": "group_B/gk_moves.json",
+   "byte": 1157582028,
+   "documenti": 3190978,
+   "attesi_homework_1": 3190978,
+   "uguali": true,
+   "secondi_di_lettura": 114.4,
+   "chiavi_numeriche": 636424,
+   "chiavi_duplicate": 0,
+   "riferimenti": {
+    "gk_id -> geokrety": {
+     "riferimenti": 3190978,
+     "valori_distinti": 96069,
+     "senza_documento": 0,
+     "valori_senza_documento": 0,
+     "esempi_senza_documento": [],
+     "grado": {
+      "nodi": 96069,
+      "totale": 3190978,
+      "p50": 9,
+      "p90": 17,
+      "p99": 788,
+      "p999": 2157,
+      "max": 3754,
+      "primi_5": [
+       [
+        60492,
+        3754
+       ],
+       [
+        43516,
+        3608
+       ],
+       [
+        65940,
+        3583
+       ],
+       [
+        41455,
+        3352
+       ],
+       [
+        63193,
+        3230
+       ]
+      ]
+     }
+    },
+    "cache_code (proximity) -> caches": {
+     "riferimenti": 2334221,
+     "valori_distinti": 80573,
+     "senza_documento": 0,
+     "valori_senza_documento": 0,
+     "esempi_senza_documento": [],
+     "grado": {
+      "nodi": 80573,
+      "totale": 2334221,
+      "p50": 8,
+      "p90": 73,
+      "p99": 326,
+      "p999": 609,
+      "max": 1756,
+      "primi_5": [
+       [
+        "OP8F62",
+        1756
+       ],
+       [
+        "OP90WW",
+        1608
+       ],
+       [
+        "OP8RXW",
+        1349
+       ],
+       [
+        "OP9EXU",
+        1281
+       ],
+       [
+        "OP149E",
+        1078
+       ]
+      ]
+     }
+    },
+    "user_id -> gk_users": {
+     "riferimenti": 517396,
+     "valori_distinti": 25236,
+     "senza_documento": 0,
+     "valori_senza_documento": 0,
+     "esempi_senza_documento": [],
+     "grado": {
+      "nodi": 25236,
+      "totale": 517396,
+      "p50": 2,
+      "p90": 21,
+      "p99": 267,
+      "p999": 2785,
+      "max": 18744,
+      "primi_5": [
+       [
+        "7a5a90fa5cacf9e267ae76d69c8bb429",
+        18744
+       ],
+       [
+        "7d9c1f7ae2c5b0b8173f7fcfc08342f6",
+        10306
+       ],
+       [
+        "22a56cd3a6b5437b7d85d3cd4d029c6d",
+        8489
+       ],
+       [
+        "fd3648b2aca62537275a6da8724a571e",
+        8255
+       ],
+       [
+        "735030447b7c36308738664cef0d191b",
+        6082
+       ]
+      ]
+     }
+    },
+    "cache_code (code) -> caches": {
+     "riferimenti": 21046,
+     "valori_distinti": 10438,
+     "senza_documento": 0,
+     "valori_senza_documento": 0,
+     "esempi_senza_documento": [],
+     "grado": {
+      "nodi": 10438,
+      "totale": 21046,
+      "p50": 1,
+      "p90": 3,
+      "p99": 13,
+      "p999": 74,
+      "max": 377,
+      "primi_5": [
+       [
+        "OP9RXY",
+        377
+       ],
+       [
+        "OP149E",
+        239
+       ],
+       [
+        "OP91CQ",
+        153
+       ],
+       [
+        "OPA67T",
+        122
+       ],
+       [
+        "OP9U4U",
+        120
+       ]
+      ]
+     }
+    }
+   },
+   "controlli": {
+    "move_id presente / location_origin": {
+     "False / path": 2554542,
+     "True / None": 433306,
+     "True / path": 133984,
+     "True / current_position": 45031,
+     "True / previous_event": 24103,
+     "False / None": 12
+    },
+    "tipo dei movimenti con cache_code": {
+     "None / proximity": 2208535,
+     "dip / proximity": 70395,
+     "drop / proximity": 31148,
+     "grab / proximity": 21892,
+     "drop / code": 17271,
+     "dip / code": 3127,
+     "met / proximity": 2251,
+     "met / code": 648
+    },
+    "seq": {
+     "geokret_con_seq_da_1_senza_buchi": 96069,
+     "geokret_con_movimenti": 96069
+    }
+   },
+   "campi": {
+    "_id": {
+     "tipi": {
+      "objectId": 3190978
+     },
+     "presente_in": 3190978,
+     "assente_in": 0
+    },
+    "cache_code": {
+     "tipi": {
+      "string": 2355267
+     },
+     "presente_in": 2355267,
+     "assente_in": 835711,
+     "valori": "più di 40 valori distinti"
+    },
+    "cache_distance_m": {
+     "tipi": {
+      "double": 2099917,
+      "int": 255318
+     },
+     "presente_in": 2355235,
+     "assente_in": 835743,
+     "min": 0,
+     "max": 12732419.6
+    },
+    "cache_link": {
+     "tipi": {
+      "string": 2355267
+     },
+     "presente_in": 2355267,
+     "assente_in": 835711,
+     "valori": {
+      "proximity": 2334221,
+      "code": 21046
+     }
+    },
+    "date": {
+     "tipi": {
+      "date": 3190978
+     },
+     "presente_in": 3190978,
+     "assente_in": 0,
+     "min": "2007-10-01T10:00:00.000Z",
+     "max": "2026-11-03T10:46:00.000Z"
+    },
+    "distance_km": {
+     "tipi": {
+      "int": 636424
+     },
+     "presente_in": 636424,
+     "assente_in": 2554554,
+     "min": 0,
+     "max": 19993
+    },
+    "elevation_m": {
+     "tipi": {
+      "int": 2686941
+     },
+     "presente_in": 2686941,
+     "assente_in": 504037,
+     "min": -7000,
+     "max": 5865
+    },
+    "gk_id": {
+     "tipi": {
+      "int": 3190978
+     },
+     "presente_in": 3190978,
+     "assente_in": 0,
+     "min": 4,
+     "max": 111152
+    },
+    "location": {
+     "tipi": {
+      "object": 2757660
+     },
+     "presente_in": 2757660,
+     "assente_in": 433318
+    },
+    "location.coordinates": {
+     "tipi": {
+      "array": 2757660
+     },
+     "presente_in": 2757660,
+     "assente_in": null
+    },
+    "location.coordinates[]": {
+     "tipi": {
+      "double": 5505012,
+      "int": 10308
+     },
+     "min": -179.11952,
+     "max": 179.99985
+    },
+    "location.type": {
+     "tipi": {
+      "string": 2757660
+     },
+     "presente_in": 2757660,
+     "assente_in": null,
+     "valori": {
+      "Point": 2757660
+     }
+    },
+    "location_origin": {
+     "tipi": {
+      "string": 2757660
+     },
+     "presente_in": 2757660,
+     "assente_in": 433318,
+     "valori": {
+      "path": 2688526,
+      "current_position": 45031,
+      "previous_event": 24103
+     }
+    },
+    "move_id": {
+     "tipi": {
+      "int": 636424
+     },
+     "presente_in": 636424,
+     "assente_in": 2554554,
+     "min": 1,
+     "max": 7403468
+    },
+    "quality_flags": {
+     "tipi": {
+      "array": 119760
+     },
+     "presente_in": 119760,
+     "assente_in": 3071218
+    },
+    "quality_flags[]": {
+     "tipi": {
+      "string": 119792
+     },
+     "valori": {
+      "user_missing": 119028,
+      "waypoint_far_from_cache": 764
+     }
+    },
+    "seq": {
+     "tipi": {
+      "int": 3190978
+     },
+     "presente_in": 3190978,
+     "assente_in": 0,
+     "min": 1,
+     "max": 3754
+    },
+    "type": {
+     "tipi": {
+      "string": 636424
+     },
+     "presente_in": 636424,
+     "assente_in": 2554554,
+     "valori": {
+      "dip": 267461,
+      "drop": 197479,
+      "grab": 140433,
+      "met": 19514,
+      "archive": 8878,
+      "comment": 2659
+     }
+    },
+    "type_id": {
+     "tipi": {
+      "int": 636424
+     },
+     "presente_in": 636424,
+     "assente_in": 2554554,
+     "min": 0,
+     "max": 5
+    },
+    "user_id": {
+     "tipi": {
+      "string": 517396
+     },
+     "presente_in": 517396,
+     "assente_in": 2673582,
+     "valori": "più di 40 valori distinti"
+    },
+    "waypoint": {
+     "tipi": {
+      "string": 60661
+     },
+     "presente_in": 60661,
+     "assente_in": 3130317,
+     "valori": "più di 40 valori distinti"
+    }
+   }
+  },
+  "osm_links": {
+   "file": "group_B/osm_links.json",
+   "byte": 24455228,
+   "documenti": 44059,
+   "attesi_homework_1": 44059,
+   "uguali": true,
+   "secondi_di_lettura": 2.0,
+   "riferimenti": {
+    "cache_code -> caches": {
+     "riferimenti": 27273,
+     "valori_distinti": 10966,
+     "senza_documento": 0,
+     "valori_senza_documento": 0,
+     "esempi_senza_documento": [],
+     "grado": {
+      "nodi": 10966,
+      "totale": 27273,
+      "p50": 2,
+      "p90": 4,
+      "p99": 6,
+      "p999": 8,
+      "max": 12,
+      "primi_5": [
+       [
+        "OP0FAE",
+        12
+       ],
+       [
+        "OP4DB9",
+        12
+       ],
+       [
+        "OP0276",
+        8
+       ],
+       [
+        "OP095D",
+        8
+       ],
+       [
+        "OP0D67",
+        8
+       ]
+      ]
+     }
+    }
+   },
+   "controlli": {
+    "osm_ref": {
+     "nodi": 35733,
+     "totale": 44059,
+     "p50": 1,
+     "p90": 2,
+     "p99": 5,
+     "p999": 13,
+     "max": 166,
+     "primi_5": [
+      [
+       "relation:37490",
+       166
+      ],
+      [
+       "relation:18567610",
+       90
+      ],
+      [
+       "relation:37468",
+       64
+      ],
+      [
+       "relation:363433",
+       57
+      ],
+      [
+       "relation:904792",
+       47
+      ]
+     ]
+    }
+   },
+   "campi": {
+    "_id": {
+     "tipi": {
+      "objectId": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": 0
+    },
+    "cache_code": {
+     "tipi": {
+      "string": 27273
+     },
+     "presente_in": 27273,
+     "assente_in": 16786,
+     "valori": "più di 40 valori distinti"
+    },
+    "cache_distance_m": {
+     "tipi": {
+      "double": 24060,
+      "int": 3204
+     },
+     "presente_in": 27264,
+     "assente_in": 16795,
+     "min": 0,
+     "max": 12732419.6
+    },
+    "cache_link": {
+     "tipi": {
+      "string": 27273
+     },
+     "presente_in": 27273,
+     "assente_in": 16786,
+     "valori": {
+      "code": 22350,
+      "proximity": 4923
+     }
+    },
+    "category": {
+     "tipi": {
+      "string": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": 0,
+     "valori": {
+      "forest": 17638,
+      "trail": 16185,
+      "park": 6109,
+      "attraction": 4127
+     }
+    },
+    "country": {
+     "tipi": {
+      "string": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": 0,
+     "valori": {
+      "PL": 26446,
+      "DE": 13428,
+      "FR": 4185
+     }
+    },
+    "distance_m": {
+     "tipi": {
+      "double": 34501,
+      "int": 9558
+     },
+     "presente_in": 44059,
+     "assente_in": 0,
+     "min": 0,
+     "max": 499.99
+    },
+    "location": {
+     "tipi": {
+      "object": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": 0
+    },
+    "location.coordinates": {
+     "tipi": {
+      "array": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": null
+    },
+    "location.coordinates[]": {
+     "tipi": {
+      "double": 88062,
+      "int": 56
+     },
+     "min": -4.64007,
+     "max": 54.9415
+    },
+    "location.type": {
+     "tipi": {
+      "string": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": null,
+     "valori": {
+      "Point": 44059
+     }
+    },
+    "osm_id": {
+     "tipi": {
+      "int": 42653,
+      "$numberLong": 1406
+     },
+     "presente_in": 44059,
+     "assente_in": 0,
+     "min": 2433,
+     "max": 2144584640
+    },
+    "osm_ref": {
+     "tipi": {
+      "string": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    },
+    "osm_type": {
+     "tipi": {
+      "string": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": 0,
+     "valori": {
+      "way": 35018,
+      "relation": 7187,
+      "node": 1854
+     }
+    },
+    "quality_flags": {
+     "tipi": {
+      "array": 699
+     },
+     "presente_in": 699,
+     "assente_in": 43360
+    },
+    "quality_flags[]": {
+     "tipi": {
+      "string": 699
+     },
+     "valori": {
+      "waypoint_far_from_cache": 699
+     }
+    },
+    "tags": {
+     "tipi": {
+      "object": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": 0
+    },
+    "waypoint": {
+     "tipi": {
+      "string": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": 0,
+     "valori": "più di 40 valori distinti"
+    },
+    "waypoint_coordinates_count": {
+     "tipi": {
+      "int": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": 0,
+     "min": 1,
+     "max": 8
+    },
+    "waypoint_geokrety_count": {
+     "tipi": {
+      "int": 44059
+     },
+     "presente_in": 44059,
+     "assente_in": 0,
+     "min": 1,
+     "max": 239
+    },
+    "waypoint_max_deviation_m": {
+     "tipi": {
+      "int": 43515,
+      "double": 544
+     },
+     "presente_in": 44059,
+     "assente_in": 0,
+     "min": 0,
+     "max": 532851.3
+    }
+   }
+  }
+ }
+}

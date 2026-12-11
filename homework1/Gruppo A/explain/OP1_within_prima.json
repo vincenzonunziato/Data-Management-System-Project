@@ -1,0 +1,147 @@
+{
+ "explainVersion": "1",
+ "queryPlanner": {
+  "namespace": "opencaching.caches",
+  "parsedQuery": {
+   "$and": [
+    {
+     "status": {
+      "$eq": "Available"
+     }
+    },
+    {
+     "location": {
+      "$geoWithin": {
+       "$centerSphere": [
+        [
+         14.535974,
+         53.441064
+        ],
+        0.0007839325190887569
+       ]
+      }
+     }
+    }
+   ]
+  },
+  "indexFilterSet": false,
+  "queryHash": "AF3EBF46",
+  "planCacheShapeHash": "AF3EBF46",
+  "planCacheKey": "61555B35",
+  "optimizationTimeMillis": 0,
+  "optimizationTimeMicros": 328,
+  "maxIndexedOrSolutionsReached": false,
+  "maxIndexedAndSolutionsReached": false,
+  "maxScansToExplodeReached": false,
+  "prunedSimilarIndexes": false,
+  "winningPlan": {
+   "isCached": false,
+   "stage": "COLLSCAN",
+   "filter": {
+    "$and": [
+     {
+      "status": {
+       "$eq": "Available"
+      }
+     },
+     {
+      "location": {
+       "$geoWithin": {
+        "$centerSphere": [
+         [
+          14.535974,
+          53.441064
+         ],
+         0.0007839325190887569
+        ]
+       }
+      }
+     }
+    ]
+   },
+   "nss": "opencaching.caches",
+   "direction": "forward"
+  },
+  "rejectedPlans": []
+ },
+ "executionStats": {
+  "executionSuccess": true,
+  "nReturned": 877,
+  "executionTimeMillis": 568,
+  "executionTimeMicros": 568954,
+  "totalKeysExamined": 0,
+  "totalDocsExamined": 199096,
+  "executionStages": {
+   "isCached": false,
+   "stage": "COLLSCAN",
+   "filter": {
+    "$and": [
+     {
+      "status": {
+       "$eq": "Available"
+      }
+     },
+     {
+      "location": {
+       "$geoWithin": {
+        "$centerSphere": [
+         [
+          14.535974,
+          53.441064
+         ],
+         0.0007839325190887569
+        ]
+       }
+      }
+     }
+    ]
+   },
+   "nReturned": 877,
+   "executionTimeMillisEstimate": 530,
+   "works": 199097,
+   "advanced": 877,
+   "needTime": 198219,
+   "needYield": 0,
+   "saveState": 33,
+   "restoreState": 33,
+   "isEOF": 1,
+   "nss": "opencaching.caches",
+   "direction": "forward",
+   "docsExamined": 199096,
+   "seeks": 0
+  }
+ },
+ "queryShapeHash": "10210FEBC9A63F67E5897369BBF899269C882A13C57AB2311246A299D342714F",
+ "command": {
+  "find": "caches",
+  "filter": {
+   "status": "Available",
+   "location": {
+    "$geoWithin": {
+     "$centerSphere": [
+      [
+       14.535974,
+       53.441064
+      ],
+      0.0007839325190887569
+     ]
+    }
+   }
+  },
+  "$db": "opencaching"
+ },
+ "serverInfo": {
+  "host": "LAPTOP-V8UE584G",
+  "port": 27017,
+  "version": "9.0.4",
+  "gitVersion": "64ade602b836c9adeffba7fa038c887ffab56196"
+ },
+ "serverParameters": {
+  "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+  "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+  "internalQueryProhibitBlockingMergeOnMongoS": 0,
+  "internalQueryFrameworkControl": "trySbeRestricted",
+  "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+ },
+ "ok": 1
+}

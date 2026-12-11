@@ -1,0 +1,59 @@
+[
+ {
+  "gk_id": 99849,
+  "seq": 15,
+  "date": {
+   "$date": "2026-08-30T09:15:00Z"
+  },
+  "type": "drop",
+  "waypoint": "OP072C",
+  "gk_code": "GK18609",
+  "gk_type": "Traditional",
+  "stato_attuale": "drop"
+ },
+ {
+  "gk_id": 110599,
+  "seq": 76,
+  "date": {
+   "$date": "2026-08-30T09:15:00Z"
+  },
+  "type": "drop",
+  "waypoint": "OP072C",
+  "gk_code": "GK1B007",
+  "gk_type": "Traditional",
+  "stato_attuale": "drop"
+ },
+ {
+  "gk_id": 110599,
+  "seq": 75,
+  "date": {
+   "$date": "2026-08-25T14:07:00Z"
+  },
+  "type": "grab",
+  "gk_code": "GK1B007",
+  "gk_type": "Traditional",
+  "stato_attuale": "drop"
+ },
+ {
+  "gk_id": 99849,
+  "seq": 14,
+  "date": {
+   "$date": "2026-08-16T11:09:00Z"
+  },
+  "type": "grab",
+  "gk_code": "GK18609",
+  "gk_type": "Traditional",
+  "stato_attuale": "drop"
+ },
+ {
+  "gk_id": 33011,
+  "seq": 10,
+  "date": {
+   "$date": "2022-03-31T07:00:00Z"
+  },
+  "type": "archive",
+  "gk_code": "GK80F3",
+  "gk_type": "Traditional",
+  "stato_attuale": "archive"
+ }
+]

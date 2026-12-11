@@ -1,0 +1,16 @@
+# Dati: non vanno nel repository (4,3 GB di export JSON, 1,5 GB di CSV; i dati del nodo
+# tedesco di OpenCaching hanno licenza CC BY-NC-ND e servono solo alla valutazione).
+FULL DATA/
+neo4j_csv/
+*.csv
+stato_conversione.pkl
+import.report
+
+# Credenziali dell'homework 1 (chiavi OKAPI e chiave HMAC): mai nel repository
+config.json
+
+# File temporanei
+__pycache__/
+*.pyc
+*.zip
+_da_eliminare/

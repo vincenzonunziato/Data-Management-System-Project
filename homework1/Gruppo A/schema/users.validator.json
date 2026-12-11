@@ -1,0 +1,61 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "users",
+    "required": [
+      "_id",
+      "node",
+      "caches_owned",
+      "logs_total",
+      "founds"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "string",
+        "pattern": "^[0-9a-f]{32}$"
+      },
+      "node": {
+        "enum": [
+          "PL",
+          "DE",
+          "US",
+          "RO"
+        ]
+      },
+      "caches_owned": {
+        "bsonType": "int",
+        "minimum": 0
+      },
+      "logs_total": {
+        "bsonType": "int",
+        "minimum": 0
+      },
+      "founds": {
+        "bsonType": "int",
+        "minimum": 0
+      },
+      "first_log": {
+        "bsonType": "date"
+      },
+      "last_log": {
+        "bsonType": "date"
+      }
+    }
+  },
+  "$expr": {
+    "$and": [
+      {
+        "$lte": [
+          "$founds",
+          "$logs_total"
+        ]
+      },
+      {
+        "$lte": [
+          "$first_log",
+          "$last_log"
+        ]
+      }
+    ]
+  }
+}
